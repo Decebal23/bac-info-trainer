@@ -1,0 +1,224 @@
+{
+ "categories": [
+  {
+   "id": "expr",
+   "name": "Expressions & operators",
+   "color": "#f59e0b",
+   "note": "Bac category - Expressions & operators",
+   "master": [
+    "Integer division and `%` left to right: `20/25*20/2` is 0, `(n+1)/3*3` is not `n+1`. Mixed int/real: `15/2` is 7, `15.4/2` is 7.7.",
+    "De Morgan to negate conditions and intervals: `!(a&&b)` = `!a||!b`; `!(x<=3)` is `x>3` (strict). `&&` binds tighter than `||`.",
+    "\"x in [a,b]\" is `x>=a && x<=b`; \"not in\" is `x<a || x>b`. Read \"if\" vs \"if and only if\" carefully.",
+    "Range of `x%k` is 0..k-1; `x==y==z` means `(x==y)==z`. Watch for division by zero in the options.",
+    "Method: test each option on 2-3 values, including the boundaries (and 0, negatives)."
+   ],
+   "vaultItems": 80,
+   "vaultPoints": 320,
+   "weight": 208,
+   "count": 80
+  },
+  {
+   "id": "pseudo",
+   "name": "Pseudocode tracing",
+   "color": "#8b5cf6",
+   "note": "Bac category - Pseudocode tracing",
+   "master": [
+    "It is ~28 p of the paper (a trace 6, b find inputs 6, c C++ program 10, d rewrite the loop 6). Never lose these.",
+    "a) Trace with a table, one column per variable. Most algorithms hide a known formula (digit reverse, gcd by subtraction, sum 1..n, powers of 2, prime factors): name it and b), d) become easy.",
+    "b) \"Give values so that it prints X\": describe the whole solution family first, then pick values that respect EVERY condition (interval, distinct, even, ends with 0). Values outside the interval earn only partial points.",
+    "c) C++ translation is scored per element: declarations, read, print, each loop, each decision, assignments. `repeat ... until c` becomes `do { } while(!(c));` (negate!). `[a/b]` is integer division. `x←y` is `x=y`, `≠` is `!=`.",
+    "d) Loop rewrite: 2 p just for the right loop type, the rest for equivalence. `while` to `do-while` needs an `if` guard when the loop can run 0 times (x=0, n=0). `for` rewrites lose a point if you also update the counter by hand. `while` needs init + test + update.",
+    "Inputs are natural numbers unless stated; when negatives are allowed (2018 August) check them."
+   ],
+   "vaultItems": 320,
+   "vaultPoints": 2184,
+   "weight": 1456,
+   "count": 320
+  },
+  {
+   "id": "rec",
+   "name": "Recursion & subprograms",
+   "color": "#ec4899",
+   "note": "Bac category - Recursion & subprograms",
+   "master": [
+    "Subiectul I recursion: trace with a call stack. Print BEFORE the call = natural order, print AFTER = reversed order. Count every print, including in the base case.",
+    "Divide-and-conquer recursions (`f(v,st,dr)` splitting at mid): count by the property, do not expand the whole tree.",
+    "III.1 subprogram (10 p): the header is 2-3 p: exact name, parameter types, return type (`void` vs `int`), output parameters by reference `int &r`. Write ONLY the subprogram unless asked for a program.",
+    "The rest is \"aspects\" 1 p each: every special case named in the statement (no solution → -1 or 0, n=0, ties → the largest) is its own point.",
+    "From 2025 output reference parameters appear constantly; the header is then 3 p."
+   ],
+   "vaultItems": 84,
+   "vaultPoints": 404,
+   "weight": 240,
+   "count": 84
+  },
+  {
+   "id": "back",
+   "name": "Backtracking & combinatorics",
+   "color": "#f97316",
+   "note": "Bac category - Backtracking & combinatorics",
+   "master": [
+    "Every paper has one: given the first solutions, find the next / k-th / penultimate / one that is not generated.",
+    "Solutions follow the order in which the set is LISTED (not alphabetical); deduce that order from the given solutions. Shorter solutions come before their extensions in variable-length problems.",
+    "Apply every constraint (X not before Y, pairs that cannot be together, fixed positions). Most wrong answers ignore one constraint.",
+    "Count in blocks: permutations of n with a fixed first element = (n-1)!; combinations C(n,k), arrangements A(n,k).",
+    "Open items (II.2) score each listed solution and the order separately."
+   ],
+   "vaultItems": 80,
+   "vaultPoints": 362,
+   "weight": 226,
+   "count": 80
+  },
+  {
+   "id": "struct",
+   "name": "Structs",
+   "color": "#14b8a6",
+   "note": "Bac category - Structs",
+   "master": [
+    "There is a struct item in practically every paper since 2015 (MCQ or \"define the struct and declare the variable\", 4-6 p).",
+    "Access: `p[2].pret` (array of structs: index first), `m.f[0]` (array field), `s.data.zi` (nested).",
+    "Definition: `struct tag { int a; char nume[21]; struct { int zi, luna; } data; } x;` Points for tag, each simple field, each structured field, the declaration. Strings of length L need `char[L+1]`.",
+    "Nested struct can be anonymous inside or defined separately; both accepted."
+   ],
+   "vaultItems": 76,
+   "vaultPoints": 396,
+   "weight": 272,
+   "count": 76
+  },
+  {
+   "id": "str",
+   "name": "Strings",
+   "color": "#3b82f6",
+   "note": "Bac category - Strings",
+   "master": [
+    "Function traces: `strcpy(s,s+i)` deletes the prefix; deletion idiom `strcpy(t,s+i+1); strcpy(s+i,t);` (do not increment i after deleting). `strcat`, `strncat`, `strchr`, `strstr`, `strcmp` (>0 means lexicographically greater), `strlen`.",
+    "Use a temporary buffer for overlapping `strcpy` (the barem solutions do).",
+    "Reading a line with spaces: `cin.getline(s,101)`; after `cin>>n` call `cin.get()` first. Declare `char s[101]` for 100 characters.",
+    "Words: `strtok(s,\" \")` loop, or index scanning with start/end positions. Vowel test: `strchr(\"aeiou\",c)`.",
+    "\"Transform the text in memory\" is a separately scored point: build/modify the string, then print it. Handle the \"nu exista\" (none) case."
+   ],
+   "vaultItems": 80,
+   "vaultPoints": 582,
+   "weight": 382,
+   "count": 80
+  },
+  {
+   "id": "mat",
+   "name": "2D arrays",
+   "color": "#22c55e",
+   "note": "Bac category - 2D arrays",
+   "master": [
+    "Zones: main diagonal `i==j`, above `i<j`, below `i>j`; secondary diagonal `i+j==n-1` (0-based) or `n+1` (1-based). Check the index base used in the statement.",
+    "\"Fill the matrix with one assignment / limited statements\": find the formula in i, j (min(i,j), (i+j)%k, i*j%10, j/2, i%2). The barem scores each zone separately.",
+    "III.2 matrix programs: build in memory (separate point), then print row by row. Swaps/shifts of rows, columns or diagonals must modify the matrix itself.",
+    "Neighbour checks: border the matrix with a sentinel row/column so corner and edge cases (scored separately) come for free.",
+    "Read k before or after the matrix exactly as the statement says."
+   ],
+   "vaultItems": 80,
+   "vaultPoints": 650,
+   "weight": 424,
+   "count": 80
+  },
+  {
+   "id": "arr",
+   "name": "Arrays & frequency vectors",
+   "color": "#84cc16",
+   "note": "Bac category - Arrays 1D & frequency vectors",
+   "master": [
+    "Frequency vector `f[v]++` over a small value domain (digits 0-9, values < 1000, last two digits 0-99) is the #1 efficiency trick.",
+    "Insertion/deletion in an array: shift and update n (n passed by reference is a separate point).",
+    "Indices start at 0 in C++; the statement may number from 1. Read which one.",
+    "See also the Bac category - Text files & efficiency note: most array usage on the bac is inside III.3."
+   ],
+   "vaultItems": 11,
+   "vaultPoints": 110,
+   "weight": 0,
+   "count": 10
+  },
+  {
+   "id": "num",
+   "name": "Number algorithms",
+   "color": "#eab308",
+   "note": "Bac category - Number algorithms",
+   "master": [
+    "Digit loop: `while(n){c=n%10; ...; n/=10;}`; build a new number with `r=r*10+c` (reversed) or `r=r+c*p; p*=10` (same order). Handle n=0 and trailing zeros explicitly: they are barem points.",
+    "Divisors up to `d*d<=n` (pair d with n/d, careful with perfect squares). Primality up to sqrt(n). Prime factorisation with the leftover-prime trick (`if(n>1)` after the loop) for n up to 1e9.",
+    "gcd by Euclid (`while(b){r=a%b;a=b;b=r;}`), lcm = a/gcd*b in `long long`.",
+    "Known number facts that recur: Legendre (exponent of p in n!), \"exactly 3 odd divisors\" = odd part is p², perfect/subperfect numbers, palindromes, powers of 2 (`x&(x-1)==0`), binary exponentiation.",
+    "Use `long long` whenever products, lcm or sums can pass 2·10^9."
+   ],
+   "vaultItems": 65,
+   "vaultPoints": 650,
+   "weight": 500,
+   "count": 66
+  },
+  {
+   "id": "file",
+   "name": "Text files & efficiency",
+   "color": "#ef4444",
+   "note": "Bac category - Text files & efficiency",
+   "master": [
+    "10 p: a) 2 p description (1 coherent + 1 justify efficiency: \"linear time, O(1) memory, no array\"), b) 8 p program: 1 file, 5 correctness (only 3 if it fails some inputs), 1 efficiency, 1 global.",
+    "A correct brute force still gets about 8/10. Efficiency point only for a LINEAR algorithm, and when the statement says \"memory efficient\", only if you do not store the sequence.",
+    "Template 1, one pass, O(1) state: previous value(s), running min/max (+ count), run lengths (process the LAST run after the loop!), first/last position.",
+    "Template 2, frequency/presence vector over a small value range (≤1000, digits, two-digit endings), then scan the vector.",
+    "Template 3, math: closed form, invert a recurrence and walk it backwards, factor sums.",
+    "Read with `ifstream f(\"bac.txt\"); while(f>>x)`. Check the file name (bac.in, date.in). Use sentinels like 10^9+1 or -1 for min/max of possibly empty sets; print \"nu exista\" when required."
+   ],
+   "vaultItems": 80,
+   "vaultPoints": 800,
+   "weight": 520,
+   "count": 80
+  },
+  {
+   "id": "gu",
+   "name": "Graphs (undirected)",
+   "color": "#06b6d4",
+   "note": "Bac category - Graphs undirected",
+   "master": [
+    "Formulas: complete graph n(n-1)/2 edges; sum of degrees = 2m; forest with c components has n-c edges; acyclic ⇒ m ≤ n-1; edges to remove to break all cycles = m-n+c; labelled graphs on n vertices 2^(n(n-1)/2).",
+    "Max isolated vertices with m edges: put all edges in the smallest complete graph K_k with k(k-1)/2 ≥ m.",
+    "Eulerian: connected + all degrees even. Hamiltonian: cycle through all vertices (degree ≥ 2 necessary).",
+    "Partial graph (remove edges) vs subgraph (remove vertices with their edges). Elementary path: no repeated vertex.",
+    "Adjacency matrix: non-zero count = 2m, row sum = degree."
+   ],
+   "vaultItems": 65,
+   "vaultPoints": 286,
+   "weight": 200,
+   "count": 65
+  },
+  {
+   "id": "gd",
+   "name": "Graphs (directed)",
+   "color": "#6366f1",
+   "note": "Bac category - Graphs directed",
+   "master": [
+    "Frequent since 2023: strongly connected components (SCC), in/out degree from the adjacency matrix (row = out, column = in).",
+    "Max arcs: digraph without loops k(k-1); DAG n(n-1)/2. Strongly connected ⇒ at least n arcs (a cycle through all).",
+    "Questions: number/size of SCCs, min arcs to add to make it strongly connected, max arcs given the SCCs, elementary circuits.",
+    "Draw the graph from the arc list before answering; check arc direction."
+   ],
+   "vaultItems": 36,
+   "vaultPoints": 160,
+   "weight": 76,
+   "count": 36
+  },
+  {
+   "id": "tree",
+   "name": "Trees",
+   "color": "#10b981",
+   "note": "Bac category - Trees",
+   "master": [
+    "Father vector: the root is the index whose value is 0; leaves are labels that never appear as values; children of x = positions where the value is x; siblings share a value.",
+    "Levels: walk up to the root. Re-rooting questions: choose the root that minimises levels (the centre).",
+    "Tree facts: n-1 edges; leaves = 2 + Σ(deg-2) over nodes with deg ≥ 3 (unrooted); the root is not a leaf.",
+    "Partial credit: listing only children instead of all descendants gets half."
+   ],
+   "vaultItems": 63,
+   "vaultPoints": 296,
+   "weight": 176,
+   "count": 63
+  }
+ ],
+ "guide": "# Perfect 10 guide: Bac informatics (mate-info, C++)\n\nDistilled from **80 official papers (2010–2027), 1,120 dissected items**: every session, simulation, model and the 12 training tests of 2021. Every claim below comes from what the papers and their marking schemes (*bareme*) actually ask. The current format (since the 2019 Simulation) is the one you will get in 2027; the 2027 Model confirms it.\n\n## 1. The paper you will sit (2027)\n| Part | Items | Points | What it always is |\n|---|---|---|---|\n| Oficiu | – | 10 | free |\n| **I** | 5 MCQ × 4 p | 20 | one each of: expression · recursion · backtracking order · struct · graph/tree |\n| **II.1** | pseudocode a/b/c/d | 6+6+10+6 = 28 | trace · find inputs · write in C++ · rewrite with another loop |\n| **II.2, II.3** | 2 short items | 6+6 = 12 | struct definition, string-function trace, matrix fill, backtracking listing, recursion values, graph/tree |\n| **III.1** | subprogram | 10 | digits / divisors, often with an output reference parameter |\n| **III.2** | program | 10 | char-array text processing **or** a matrix built/modified in memory |\n| **III.3** | text file + efficiency | 10 | 2 p description + 8 p program, linear algorithm |\n\n2027 novelties (2027 Model): options are capital **A–D**; the barem lists partial credit criterion by criterion (\"for a partial solution only 1 p for each of…\"); output format can be worth 2 p in III.1; III.3 asked only for time efficiency.\n\n## 2. Where the 100 points go, and how hard each part is\n- **Safe points (~60):** Subject I (20), II.1 (28), II.2/II.3 (12). They are pure technique: tracing, formulas, syntax. With drill you should lose **0** here. Most lost points are careless: a forgotten constraint, a wrong index base, a missing `if` guard.\n- **Coding points (~30):** III.1, III.2, III.3. The barem scores *aspects* (1 p each). You can lose points on an otherwise working program by skipping a special case the statement names.\n- **The 1–2 \"elite\" points:** the efficiency point in III.3 and the efficiency justification in its description. This is the difference between 9.80 and 10.\n\n## 3. Subject I: five MCQs, 20 p\nDrill notes: Bac category - Expressions & operators · Bac category - Recursion & subprograms · Bac category - Backtracking & combinatorics · Bac category - Structs · Bac category - Graphs undirected · Bac category - Graphs directed · Bac category - Trees\n1. **Expression:** integer division left to right (`20/25*20/2` = 0), int vs real (`15/2`=7, `15.4/2`=7.7), De Morgan on intervals, `%` ranges, `&&` before `||`. Test every option on boundary values.\n2. **Recursion:** draw the call stack. Print before the call = in order; after = reversed. Do not forget the base-case output. Nested calls `f(f(x))`: inner first.\n3. **Backtracking:** the order is the order in which the set is *listed*; deduce it from the given solutions. Apply **every** constraint. Count in blocks of (n-1)!, C(n,k) instead of listing all.\n4. **Struct:** `p[2].pret` (third element = index 2), `m.f[0]`, `s.data.zi`.\n5. **Graph/tree:** know the formulas cold: n(n-1)/2, Σdeg = 2m, forest edges n-c, m-n+c edges to remove cycles, DAG max n(n-1)/2 arcs, digraph k(k-1), strongly connected ⇒ ≥ n arcs, Eulerian = connected + even degrees, father vector (root = 0-value index, leaves = labels never used as values). Directed graphs (SCCs) have been frequent since 2023.\n\n## 4. Subject II.1: the pseudocode block, 28 p\nDrill: Bac category - Pseudocode tracing (320 past items, the largest category).\n- **a) Trace (6 p).** Table with one column per variable. First recognise the algorithm (digit reversal, subtraction gcd, prime factors, popcount, sum 1..n, binary exponentiation). Then the answer is a formula, not a guess.\n- **b) Find inputs (6 p, usually 3 p per value).** Describe the full answer set first (an interval, a residue class, powers of 2, \"x=y\"), then choose values that satisfy **every** condition in the statement. A value that works but is outside the required interval gets only partial credit.\n- **c) C++ program (10 p).** Points for: declarations, read, print, each loop (2–3 p), each decision, assignments, 1 p global. `repetă … până când c` → `do { … } while(!(c));` (negate the condition!). `[a/b]` → `a/b` on ints. `x←y` → `x=y`. Declare everything; `#include <iostream>`, `using namespace std;`.\n- **d) Rewrite with another loop (6 p).** 2 p for using the required loop *even if not equivalent*; the rest is equivalence:\n  - `cât timp` → `repetă`: **wrap it in `dacă`** (the `while` may run 0 times; e.g. x=0). The 2026 Special and the 2027 Model give an explicit point for \"handling the initial case\".\n  - `repetă` → `cât timp`: works directly only if the first pass is guaranteed; otherwise copy the body once before.\n  - → `pentru`: never update the counter by hand inside. `pentru` → `cât timp`: init + test + update, all three.\n\n## 5. Subject II.2 / II.3: two 6 p items\n- **Struct definition** (Bac category - Structs): 1 p each for tag, simple field, structured/nested field, array field, the variable declaration. `char nume[21]` for 20 characters.\n- **String trace** (Bac category - Strings): `strcpy(t,s+i+1); strcpy(s+i,t);` deletes s[i]. `strcmp` sign, `strchr`, `strstr`, `strncat`. Write the string after each line.\n- **Matrix fill with a limited number of statements** (Bac category - 2D arrays): find the formula in i, j; zones (diagonal / above / below) are scored separately.\n- **Backtracking listing / recursion values / graph chain**: each value or solution is scored, and the order is scored too.\n\n## 6. Subject III.1: the subprogram, 10 p\nDrill: Bac category - Recursion & subprograms · Bac category - Number algorithms\n- **Header = 2–3 p.** Exactly the name, types and parameter order from the statement. Result \"through a parameter\" → `int &r` (since 2025 almost always). `void` if nothing is returned.\n- Write **only** the subprogram (no `main`, no reading) unless the statement asks otherwise.\n- **Every special case in the statement is a separate point:** \"if there is no such number, return -1/0\", n=0, trailing zeros when rebuilding numbers, ties → the largest/smallest, the order of digits.\n- Content is digits or divisors in practically every paper: digit loop, rebuild with `r=r*10+c` / `r+=c*p, p*=10`, divisors up to `d*d<=n`, primes, gcd, prime factorisation with the leftover factor. `long long` for products.\n\n## 7. Subject III.2: the program, 10 p\n- **Strings** (Bac category - Strings): `cin.getline(s,101)` (after `cin>>n` add `cin.get()`), word loop with `strtok` or start/end indices, vowel test with `strchr(\"aeiou\",c)`. **\"Transform in memory\" is its own point:** modify the string, *then* print it. Handle the \"nu exista\" case.\n- **Matrices** (Bac category - 2D arrays): build/modify in memory (scored), then print row by row with spaces. A sentinel border makes edge and corner cases free. Read in exactly the order stated (k before or after the matrix).\n- Output format matters (2 p in the 2027 Model): separators, one row per line, exact messages.\n\n## 8. Subject III.3: text file + efficiency, 10 p (the 10 maker)\nDrill: Bac category - Text files & efficiency · theory: Text files and efficient algorithms\n\n**Barem, the same every year since 2019:**\n- a) **2 p**: 1 p coherent description of the method + 1 p for naming the efficiency (\"I read the numbers once, O(n) time, using O(1) extra memory / no array\"). The description point is given even for a non-efficient algorithm, **so always write it**.\n- b) **8 p**: 1 p reading the file, 5 p correctness (only 3 p if wrong on some inputs), **1 p efficiency (only for a linear algorithm; when the statement says \"memory efficient\", only if you do not store the sequence)**, 1 p declarations/output.\n- A correct brute force earns about 8/10. Efficient + correct + described = 10/10.\n\n**The three templates that solve almost every III.3:**\n1. **One pass, O(1) state:** previous value(s), running min/max with their count, run length, first/last position, interval intersection. Close the **last run after the loop**.\n2. **Frequency / presence vector** over a small value range (values ≤ 1000, digits 0–9, last two digits, team ids). Fill while reading, scan afterwards.\n3. **Math:** closed form, invert the recurrence and walk it backwards, factorise a sum.\n\nChecklist: `ifstream f(\"bac.txt\"); while(f>>x)`; check the exact file name (`bac.in`, `date.in` exist); sentinels for empty categories (min starts at 10^9+1, or -1); print \"nu exista\" when needed; `long long` when sums can reach 10^10.\n\n## 9. The traps that cost points (from all 80 papers)\n1. Negating a condition without De Morgan, or `<=` negated to `>=` instead of `>`.\n2. `while` → `do-while` without the `if` guard (only 2 of 6 p).\n3. `repetă … până când c` translated as `while(c)` instead of `while(!(c))`.\n4. Ignoring one backtracking constraint, or assuming alphabetical order instead of the listed order.\n5. Index base: the third element is `[2]`; the secondary diagonal is `i+j==n-1` (0-based).\n6. Printing on the fly when the statement says \"build/transform in memory\".\n7. Forgetting the last group/run after the reading loop in III.3.\n8. Int overflow: lcm, products of divisors, sums of 10^6 values up to 10^9. Use `long long`.\n9. `cin>>s` for a text with spaces (use `getline`); forgetting `cin.get()` after reading a number.\n10. Subprogram header that differs from the statement (name, order or type of parameters, missing `&`).\n11. Missing special cases stated in the problem: n=0, \"no solution\" → -1, ties.\n12. Not writing the III.3 description, or writing it without the efficiency words.\n\n## 10. Training plan to a 10\n1. **Weeks 1–2, theory sweep:** one topic note per day from Bac informatics library; type and run every code block.\n2. **Weeks 3–6, category drills:** one category note per session. Solve the past items listed there yourself, then open the paper note and compare with the answer and the trap. Start with the biggest: Pseudocode tracing → Text files & efficiency → Recursion & subprograms → Strings → 2D arrays → Backtracking → Structs → Graphs/Trees.\n3. **From week 7, full papers under exam conditions (3 hours):** newest first: 2027 Model, 2026 (6 papers), 2025, 2024, 2023, then the 2021 training tests. Grade yourself with the barem strictly; write every lost point in a \"mistakes log\" note.\n4. **Last 2 weeks:** redo only the items you got wrong, plus one full paper every 2 days. Memorise the III.3 description sentence and the graph formulas.\n\nTarget: Subjects I + II with zero losses by week 8; III.3 with the efficient solution in every paper from 2019 on.\n\n## Related\n- Past papers index: all 80 papers, by year and category\n- Bac informatics library\n- Bac exam\n- Bac practice tool\n"
+}

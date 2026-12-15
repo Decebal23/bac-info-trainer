@@ -1,0 +1,17 @@
+{
+  "name": "Bac Info Trainer",
+  "short_name": "Bac Info",
+  "description": "Train for a 10 on the Romanian Bac in Informatică (C++): 1,120 items from 80 official papers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0c13",
+  "theme_color": "#0a0c13",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
