@@ -250,6 +250,8 @@ def subpart_prompt(letter, body, layout_old):
         if len(pre) >= 3 and not keep:
             head = pre.strip()
     head = re.split(r"\.\s|,? so\b|;\s| the maximum\b| skip\b", head, maxsplit=1)[0].strip().rstrip(",:; ")
+    if re.search(r"\biff\b|⇔|\bexactly when\b", head):
+        head = ""
     if letter in "ab" and 4 <= len(head) <= 160 and not has_cpp:
         if letter == "a":
             return f"Trace it: what is printed for **{head}**?"
@@ -322,6 +324,7 @@ def parse_paper(path, cat_table):
                     asked = stem_clean
                 elif stem_clean and stem_clean not in asked:
                     asked = stem_clean
+                asked = re.sub(r"^Category:.*$", "", asked, flags=re.M).strip() or base["title"]
                 trap = fields.get("trap", "")
                 study = fields.get("study", "")
                 for letter, ppts, pbody in parts:
@@ -379,6 +382,9 @@ def parse_paper(path, cat_table):
             if not letter and pts == 4:
                 ml = re.search(r"(?:\*\*Answer:?\s*|→\s*\*\*|\*\*\s*)([a-dA-D])(?:\*\*|\s*\(|\.\*\*|\)\*\*)", answer)
                 letter = ml.group(1) if ml else None
+            asked = re.sub(r"^Category:.*$", "", asked, flags=re.M).strip()
+            if not asked:
+                asked = title
             partial = False
             if asked.strip() == title.strip():
                 partial = True
