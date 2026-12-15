@@ -45,6 +45,8 @@
   }
   function load() {
     try { S = migrate(JSON.parse(localStorage.getItem(KEY))); } catch (e) { S = fresh(); }
+    // ask the browser not to evict progress under storage pressure / Safari's 7-day rule
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { console.warn(e); } }
 
