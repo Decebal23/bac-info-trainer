@@ -64,7 +64,10 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -.02em; line-height: 1
 .nav .dot { position: absolute; top: 2px; right: calc(50% - 20px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--bad); color: #fff; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
 
 .view { animation: viewIn .35s cubic-bezier(.2, .9, .2, 1); }
-@keyframes viewIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes viewIn { from { opacity: 0; } to { opacity: 1; } }
+.view > * { animation: riseIn .35s cubic-bezier(.2, .9, .2, 1) backwards; }
+.view > .dock, .view > .qtop { animation: none; }
+@keyframes riseIn { from { transform: translateY(10px); } }
 
 /* ---------- cards ---------- */
 .card { background: var(--s1); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin: 12px 0; }

@@ -974,7 +974,8 @@
     SES = null;
     location.hash = "#/home";
     render();
-    const m = modal(`<div class="upper">Your starting point</div><div class="bigt" style="font-size:20px;margin-top:6px">Predicted bac grade</div><div class="grade num" style="font-family:var(--display);font-weight:850;font-size:72px;line-height:1" id="pgx">1.00</div><p class="muted small">${all.filter((x) => x === 1).length}/${all.length} placement items right. This number climbs as your accuracy in each category climbs — weighted by how many exam points each category is worth.</p><p class="small">Next: a quick round on your weakest topics.</p><button class="btn volt block" data-close>Show me my plan</button>`);
+    const m = modal(`<div class="upper">Your starting point</div><div class="bigt" style="font-size:20px;margin-top:6px">Predicted bac grade</div><div class="grade num" style="font-family:var(--display);font-weight:850;font-size:72px;line-height:1" id="pgx">1.00</div><p class="muted small">${all.filter((x) => x === 1).length}/${all.length} placement items right. This number climbs as your accuracy in each category climbs — weighted by how many exam points each category is worth.</p><p class="small">Next: a quick round on your weakest topics.</p><button class="btn volt block" id="firstqr">⚡ Start my first quick round</button><button class="btn ghost block small" data-close style="margin-top:6px">Look around first</button>`);
+    $("#firstqr", m.el).onclick = () => { m.close(); startSession("quick", quickRoundQueue()); };
     countUp($("#pgx", m.el), 1, g, 1300, 2);
     setTimeout(() => confetti(0.8), 900);
   }
