@@ -662,8 +662,8 @@
     v.innerHTML = `<div class="qtop"><button class="x" id="quit" aria-label="Quit">✕</button><div class="qprog"><i style="width:${pct}%"></i></div><span class="chip" style="color:var(--volt);padding:4px 8px;font-size:13px">+<span id="sxp" class="num">${s.xp}</span></span><span class="combo ${s.combo >= 3 ? "" : "off"}" id="combo">🔥${s.combo >= 3 ? "×" + (s.combo >= 6 ? 2 : 1.5) : s.combo}</span><span class="tiny muted num">${s.idx + 1}/${s.queue.length}</span></div>
       <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ review</span>' : ""}${!it ? '<span class="pill">new</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
       <div class="qcard" id="qc" style="border-top:4px solid ${CATBY[q.category].color}">
-        <div class="qtitle md">${MD.inline(q.title)}</div>
-        ${q.statement ? `<div class="md stmt" lang="ro">${MD.render(q.statement)}</div>${q.asked && !q.thin ? `<details class="skillhint"><summary>English summary</summary><div class="small muted md" style="margin-top:4px">${MD.render(q.asked)}</div></details>` : ""}` : `
+        ${q.statement ? "" : `<div class="qtitle md">${MD.inline(q.title)}</div>`}
+        ${q.statement ? `<div class="md stmt" lang="ro">${MD.render(q.statement)}</div>${q.asked && !q.thin ? `<details class="skillhint"><summary>English summary (may hint the method)</summary><div class="small muted md" style="margin-top:4px">${MD.render(q.asked)}</div></details>` : ""}` : `
         ${q.thin ? "" : `<div class="md">${MD.render(q.asked)}</div>`}
         ${q.prompt ? `<div class="prompt md">${MD.inline(q.prompt)}</div>` : ""}
         ${q.thin && q.skill ? `<div class="prompt md">Task (summary): ${MD.inline(q.skill)}</div>` : ""}
@@ -710,7 +710,8 @@
   };
   function reveal(v, q) {
     SES.revealed = true;
-    $("#rev", v).innerHTML = `<div class="reveal"><div class="ans-box"><div class="h">Answer${q.correct ? ` · ${q.correct}` : ""}</div><div class="md">${MD.render(q.answer)}</div></div>` +
+    // the title names the trick ("fast exponentiation"), so with an official statement it only shows after answering
+    $("#rev", v).innerHTML = `<div class="reveal">${q.statement ? `<div class="qtitle md" style="font-size:16px">${MD.inline(q.title)}</div>` : ""}<div class="ans-box"><div class="h">Answer${q.correct ? ` · ${q.correct}` : ""}</div><div class="md">${MD.render(q.answer)}</div></div>` +
       (q.trap && q.trap !== "-" ? `<div class="trap-box"><div class="h">⚠️ Key idea / trap</div><div class="md">${MD.render(q.trap)}</div></div>` : "") +
       (q.study ? `<div class="note">Study: ${esc(q.study)}</div>` : "") + `</div>`;
   }
