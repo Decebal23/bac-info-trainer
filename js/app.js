@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
-  const APP_VERSION = "1.1.0";
+  const APP_VERSION = "1.1.2";
   const KEY = "bacinfo.progress";
   const SCHEMA = 1;
 
@@ -283,7 +283,7 @@
     chest: () => tone([880, 1175, 1568, 2093], 0.06, "sine", 0.05),
     goal: () => tone([784, 988, 1175], 0.1, "triangle", 0.08),
   };
-  const buzz = (p) => { if (S.settings.haptics && navigator.vibrate) try { navigator.vibrate(p); } catch (e) { } };
+  const buzz = (p) => { if (S.settings.haptics && navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { navigator.vibrate(p); } catch (e) { } };
 
   // ------------------------------------------------------------------ fx
   function toast(ic, html, ms = 3200, btn) {
