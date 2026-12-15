@@ -1,0 +1,143 @@
+{
+ "paper": "2020 var 05",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg și poate memora un număr natural din intervalul [0,10^9). Indicați valoarea maximă pe care o poate avea expresia C/C++ alăturată: `x%2020`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "20.2"
+    },
+    {
+     "letter": "b",
+     "text": "2019"
+    },
+    {
+     "letter": "c",
+     "text": "2020"
+    },
+    {
+     "letter": "d",
+     "text": "495049"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați apelul în urma căruia simbolul * se afișează de trei ori.\n\n```cpp\nvoid f(int x)\n{\n  cout<<\"*\"; | printf(\"*\");\n  if(x>5) f((x+1)/2);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`f(30);`"
+    },
+    {
+     "letter": "b",
+     "text": "`f(21);`"
+    },
+    {
+     "letter": "c",
+     "text": "`f(17);`"
+    },
+    {
+     "letter": "d",
+     "text": "`f(8);`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking se generează toate modalitățile de a prepara o băutură din câte 3 sau 4 tipuri de fructe distincte din mulțimea {căpșune, mere, pepene, pere, portocale}. Primele patru soluții generate sunt, în această ordine: (căpșune, mere, pepene), (căpșune, mere, pepene, pere), (căpșune, mere, pepene, portocale), (căpșune, mere, pere). Indicați cea de a șasea soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(pepene, pere, portocale)"
+    },
+    {
+     "letter": "b",
+     "text": "(mere, pepene, pere, portocale)"
+    },
+    {
+     "letter": "c",
+     "text": "(căpșune, mere, portocale)"
+    },
+    {
+     "letter": "d",
+     "text": "(căpșune, mere, pere, pepene)"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (8,6,4,2,3,0,4,2,7). Indicați un „frate” al nodului 4.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "7"
+    },
+    {
+     "letter": "d",
+     "text": "8"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat eulerian cu 5 noduri are un nod cu gradul 4. Indicați numărul minim de muchii ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "4"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "8"
+    },
+    {
+     "letter": "d",
+     "text": "10"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 0\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c<5 atunci\n    m ← m-2*c\n  altfel\n    m ← m+c\n  ■\npână când n=0\ndacă m=0 atunci\n  scrie 'DA'\naltfel\n  scrie m, 'NU'\n■\n```\n\nScrieți ce se afișează dacă se citește numărul 247388. (6p.)",
+   "typed_answer": "5NU"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 0\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c<5 atunci\n    m ← m-2*c\n  altfel\n    m ← m+c\n  ■\npână când n=0\ndacă m=0 atunci\n  scrie 'DA'\naltfel\n  scrie m, 'NU'\n■\n```\n\nScrieți două numere din intervalul [10^2,10^3), cu cifre distincte, care pot fi citite astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze `DA`. (6p.)"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 0\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c<5 atunci\n    m ← m-2*c\n  altfel\n    m ← m+c\n  ■\npână când n=0\ndacă m=0 atunci\n  scrie 'DA'\naltfel\n  scrie m, 'NU'\n■\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 0\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c<5 atunci\n    m ← m-2*c\n  altfel\n    m ← m+c\n  ■\npână când n=0\ndacă m=0 atunci\n  scrie 'DA'\naltfel\n  scrie m, 'NU'\n■\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat structura repetă...până când cu o structură repetitivă cu test inițial. (6p.)"
+  },
+  "II.2": {
+   "statement": "Variabila p memorează simultan, pentru fiecare dintre cele 20 de tipuri de procesoare dintr-un depozit, următoarele date: producătorul (o literă mare a alfabetului englez), frecvența procesorului (număr natural) și prețul produsului (număr real). Știind că expresiile C/C++ de mai jos au ca valori producătorul primului procesor, respectiv frecvența și prețul acestuia, scrieți definiția unei structuri cu eticheta **procesor**, care permite memorarea datelor despre un procesor, și declarați corespunzător variabila p. (6p.)\n\n```cpp\np[0].producator   p[0].frecventa   p[0].pret\n```"
+  },
+  "II.3": {
+   "statement": "Variabilele i, j și k sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 6 linii și 4 coloane, numerotate începând de la 0, cu elemente numere naturale din intervalul [0,50].\n\nScrieți o secvență de instrucțiuni în urma executării căreia să se rearanjeze elementele pare situate pe coloana a 3-a a tabloului, astfel încât acestea să fie ordonate crescător, de sus în jos, în cadrul aceleiași coloane, iar celelalte elemente ale tabloului să își păstreze pozițiile, ca în exemplu.\n\nExemplu: pentru tabloul\n\n```text\n2 3 4 5\n8 7 8 5\n1 3 5 7\n3 0 2 9\n3 5 1 6\n7 3 0 2\n```\n\nse obține tabloul\n\n```text\n2 3 0 5\n8 7 2 5\n1 3 5 7\n3 0 4 9\n3 5 1 6\n7 3 8 2\n```\n(6p.)"
+  },
+  "III.1": {
+   "statement": "Un număr natural nenul se numește p-număr dacă are aceeași paritate cu suma divizorilor săi pozitivi. Exemplu: 10 și 25 sunt p-numere (10 are aceeași paritate cu 18=1+2+5+10, iar 25 are aceeași paritate cu 31=1+5+25).\n\nSubprogramul **kpn** are trei parametri, **a**, **b** și **k**, prin care primește câte un număr natural din intervalul [1,10^6] (a≤b). Subprogramul returnează cel de al k-lea p-număr din intervalul [a,b] sau -1, dacă nu există cel puțin k astfel de numere în acest interval. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă a=27, b=50 și k=3, atunci subprogramul returnează 34. (10p.)"
+  },
+  "III.2": {
+   "statement": "Două cuvinte distincte se numesc în oglindă dacă fiecare dintre ele se obține prin citirea literelor celuilalt de la dreapta la stânga. Exemplu: `animate` și `etamina` sunt în oglindă, iar pentru cuvântul `reper` nu există un cuvânt cu care să fie în oglindă.\n\nSe consideră un text cu cel mult 100 de caractere, în care cuvintele sunt formate din litere mici ale alfabetului englez și sunt separate prin câte un spațiu. Scrieți un program C/C++ care citește de la tastatură un text de tipul menționat mai sus și îl transformă în memorie, înlocuind fiecare cuvânt cu număr impar de litere cu acel cuvânt cu care el este în oglindă, dacă acesta există, ca în exemplu. Programul afișează pe ecran textul obținut sau mesajul `nu exista`, dacă în text nu s-a înlocuit niciun cuvânt.\n\nExemplu: pentru textul `era o selectie reper de desene animate prezenta` se obține textul `are o selectie reper de desene etamina prezenta`, iar pentru textul `un reper pentru desene` se afișează pe ecran mesajul `nu exista`. (10p.)"
+  },
+  "III.3": {
+   "statement": "Fișierul **bac.txt** conține un șir de cel mult 10^6 numere naturale din intervalul [0,10^9], separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran, separate printr-un spațiu, două numere naturale a și b (a<b), astfel încât oricare termen al șirului care are exact două cifre să aparțină intervalului (a,b), iar valoarea expresiei b-a să fie minimă. Dacă șirul nu are niciun termen de două cifre, pe ecran se afișează mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă fișierul conține valorile `7 2 40 5 11 15 10 122 18 350` se afișează pe ecran numerele `9 41`.\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

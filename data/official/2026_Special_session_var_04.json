@@ -1,0 +1,144 @@
+{
+ "paper": "2026 Special session var 04",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia C/C++ a cărei valoare este egală cu 26.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(2026-26)/100`"
+    },
+    {
+     "letter": "b",
+     "text": "`2026/100`"
+    },
+    {
+     "letter": "c",
+     "text": "`(2026-26)%100`"
+    },
+    {
+     "letter": "d",
+     "text": "`2026%100`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(1,10).\n\n```cpp\nint f(int n,int m)\n{ if(n>=m) return 0;\n  else return 1+f(n+1,m-2);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "7"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "O agenție de turism pune la dispoziție pachete de vacanță cu câte trei destinații, în ordinea următoare: una pe Clisura Dunării, una la munte și una pe litoral. Utilizând metoda backtracking, se generează toate pachetele formate cu destinații din mulțimile ordonate astfel: {Dubova, Eșelnița, Șvinița} pentru Clisura Dunării, {Bușteni, Păltiniș, Predeal} pentru munte și {Venus, Neptun, Olimp} pentru litoral. Două soluții diferă prin cel puțin o destinație de un anumit tip. Primele cinci pachete generate sunt, în această ordine, (Dubova, Bușteni, Venus), (Dubova, Bușteni, Neptun), (Dubova, Bușteni, Olimp), (Dubova, Păltiniș, Venus), (Dubova, Păltiniș, Neptun). Indicați pachetul generat imediat înainte de (Șvinița, Bușteni, Venus).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(Eșelnița, Bușteni, Venus)"
+    },
+    {
+     "letter": "b",
+     "text": "(Eșelnița, Predeal, Olimp)"
+    },
+    {
+     "letter": "c",
+     "text": "(Șvinița, Păltiniș, Olimp)"
+    },
+    {
+     "letter": "d",
+     "text": "(Șvinița, Predeal, Olimp)"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Un graf orientat cu 4 vârfuri, numerotate de la 1 la 4, este reprezentat prin matricea de adiacență alăturată. Indicați un circuit elementar în acest graf.\n\n```text\n0 1 1 0\n1 0 1 0\n0 0 0 1\n1 1 0 0\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1, 2, 1, 3, 4, 1"
+    },
+    {
+     "letter": "b",
+     "text": "1, 2, 3, 4"
+    },
+    {
+     "letter": "c",
+     "text": "1, 3, 4, 2, 1"
+    },
+    {
+     "letter": "d",
+     "text": "1, 4, 3, 2, 1"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.5": {
+   "statement": "O companie de logistică are o rețea formată din 12 centre, numerotate de la 1 la 12, între care există comunicații bidirecționale, astfel: între 1 și 2, între 1 și 3, între 2 și 3, între 2 și 4, între 3 și 5, între 4 și 5, între 4 și 6, între 5 și 6, între 6 și 7, între 7 și 8, între 7 și 9, între 8 și 9, între 9 și 10, între 10 și 11, între 10 și 12, între 11 și 12. Rețeaua este modelată ca un graf neorientat, în care nodurile reprezintă centrele, iar muchiile reprezintă comunicațiile dintre acestea. Indicați numărul minim de muchii care trebuie eliminate, astfel încât graful parțial obținut să fie format din trei componente conexe, fiecare cu câte 4 noduri.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "4"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "7"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\nnr ← 0; d ← 2\ncât timp d*d ≤ n execută\n  p ← 0\n  cât timp n%d=0 execută\n    p ← 1; n ← [n/d]\n  nr ← nr+p; d ← d+1\ndacă n ≠ 1 atunci\n  nr ← nr+1\nscrie nr\n```\n\na. Scrieți valoarea afișată în urma executării algoritmului dacă se citește numărul 2600.",
+   "typed_answer": "3"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\nnr ← 0; d ← 2\ncât timp d*d ≤ n execută\n  p ← 0\n  cât timp n%d=0 execută\n    p ← 1; n ← [n/d]\n  nr ← nr+p; d ← d+1\ndacă n ≠ 1 atunci\n  nr ← nr+1\nscrie nr\n```\n\nb. Scrieți două numere din intervalul [10,99] care pot fi citite, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului să se afișeze 1."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\nnr ← 0; d ← 2\ncât timp d*d ≤ n execută\n  p ← 0\n  cât timp n%d=0 execută\n    p ← 1; n ← [n/d]\n  nr ← nr+p; d ← d+1\ndacă n ≠ 1 atunci\n  nr ← nr+1\nscrie nr\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\nnr ← 0; d ← 2\ncât timp d*d ≤ n execută\n  p ← 0\n  cât timp n%d=0 execută\n    p ← 1; n ← [n/d]\n  nr ← nr+p; d ← d+1\ndacă n ≠ 1 atunci\n  nr ← nr+1\nscrie nr\n```\n\nd. Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind a doua structură cât timp...execută cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Variabilele s și t permit memorarea câte unui șir de maximum 20 de caractere. Scrieți valorile afișate în urma executării secvenței C/C++ alăturate.\n\n```cpp\nstrcpy(s,\"anatoliana\"); strcpy(t,\"ana\");\ncout<<strlen(s)<<' ';              // în C: printf(\"%d \",strlen(s));\nif(strstr(s,t)==s) cout<<\"DA \";    // în C: printf(\"DA \");\nelse cout<<\"NU \";                  // în C: printf(\"NU \");\nif(strcmp(strstr(s+1,t),t)==0) cout<<\"DA\";   // în C: printf(\"DA\");\nelse cout<<\"NU\";                   // în C: printf(\"NU\");\n```",
+   "typed_answer": "10 DA DA"
+  },
+  "II.3": {
+   "statement": "Variabila s memorează datele înregistrate la un observator astronomic: numărul de stele observate (număr natural din intervalul [10,200]), precum și, pentru fiecare stea, magnitudinea aparentă (număr real) și distanța în ani-lumină față de Pământ (număr natural din intervalul [1,10^6]). Știind că expresiile C/C++ de mai jos au ca valori numărul de stele observate, magnitudinea aparentă a primei stele și distanța în ani-lumină a acesteia față de Pământ, scrieți definiția unei structuri cu eticheta **observator**, care permite memorarea datelor precizate, și declarați corespunzător variabila s.\n\n```cpp\ns.numar    s.stea[0].magnitudine    s.stea[0].distanta\n```"
+  },
+  "III.1": {
+   "statement": "La o paradă de modă se prezintă modele de rochii și costume, iar ordinea acestora este dată ca o succesiune de cifre, cele impare reprezentând rochii, iar cele pare costume; în prezentare este inclus cel puțin un costum.\n\nSubprogramul **moda** are doi parametri:\n- **n**, prin care primește un număr natural din intervalul [0,10^9], ale cărui cifre, de la stânga la dreapta, corespund modelelor, în ordinea prezentării lor;\n- **pc**, prin care furnizează numărul de ordine al primului costum prezentat.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: dacă n=576798 sau n=5700, atunci pc=3."
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,50], m și n, și elementele unui tablou bidimensional cu m linii și n coloane, numere naturale din intervalul [0,10^2]. Programul transformă tabloul în memorie, interschimbând, pentru fiecare coloană, elementul său de valoare minimă cu primul element al coloanei, dacă acest minim este par, sau cu ultimul element al coloanei, dacă acest minim este impar. Dacă pe o coloană sunt mai multe elemente de valoare minimă, se alege doar unul dintre acestea. Tabloul obținut este afișat pe ecran, linie cu linie, de sus în jos, fiecare linie a tabloului pe câte o linie a ecranului, cu elementele parcurse de la stânga la dreapta, separate prin câte un spațiu.\n\nExemplu: pentru m=4, n=5 și tabloul\n\n```text\n7 5 3 0 9\n1 2 1 9 7\n2 2 0 1 5\n5 6 1 2 8\n```\n\nse poate obține tabloul\n\n```text\n7 2 0 0 9\n5 5 1 9 7\n2 2 3 1 8\n1 6 1 2 5\n```"
+  },
+  "III.3": {
+   "statement": "La o firmă de curierat, în prima lună nu s-a livrat niciun pachet, în cea de-a doua lună s-au livrat 3 pachete, apoi numărul de pachete livrate în fiecare lună a fost egal cu suma dintre numărul de pachete livrate în luna precedentă și dublul valorii absolute a diferenței dintre numărul de pachete livrate în cele două luni precedente, obținând astfel șirul numărului de pachete livrate: 0 3 9 21 45 93 189 381 ...\n\nSe citesc de la tastatură două numere naturale din intervalul [0,10^9], reprezentând numărul de pachete livrate de firma de curierat în ultima și, respectiv, penultima lună, și se cere să se scrie în fișierul bac.txt, în ordine descrescătoare, separate prin câte un spațiu, numărul de pachete livrate în fiecare lună. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă se citesc valorile 189 și 93, fișierul conține numerele: `189 93 45 21 9 3 0`\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

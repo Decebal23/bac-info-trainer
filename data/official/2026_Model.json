@@ -1,0 +1,143 @@
+{
+ "paper": "2026 Model",
+ "items": {
+  "I.1": {
+   "statement": "Indicați valoarea expresiei C/C++ alăturate: `20/25*20/2`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0"
+    },
+    {
+     "letter": "b",
+     "text": "0.02"
+    },
+    {
+     "letter": "c",
+     "text": "0.08"
+    },
+    {
+     "letter": "d",
+     "text": "8"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat.\n\n```cpp\nint f(int s,int d,int v[])\n{ if(s==d) if(v[d]==2*d)return 1;\n             else return 0;\n  else return f(s,(s+d)/2,v) + f(1+(s+d)/2,d,v);\n}\n```\n\nȘtiind că variabila x memorează un tablou unidimensional cu elementele (2,0,2,6,8), în această ordine, numerotate de la 0 la 4, indicați valoarea f(0,4,x).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "La un târg pentru copii, fiecare joc este asociat cu câte o singură abilitate-cheie, dintre cele pe care le poate dezvolta. Utilizând metoda backtracking, se generează toate posibilitățile de a expune seturi de câte trei jocuri din mulțimea {jenga (motricitate), kendama (motricitate), lego (creativitate), șah (strategie), scrabble (vocabular)}, astfel încât să nu fie alese simultan două jocuri care dezvoltă aceeași abilitate-cheie, scrabble să NU apară pe prima poziție, iar șahul să NU fie înainte de jenga sau kendama. Două seturi sunt distincte dacă diferă prin cel puțin un joc sau dacă ordinea jocurilor este diferită. Primele cinci seturi generate sunt, în această ordine: (jenga, lego, șah), (jenga, lego, scrabble), (jenga, șah, lego), (jenga, șah, scrabble), (jenga, scrabble, lego). Indicați penultimul set generat.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "șah, lego, scrabble"
+    },
+    {
+     "letter": "b",
+     "text": "șah, scrabble, lego"
+    },
+    {
+     "letter": "c",
+     "text": "lego, jenga, șah"
+    },
+    {
+     "letter": "d",
+     "text": "lego, șah, jenga"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Variabila z, declarată alăturat, memorează unele date despre 100 dintre zonele continentului. Știind că densitatea unei zone este egală cu raportul dintre numărul de locuitori și suprafața acesteia (exprimată în km²), indicați o expresie a cărei valoare este egală cu numărul de locuitori ai primei zone.\n\n```cpp\nstruct zona\n{ char nume[21];\n  int densitate;\n  int suprafata;\n}z[100];\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`z[0].densitate*z[0].suprafata`"
+    },
+    {
+     "letter": "b",
+     "text": "`z.densitate[0]*z.suprafata[0]`"
+    },
+    {
+     "letter": "c",
+     "text": "`densitate[0].z*suprafata[0].z`"
+    },
+    {
+     "letter": "d",
+     "text": "`densitate.z[0]*suprafata.z[0]`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 7 noduri, numerotate de la 1 la 7, și 8 muchii, dintre care șase sunt: [1,2], [2,5], [2,6], [2,7], [3,7], [4,7]. Știind că unul dintre lanțurile elementare care au lungimea maximă este 3, 7, 4, 5, 2, 1, indicați care ar putea fi celelalte două muchii ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "[1,6] și [4,5]"
+    },
+    {
+     "letter": "b",
+     "text": "[2,3] și [2,4]"
+    },
+    {
+     "letter": "c",
+     "text": "[2,3] și [4,5]"
+    },
+    {
+     "letter": "d",
+     "text": "[2,4] și [5,7]"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale, 1<m<n)\nrepetă\n  x ← m; y ← n; n ← n-1\n  repetă\n    dacă x>y atunci x ← x-y\n    altfel y ← y-x\n  până când y=0\npână când x≠1\nscrie n+1\n```\n\na. Scrieți ce se afișează în urma executării algoritmului dacă se citesc, în această ordine, valorile 27 și 38.",
+   "typed_answer": "36"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale, 1<m<n)\nrepetă\n  x ← m; y ← n; n ← n-1\n  repetă\n    dacă x>y atunci x ← x-y\n    altfel y ← y-x\n  până când y=0\npână când x≠1\nscrie n+1\n```\n\nb. Dacă pentru variabila m se citește numărul 5, scrieți două valori care pot fi citite pentru variabila n astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 10."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale, 1<m<n)\nrepetă\n  x ← m; y ← n; n ← n-1\n  repetă\n    dacă x>y atunci x ← x-y\n    altfel y ← y-x\n  până când y=0\npână când x≠1\nscrie n+1\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale, 1<m<n)\nrepetă\n  x ← m; y ← n; n ← n-1\n  repetă\n    dacă x>y atunci x ← x-y\n    altfel y ← y-x\n  până când y=0\npână când x≠1\nscrie n+1\n```\n\nd. Scrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat a doua structură repetă...până când cu o structură repetitivă cu test inițial."
+  },
+  "II.2": {
+   "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, are muchiile [1,2], [2,8], [2,9], [3,6], [4,6], [5,8], [6,8], [7,8]. Scrieți două noduri care pot fi alese drept rădăcină, astfel încât nodul 8 să aibă doi „frați”."
+  },
+  "II.3": {
+   "statement": "Variabilele tI, pN și tL permit accesul la câte un șir de maximum 20 de caractere. Inițial, șirul accesat prin tL este vid, șirul accesat prin tI reprezintă un număr de telefon în format internațional, iar șirul accesat prin pN reprezintă un prefix național sau este un șir vid.\n\nNumărul de telefon în format internațional conține codul de țară, scris între paranteze rotunde, urmat de cifrele numărului propriu-zis. Codul de țară este format din cifre sau din simbolul + (plus), urmat de cifre. În multe țări, pentru a forma local un număr de telefon, se înlocuiește secvența formată din paranteze și codul de țară cu un prefix național format din cifre (de exemplu 0, în România) sau cu șirul vid (de exemplu în SUA).\n\nScrieți o secvență de instrucțiuni C/C++ astfel încât, în urma executării acesteia, șirul accesat prin tL să reprezinte numărul de telefon format local. Declarați corespunzător eventualele alte variabile utilizate.\n\nExemplu: dacă prin variabila tI se accesează șirul `(+254)722123456`, iar prin variabila pN se accesează șirul `0`, atunci numărul format local este `0722123456`, iar dacă prin variabila tI se accesează șirul `(+1)2121234567`, iar prin variabila pN se accesează șirul vid, atunci numărul format local este `2121234567`."
+  },
+  "III.1": {
+   "statement": "Subprogramul **Plus** are un singur parametru, **n**, prin care primește un număr natural (n∈[10,10^9)). Subprogramul înlocuiește în n fiecare secvență 25 cu câte o secvență 26 și furnizează, prin același parametru, numărul obținut. Dacă nu se înlocuiește nicio secvență, subprogramul furnizează numărul nemodificat.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: dacă n=202535250, după apel n=202635260."
+  },
+  "III.2": {
+   "statement": "Terenul alocat unui târg de jucării artizanale a fost împărțit în zone dispuse ca elementele unui tablou bidimensional cu număr egal de linii și coloane. Pentru a putea fi testate de copii, fiecare jucărie are alocată o zonă și este identificată printr-un număr natural. Organizatorii au hotărât eliminarea tuturor jucăriilor plasate pe diagonala secundară a tabloului și rearanjarea celor păstrate, prin deplasarea unora dintre acestea cu câte o poziție spre stânga, astfel încât să nu existe zone intermediare libere, ca în exemplu.\n\nScrieți un program C/C++ care citește de la tastatură numere naturale din intervalul [2,10^2], și anume n și elementele unui tablou bidimensional cu n linii și n coloane, reprezentând numerele de identificare ale jucăriilor, în ordinea plasării lor inițiale pe teren. Programul modifică apoi tabloul în memorie corespunzător hotărârii organizatorilor și afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: pentru n=4 și tabloul\n\n```text\n20 25 20 26\n36 16 48 52\n64 72 35 90\n85 36 12 25\n```\n\nse obține tabloul\n\n```text\n20 25 20\n36 16 52\n64 35 90\n36 12 25\n```"
+  },
+  "III.3": {
+   "statement": "Se citește de la tastatură un număr natural, n (n∈[1,10^9]), și se cere să se scrie în fișierul text bac.txt cel mai mare număr natural p cu proprietatea că numărul 26^p este divizor al numărului obținut prin calcularea produsului 1·2·3·...·n.\n\nProiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă n=28, atunci fișierul conține numărul 2 (26²=676 este divizor al lui 1·2·3·...·28 = 304888344611713860501504000000).\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

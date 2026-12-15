@@ -1,0 +1,149 @@
+{
+ "paper": "2024 Simulation",
+ "items": {
+  "I.1": {
+   "statement": "Indicați valoarea expresiei C/C++ alăturate.\n\n```cpp\n6.3/20+24\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0"
+    },
+    {
+     "letter": "b",
+     "text": "24"
+    },
+    {
+     "letter": "c",
+     "text": "24.315"
+    },
+    {
+     "letter": "d",
+     "text": "24.9"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nvoid f(int x)\n{ if(x>=24)\n    if(x%2==0)\n    { cout<<2;      // sau printf(\"2\");\n      f(x/2);\n    }\n    else\n    { f(x/2);\n      cout<<4;      // sau printf(\"4\");\n    }\n  else cout<<0;     // sau printf(\"0\");\n}\n```\n\nApel: `f(2024);`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "04424222"
+    },
+    {
+     "letter": "b",
+     "text": "22220444"
+    },
+    {
+     "letter": "c",
+     "text": "22242440"
+    },
+    {
+     "letter": "d",
+     "text": "44402222"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking se generează toate variantele prin care patru persoane pot plăti o consumație totală de 24 de lei în următoarele condiții:\n- fiecare plătește o sumă nenulă, strict mai mică decât 10;\n- primul plătește mai puțin decât al doilea, al doilea mai puțin decât al treilea, iar acesta mai puțin decât al patrulea.\n\nO soluție constă în patru valori, reprezentând, în ordine, sumele plătite de fiecare dintre cele patru persoane. Primele patru soluții generate sunt, în această ordine: (1, 6, 8, 9), (2, 5, 8, 9), (2, 6, 7, 9), (3, 4, 8, 9). Indicați soluția generată imediat după (3, 6, 7, 8).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(3, 5, 7, 9)"
+    },
+    {
+     "letter": "b",
+     "text": "(4, 5, 6, 9)"
+    },
+    {
+     "letter": "c",
+     "text": "(4, 5, 7, 8)"
+    },
+    {
+     "letter": "d",
+     "text": "(5, 5, 6, 8)"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "În declararea de mai jos, câmpurile structurii memorează date referitoare la un joc video: categoria, numărul de niveluri de dificultate (maximum cinci) și numărul maxim de puncte care pot fi obținute la fiecare nivel. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul maxim de puncte care se pot obține pe nivelul notat cu 2 este strict mai mare decât 4.\n\n```cpp\nstruct joc\n{ int categorie, nrNiveluri;\n  int puncte[5];\n} g;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`joc(puncte[2])>4`"
+    },
+    {
+     "letter": "b",
+     "text": "`puncte.joc[2]>4`"
+    },
+    {
+     "letter": "c",
+     "text": "`puncte[2].g>4`"
+    },
+    {
+     "letter": "d",
+     "text": "`g.puncte[2]>4`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Într-un oraș sunt 5 parcuri, notate cu A, B, C, D și E, care sunt conectate prin piste pentru biciclete, pe care se circulă într-un singur sens, astfel: o pistă de la parcul A către parcul B, o pistă de la parcul B către parcul E, o pistă de la parcul C către parcul D, o pistă de la parcul D către parcul C, o pistă de la parcul E către parcul A, o pistă de la parcul E către parcul C și o pistă de la parcul E către parcul D. Indicați numărul minim de piste pentru care trebuie schimbat sensul de circulație, astfel încât graful orientat obținut, în care parcurile reprezintă vârfurile, iar pistele reprezintă arcele, să fie tare conex.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns←0; d←2\ncât timp d*d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    n←[n/d]; p←1\n  s←s+d*p; d←d+1\ndacă n≠1 atunci\n  s←s+n\nscrie s\n```\n\nScrieți valoarea afișată în urma executării algoritmului dacă se citește numărul 32625.",
+   "typed_answer": "37"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns←0; d←2\ncât timp d*d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    n←[n/d]; p←1\n  s←s+d*p; d←d+1\ndacă n≠1 atunci\n  s←s+n\nscrie s\n```\n\nScrieți două numere din intervalul [10,100] care pot fi citite pentru variabila n, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze valoarea 2.",
+   "accepted": [
+    "16",
+    "32",
+    "64"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns←0; d←2\ncât timp d*d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    n←[n/d]; p←1\n  s←s+d*p; d←d+1\ndacă n≠1 atunci\n  s←s+n\nscrie s\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns←0; d←2\ncât timp d*d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    n←[n/d]; p←1\n  s←s+d*p; d←d+1\ndacă n≠1 atunci\n  s←s+n\nscrie s\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat a doua structură `cât timp…execută` cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (8,1,4,5,0,9,4,5,4,3). Enumerați toate nodurile arborelui care au câte un singur descendent direct („fiu”).",
+   "typed_answer": "1 3 8 9"
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate începând de la 0, având inițial toate elementele egale cu 1. Scrieți secvența de instrucțiuni C/C++ de mai jos, înlocuind punctele de suspensie cu instrucțiuni adecvate, dintre care cel mult patru de atribuire, astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul de mai jos.\n\n```cpp\nfor(i=0;i<5;i++)\n  for(j=0;j<5;j++)\n    ..................\n```\n\nTabloul care trebuie obținut:\n\n```text\n0 0 0 0 0\n0 2 2 2 2\n0 2 4 4 4\n0 2 4 6 6\n0 2 4 6 8\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul `Impare` are un parametru, `n`, prin care primește un număr natural (n∈[1,10^4]). Subprogramul returnează numărul obținut prin duplicarea fiecărei cifre impare a lui n sau -1 dacă acesta nu are nicio cifră impară. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=3361, subprogramul returnează 3333611."
+  },
+  "III.2": {
+   "statement": "Un șablon este un text în care cuvintele sunt separate prin câte un spațiu și sunt formate fie numai din litere mici și mari ale alfabetului englez, fie numai din caractere `*`, în ultimul caz numindu-se cuvinte generice. Lungimea unui cuvânt este egală cu numărul de caractere care îl compun.\n\nUn computer generează o frază pe baza unui astfel de șablon, prin înlocuirea fiecărui cuvânt generic cu unul dintre cuvintele de aceeași lungime, preluat dintr-o listă dată.\n\nScrieți un program C/C++ care citește de la tastatură un număr natural, n (n∈[1,100]), și o listă de n cuvinte, urmată de un șablon de tipul precizat. Fiecare cuvânt din listă este format din maximum 10 litere mici și mari ale alfabetului englez și la citire este introdus singur pe linie. Șablonul conține maximum 100 de caractere. Programul obține în memorie și apoi afișează pe ecran una dintre frazele care pot fi generate pe baza șablonului și a listei citite sau mesajul `imposibil` dacă nu se poate genera o astfel de frază.\n\nExemplu: dacă n=6, iar lista de cuvinte este\n\n```text\nrece\nplacuta\nacasa\ncalduta\ninnorata\nsoare\n```\n\npentru șablonul `Era o vreme ******* si ***** din belsug *****` se generează fraza `Era o vreme placuta si soare din belsug soare` sau fraza `Era o vreme calduta si soare din belsug acasa` etc., iar pentru șablonul `*** o vreme ******* si ************` se afișează mesajul `imposibil`"
+  },
+  "III.3": {
+   "statement": "Un șir se numește de tip api dacă numărul de apariții ale fiecărui termen este mai mic sau egal cu acel termen și are o paritate egală cu a acestuia.\n\nFișierul `bac.in` conține un șir de cel mult 10^6 numere naturale din intervalul [1,10^3], separate prin câte un spațiu. Se cere să se afișeze pe ecran mesajul `DA`, dacă șirul este de tip api, sau mesajul `NU` în caz contrar. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele `6 27 2 6 27 6 6 14 14 2 27` se afișează pe ecran `DA` (termenul par 6 apare de 4 ori, 4 fiind tot număr par și 4≤6, termenii pari 2 și 14 apar de câte 2 ori, 2 fiind tot număr par și 2≤2, respectiv 2≤14, iar termenul impar 27 apare de 3 ori, 3 fiind tot număr impar și 3≤27).\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

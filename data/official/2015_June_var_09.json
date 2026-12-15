@@ -1,0 +1,127 @@
+{
+ "paper": "2015 June var 09",
+ "items": {
+  "I.1": {
+   "statement": "Variabila întreagă `x` memorează un număr natural cu cel puțin patru cifre nenule distincte. Expresia C/C++ a cărei valoare este egală cu cifra sutelor acestui număr este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x/100`"
+    },
+    {
+     "letter": "b",
+     "text": "`x%100`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x/10)%10`"
+    },
+    {
+     "letter": "d",
+     "text": "`(x/100)%10`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k\n  (numere naturale, k>1)\npm←0\ni←1\ncât timp i≤n execută\n  x←i\n  p←0\n  cât timp x%k=0 execută\n    x←[x/k]\n    p←p+1\n  sfârșit cât timp\n  dacă p>pm atunci\n    pm←p\n  sfârșit dacă\n  i←i+1\nsfârșit cât timp\nscrie pm\n```\n\na) Scrieți valoarea afișată dacă se citesc, în această ordine, numerele 7 și 2.",
+   "typed_answer": "2"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k\n  (numere naturale, k>1)\npm←0\ni←1\ncât timp i≤n execută\n  x←i\n  p←0\n  cât timp x%k=0 execută\n    x←[x/k]\n    p←p+1\n  sfârșit cât timp\n  dacă p>pm atunci\n    pm←p\n  sfârșit dacă\n  i←i+1\nsfârșit cât timp\nscrie pm\n```\n\nb) Dacă pentru variabila k se citește numărul 5, scrieți cea mai mică și cea mai mare valoare care pot fi citite pentru variabila n astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 3.",
+   "typed_answer": "125 624"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k\n  (numere naturale, k>1)\npm←0\ni←1\ncât timp i≤n execută\n  x←i\n  p←0\n  cât timp x%k=0 execută\n    x←[x/k]\n    p←p+1\n  sfârșit cât timp\n  dacă p>pm atunci\n    pm←p\n  sfârșit dacă\n  i←i+1\nsfârșit cât timp\nscrie pm\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind prima structură cât timp...execută cu o structură repetitivă de tip pentru...execută."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k\n  (numere naturale, k>1)\npm←0\ni←1\ncât timp i≤n execută\n  x←i\n  p←0\n  cât timp x%k=0 execută\n    x←[x/k]\n    p←p+1\n  sfârșit cât timp\n  dacă p>pm atunci\n    pm←p\n  sfârșit dacă\n  i←i+1\nsfârșit cât timp\nscrie pm\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Variabila `c`, declarată alăturat, memorează titlul și prețul unei cărți. Expresia C/C++ a cărei valoare reprezintă prețul cărții respective majorat cu 50% este:\n\n```cpp\nstruct carte\n{ char titlu[21];\n  float pret;\n} c;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`c.pret*3/2`"
+    },
+    {
+     "letter": "b",
+     "text": "`pret.c*3/2`"
+    },
+    {
+     "letter": "c",
+     "text": "`c(pret)*3/2`"
+    },
+    {
+     "letter": "d",
+     "text": "`pret[c]*3/2`"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.2": {
+   "statement": "Un arbore cu 37 de noduri, numerotate de la 1 la 37, are ca rădăcină nodul numerotat cu 1, iar tatăl fiecărui nod `i` (`i∈[2,37]`) este numerotat cu partea întreagă a rădăcinii pătrate a lui `i` ([√i]). Numărul de frunze ale arborelui este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "36"
+    },
+    {
+     "letter": "b",
+     "text": "31"
+    },
+    {
+     "letter": "c",
+     "text": "21"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.3": {
+   "statement": "Un graf neorientat cu 8 noduri, numerotate de la 1 la 8, are muchiile [1,2], [1,6], [4,6], [3,6], [6,5], [5,3], [3,4], [7,8], [8,2]. Enumerați trei noduri care nu aparțin niciunui ciclu în acest graf.",
+   "note": "any three of 1, 2, 7, 8 accepted by the barem"
+  },
+  "II.4": {
+   "statement": "Fiind date două șiruri de caractere `a` și `b`, îl numim pe `a` prefix al lui `b` dacă `a` este egal cu `b` sau dacă `b` se poate obține din `a` prin alipirea la dreapta a unor noi caractere.\n\nVariabilele `a` și `b` pot memora câte un șir cu cel mult 20 de caractere. Știind că variabila `b` a fost inițializată cu un șir format dintr-un număr par de caractere, scrieți o secvență de instrucțiuni în urma executării căreia variabila `a` să memoreze un prefix al lui `b` a cărui lungime să fie jumătate din lungimea lui `b`.\n\nExemplu: dacă `b` memorează șirul `aurari`, atunci `a` memorează șirul `aur`."
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural, `n` (`n∈[2,20]`), apoi `n` numere naturale din intervalul [0,10⁴], reprezentând, de la stânga la dreapta, în această ordine, valorile elementelor aflate pe prima linie a unui tablou bidimensional cu `n` linii și `n` coloane. Programul construiește în memorie tabloul, inițializând celelalte elemente, astfel încât fiecare linie să se obțină prin permutarea circulară a elementelor liniei anterioare, de la stânga spre dreapta, cu o poziție, ca în exemplu.\n\nProgramul afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: dacă se citesc numerele `n=4`, apoi `1, 1, 3, 2`, se obține tabloul:\n\n```text\n1 1 3 2\n2 1 1 3\n3 2 1 1\n1 3 2 1\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking, se generează toate numerele naturale din intervalul [100,999] care au suma cifrelor egală cu 5. Primele cinci soluții obținute sunt, în această ordine: 104, 113, 122, 131, 140. Utilizând același algoritm, se generează toate numerele naturale din intervalul [1000,9999] care au suma cifrelor egală cu 6. Al treilea număr generat este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1005"
+    },
+    {
+     "letter": "b",
+     "text": "1023"
+    },
+    {
+     "letter": "c",
+     "text": "1031"
+    },
+    {
+     "letter": "d",
+     "text": "1041"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Subprogramul `F` este definit mai jos. Scrieți ce se afișează în urma apelului `F('d');`\n\n```cpp\nvoid F(char c)\n{ if(c>='a')\n  { cout<<c;  |  printf(\"%c\",c);\n    F(c-1);\n  }\n}\n```",
+   "typed_answer": "dcba"
+  },
+  "III.3": {
+   "statement": "Șirul lui Fibonacci (1, 1, 2, 3, 5, 8, 13, 21, ...) se definește astfel: f₁=1, f₂=1 și fᵢ=fᵢ₋₁+fᵢ₋₂ pentru orice număr natural `i`, `i≥3`.\n\nSubprogramul `Fibo` are un singur parametru, `n`, prin care primește un număr natural (`n∈[1,30]`). Subprogramul returnează al `n`-lea termen impar al șirului lui Fibonacci.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă `n=6`, subprogramul returnează numărul 21."
+  },
+  "III.4": {
+   "statement": "Fișierul `bac.txt` conține un șir de cel mult un milion de numere naturale din intervalul [0,10²], separate prin câte un spațiu.\n\nSe cere să se determine toate perechile distincte formate din termeni ai șirului aflat în fișier, `x` și `y` (`y-x≥2`), astfel încât să nu existe niciun termen al șirului care să aparțină intervalului (x,y). Numerele din fiecare pereche sunt afișate pe câte o linie a ecranului, în ordine strict crescătoare, separate printr-un spațiu, iar dacă nu există nicio astfel de pereche, se afișează pe ecran mesajul `nu exista`. Pentru determinarea numerelor cerute utilizați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele\n\n```text\n5 9 0 8 10 11 12 13 15 14 6 7 40 10 0 0 5 41 95 7\n```\n\natunci pe ecran se afișează, nu neapărat în această ordine, perechile:\n\n```text\n0 5\n15 40\n41 95\n```\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

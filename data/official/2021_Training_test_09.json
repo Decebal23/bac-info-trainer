@@ -1,0 +1,145 @@
+{
+ "paper": "2021 Training test 09",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg și memorează un număr natural de cel puțin două cifre. Indicați o instrucțiune C/C++ în urma executării căreia se memorează în variabila x numărul obținut din valoarea sa inițială, prin inserarea cifrei 4 între cifra zecilor și cifra unităților.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x=(x/10*10+4)*10+x%10;`"
+    },
+    {
+     "letter": "b",
+     "text": "`x=x/10+4+x%10;`"
+    },
+    {
+     "letter": "c",
+     "text": "`x=(x%10*10+4)*10+x/10;`"
+    },
+    {
+     "letter": "d",
+     "text": "`x=(x/10+4)*10+x%10;`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a planta de-a lungul unei străzi cinci arbori din mulțimea {salcie, carpen, larice, fag, ulm}. Două soluții sunt diferite dacă ordinea arborilor diferă. Primele patru soluții obținute sunt, în această ordine: (salcie, carpen, larice, fag, ulm), (salcie, carpen, larice, ulm, fag), (salcie, carpen, fag, larice, ulm), (salcie, carpen, fag, ulm, larice). Indicați antepenultima soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(ulm, fag, larice, salcie, carpen)"
+    },
+    {
+     "letter": "b",
+     "text": "(ulm, salcie, larice, fag, carpen)"
+    },
+    {
+     "letter": "c",
+     "text": "(ulm, fag, carpen, larice, salcie)"
+    },
+    {
+     "letter": "d",
+     "text": "(ulm, fag, carpen, salcie, larice)"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Indicați o declarare corectă pentru o variabilă x care să memoreze simultan tensiunea electrică (număr întreg) și intensitatea curentului electric (număr real) într-un circuit.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "```cpp\nstruct circuit\n{ int x.tensiune;\n  double x.intensitate;\n};\n```"
+    },
+    {
+     "letter": "b",
+     "text": "```cpp\nstruct x\n{ int tensiune;\n  double intensitate;\n};\n```"
+    },
+    {
+     "letter": "c",
+     "text": "```cpp\nint x.tensiune;\ndouble x.intensitate;\n```"
+    },
+    {
+     "letter": "d",
+     "text": "```cpp\nstruct\n{ int tensiune;\n  double intensitate;\n} x;\n```"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.4": {
+   "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nUn arbore are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Indicați două noduri care pot fi alese drept rădăcină astfel încât, pentru fiecare dintre arborii obținuți, pe nivelul 2 să fie un număr maxim de noduri.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "3,5"
+    },
+    {
+     "letter": "b",
+     "text": "4,7"
+    },
+    {
+     "letter": "c",
+     "text": "5,7"
+    },
+    {
+     "letter": "d",
+     "text": "6,8"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat cu 5 noduri, numerotate de la 1 la 5, are muchiile [2,5], [3,1], [5,3], [5,4]. Indicați numărul minim de muchii care pot fi adăugate, astfel încât în graful obținut să existe cel puțin un ciclu elementar care să conțină toate nodurile acestuia.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu x%y restul împărțirii numărului natural x la numărul natural, nenul, y.\n\n```text\ncitește n (număr natural nenul)\npentru i←1,n execută\n   pentru j←i,n execută\n      scrie '+'\n   dacă i%2≠0 atunci\n      scrie '@'\n```\n\n**a.** Scrieți ce se va afișa în urma executării algoritmului dacă se citește numărul 3. (6p.)",
+   "typed_answer": "+++@+++@"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu x%y restul împărțirii numărului natural x la numărul natural, nenul, y.\n\n```text\ncitește n (număr natural nenul)\npentru i←1,n execută\n   pentru j←i,n execută\n      scrie '+'\n   dacă i%2≠0 atunci\n      scrie '@'\n```\n\n**b.** Scrieți toate valorile care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, numărul total de caractere + (plus) afișate să fie cuprins în intervalul închis [10,20]. (6p.)",
+   "typed_answer": "4 5"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu x%y restul împărțirii numărului natural x la numărul natural, nenul, y.\n\n```text\ncitește n (număr natural nenul)\npentru i←1,n execută\n   pentru j←i,n execută\n      scrie '+'\n   dacă i%2≠0 atunci\n      scrie '@'\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu x%y restul împărțirii numărului natural x la numărul natural, nenul, y.\n\n```text\ncitește n (număr natural nenul)\npentru i←1,n execută\n   pentru j←i,n execută\n      scrie '+'\n   dacă i%2≠0 atunci\n      scrie '@'\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat doar una dintre structurile pentru...execută cu o structură repetitivă de tip cât timp...execută. (6p.)"
+  },
+  "II.2": {
+   "statement": "Subprogramul f este definit alăturat. Scrieți toate valorile naturale din intervalul [1,10] pe care le poate avea x, astfel încât valoarea lui f(10,x) să fie un număr strict mai mare decât 20. (6p.)\n\n```cpp\nint f(int a,int b)\n{ if(a>b) return a/b+f(a-b,b);\n  if(a<b) return b/a+f(a,b-a);\n  return 1;\n}\n```",
+   "typed_answer": "1 9"
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 4 linii și 5 coloane, numerotate începând de la 0, cu elemente numere întregi, inițial toate nule. Fără a utiliza alte variabile decât cele menționate, scrieți secvența de mai jos astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul de mai jos (completați instrucțiunea care lipsește, marcată cu puncte). (6p.)\n\n```cpp\nfor(i=0;i<4;i++)\n  for(j=0;j<5;j++)\n    .................\n```\n\n```text\n0 1 2 0 1\n1 2 0 1 2\n2 0 1 2 0\n0 1 2 0 1\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul divizor are patru parametri:\n- a, b și k, prin care primește câte un număr natural (a∈[0,10⁹], b∈[a,10⁹], k∈[1,9]);\n- nr, prin care furnizează numărul de valori naturale din intervalul [a,b] care sunt divizibile cu k și au ultima cifră egală cu k.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă a=3, b=50 și k=4, în urma apelului, nr=3 (pentru numerele 4, 24, 44). (10p.)"
+  },
+  "III.2": {
+   "statement": "Într-un text cu cel mult 10² caractere, cuvintele sunt formate din litere mici ale alfabetului englez și sunt separate prin câte un spațiu. Scrieți un program C/C++ care citește de la tastatură un text de tipul precizat și afișează pe ecran, pe linii separate, toate cuvintele sale care conțin o singură vocală distinctă, ca în exemplu.\n\nDacă nu există niciun astfel de cuvânt, se afișează pe ecran mesajul `nu exista`. Se consideră vocale literele din mulțimea a, e, i, o, u.\n\nExemplu: pentru textul `a plantat cinci lalele visinii sau rosii` se afișează pe ecran, nu neapărat în această ordine, cuvintele de mai jos. (10p.)\n\n```text\na\nplantat\ncinci\nvisinii\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul numere.txt conține cel mult 10⁵ numere naturale din intervalul [1,10⁹], câte unul pe fiecare linie. Se cere să se afișeze pe ecran cel mai mare număr care se poate forma cu toate cifrele care apar în numerele din fișier, ca în exemplu.\n\nProiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul are conținutul de mai jos, se afișează `9988887766333220`\n\n```text\n263\n39628\n79\n887308\n```\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

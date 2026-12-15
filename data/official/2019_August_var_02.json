@@ -1,0 +1,151 @@
+{
+ "paper": "2019 August var 02",
+ "items": {
+  "I.1": {
+   "statement": "O expresie C/C++ care are valoarea 0 este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`'m'<'n'`"
+    },
+    {
+     "letter": "b",
+     "text": "`'m'=='M'`"
+    },
+    {
+     "letter": "c",
+     "text": "`'M'=='m'+'N'-'n'`"
+    },
+    {
+     "letter": "d",
+     "text": "`'N'=='M'+1`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nf(75,30);\n```\n\n```cpp\nvoid f(int i, int j)\n{ cout<<i<<\" \"; | printf(\"%d \",i);\n  if(i!=j)\n   { if(i<j){ i=i+j; j=i-j; i=i-j; }\n     f(i-j,j);\n   }\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`75 30 45`"
+    },
+    {
+     "letter": "b",
+     "text": "`75 45 15`"
+    },
+    {
+     "letter": "c",
+     "text": "`75 45 15 15`"
+    },
+    {
+     "letter": "d",
+     "text": "`75 30 45 15`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking, se generează toate torturile formate din trei straturi de tipuri distincte de cremă din mulțimea { caramel, ciocolată, frișcă, nuci, vanilie }. Ultimul strat este de frișcă sau de vanilie, iar aceste tipuri de cremă nu pot apărea pe primele două straturi. Două torturi cu straturi din aceleași tipuri de cremă sunt diferite dacă acestea sunt dispuse în altă ordine. Primele patru soluții generate sunt, în această ordine: (caramel, ciocolată, frișcă), (caramel, ciocolată, vanilie), (caramel, nuci, frișcă), (caramel, nuci, vanilie). A cincea soluție este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(ciocolată, caramel, frișcă)"
+    },
+    {
+     "letter": "b",
+     "text": "(ciocolată, nuci, frișcă)"
+    },
+    {
+     "letter": "c",
+     "text": "(nuci, caramel, vanilie)"
+    },
+    {
+     "letter": "d",
+     "text": "(nuci, ciocolată, vanilie)"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Numărul de noduri ale unui arbore cu 4 muchii este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Valorile care pot reprezenta gradele nodurilor unui graf neorientat, cu 6 noduri, sunt:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1,0,0,2,2,2"
+    },
+    {
+     "letter": "b",
+     "text": "2,2,3,4,0,3"
+    },
+    {
+     "letter": "c",
+     "text": "2,2,5,5,0,1"
+    },
+    {
+     "letter": "d",
+     "text": "6,5,4,3,2,1"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nm ← 0; x ← 1\ncât timp x ≤ 9 execută\n  cp ← n\n  cât timp cp ≠ 0 execută\n    dacă cp%10 = x atunci\n      m ← m*10+x\n    cp ← [cp/10]\n  x ← x+1\nscrie m\n```\n\nScrieți valoarea afișată dacă se citește numărul 27102.",
+   "typed_answer": "1227"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nm ← 0; x ← 1\ncât timp x ≤ 9 execută\n  cp ← n\n  cât timp cp ≠ 0 execută\n    dacă cp%10 = x atunci\n      m ← m*10+x\n    cp ← [cp/10]\n  x ← x+1\nscrie m\n```\n\nScrieți trei numere distincte din intervalul [10,9999] care pot fi citite, astfel încât în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 11.",
+   "accepted": [
+    "11",
+    "101",
+    "110",
+    "1001",
+    "1010",
+    "1100"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nm ← 0; x ← 1\ncât timp x ≤ 9 execută\n  cp ← n\n  cât timp cp ≠ 0 execută\n    dacă cp%10 = x atunci\n      m ← m*10+x\n    cp ← [cp/10]\n  x ← x+1\nscrie m\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nm ← 0; x ← 1\ncât timp x ≤ 9 execută\n  cp ← n\n  cât timp cp ≠ 0 execută\n    dacă cp%10 = x atunci\n      m ← m*10+x\n    cp ← [cp/10]\n  x ← x+1\nscrie m\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind prima structură cât timp...execută cu o structură de tip pentru...execută."
+  },
+  "II.2": {
+   "statement": "Fiind date două șiruri de caractere a și b, îl numim pe a sufix al lui b dacă a este egal cu b sau dacă b se poate obține din a prin alipirea la stânga a unor noi caractere.\n\nVariabilele a și b pot memora câte un șir cu cel mult 20 de caractere. Scrieți o secvență de instrucțiuni în urma executării căreia variabila a să memoreze un sufix al lui b format din trei caractere, sau șirul `nedeterminat`, dacă nu există un astfel de sufix.\n\nExemplu: dacă b memorează șirul `centaur`, atunci a memorează șirul `aur`, iar dacă b memorează șirul `au`, atunci a memorează șirul `nedeterminat`."
+  },
+  "II.3": {
+   "statement": "În declarările alăturate, variabila p memorează coordonatele unui punct în sistemul de coordonate xOy, iar variabila c memorează datele caracteristice ale unui cerc: lungimea razei și coordonatele centrului său. Scrieți o expresie care are valoarea 1 dacă și numai dacă punctul corespunzător variabilei p coincide cu centrul cercului corespunzător variabilei c.\n\n```cpp\nstruct punct\n{  int x,y;\n}p;\nstruct cerc\n{  struct punct centru;\n   float raza;\n}c;\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul `MaxImp` are doi parametri, a și b, prin care primește câte un număr natural (2≤a<b≤400). Subprogramul returnează cel mai mare număr natural din intervalul [a,b] pentru care produsul divizorilor săi impari pozitivi este strict mai mare decât el însuși sau 0, dacă nu există niciun astfel de număr. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă a=14 și b=19, atunci subprogramul returnează 18 (1·3·9=27>18)."
+  },
+  "III.2": {
+   "statement": "Numim pătrat de dimensiune m al unui tablou bidimensional tabloul obținut din acesta păstrând doar elementele aflate pe primele m linii și pe primele m coloane ale sale.\n\nScrieți un program C/C++ care citește de la tastatură un număr natural, n (n∈[2,20]), apoi elementele unui tablou bidimensional cu n linii și n coloane, numere naturale din intervalul [0,10^4]. Programul determină un pătrat de dimensiune maximă al tabloului citit, cu toate elementele egale, și afișează pe ecran valoarea acestei dimensiuni.\n\nExemplu: pentru n=5 și tabloul alăturat, se afișează pe ecran 3.\n\n```text\n2 2 2 2 2\n2 2 2 2 8\n2 2 2 2 2\n2 1 2 8 7\n3 5 2 1 2\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul bac.txt conține un șir de cel puțin două și cel mult 10^6 numere naturale din intervalul [0,10^3], separate prin câte un spațiu. Șirul are cel puțin un termen par și cel puțin un termen impar. Se cere să se afișeze pe ecran termenii șirului, separați prin câte un spațiu, astfel încât toți cei impari să apară înaintea tuturor celor pari, și atât subșirul format din cei impari, cât și subșirul format din cei pari, să fie în ordine crescătoare, ca în exemplu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele `12 2 3 1 2 5` se afișează pe ecran: `1 3 5 2 2 12`\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

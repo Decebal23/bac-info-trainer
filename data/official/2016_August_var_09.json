@@ -1,0 +1,128 @@
+{
+ "paper": "2016 August var 09",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele `x` și `y` sunt de tip real. Expresia C/C++ alăturată este echivalentă cu expresia:\n\n```cpp\n!(x>0 && y>0)\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x<=0 || y<=0`"
+    },
+    {
+     "letter": "b",
+     "text": "`x<=0 && y<=0`"
+    },
+    {
+     "letter": "c",
+     "text": "`x>0 || y>0`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x>0) && !(y>0)`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n   (număr natural nenul)\np←0\npentru i←1,n execută\n  m←i\n  cât timp m%2=0 execută\n    m←[m/2]\n  sfârșit cât timp\n  dacă m=1 atunci\n    p←i\n  sfârșit dacă\nsfârșit pentru\nscrie p\n```\n\na) Scrieți valoarea afișată în urma executării algoritmului dacă se citește numărul 12.",
+   "typed_answer": "8"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n   (număr natural nenul)\np←0\npentru i←1,n execută\n  m←i\n  cât timp m%2=0 execută\n    m←[m/2]\n  sfârșit cât timp\n  dacă m=1 atunci\n    p←i\n  sfârșit dacă\nsfârșit pentru\nscrie p\n```\n\nb) Scrieți cel mai mic și cel mai mare număr care pot fi citite, astfel încât, pentru fiecare dintre acestea, valoarea afișată să fie 16.",
+   "typed_answer": "16 31"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n   (număr natural nenul)\np←0\npentru i←1,n execută\n  m←i\n  cât timp m%2=0 execută\n    m←[m/2]\n  sfârșit cât timp\n  dacă m=1 atunci\n    p←i\n  sfârșit dacă\nsfârșit pentru\nscrie p\n```\n\nc) Scrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind structura pentru...execută cu o structură repetitivă cu test final."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n   (număr natural nenul)\np←0\npentru i←1,n execută\n  m←i\n  cât timp m%2=0 execută\n    m←[m/2]\n  sfârșit cât timp\n  dacă m=1 atunci\n    p←i\n  sfârșit dacă\nsfârșit pentru\nscrie p\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "În declararea alăturată, câmpurile `x` și `y` ale înregistrării reprezintă numărătorul, respectiv numitorul unei fracții. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă fracția memorată în variabila `f` are valoarea 1.\n\n```cpp\nstruct fractie {\n    int x,y;\n} f;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(int x).f==(int y).f`"
+    },
+    {
+     "letter": "b",
+     "text": "`x.f.fractie==y.f.fractie`"
+    },
+    {
+     "letter": "c",
+     "text": "`f.x==f.y`"
+    },
+    {
+     "letter": "d",
+     "text": "`x.y==y.x`"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.2": {
+   "statement": "Matricea de adiacență a unui graf neorientat cu 7 noduri are 10 elemente nenule. Numărul maxim de componente conexe ale grafului este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "În secvența de instrucțiuni de mai jos variabilele `s1` și `s2` memorează câte un șir cu cel mult 20 de caractere. Scrieți ce se afișează pe ecran în urma executării secvenței.\n\n```cpp\nstrcpy(s1,\"bacalaureat\");\ncout<<strlen(s1);  |  printf(\"%d\",strlen(s1));\nstrcpy(s2,s1+5); s2[3]='\\0';\ncout<<s2;  |  printf(\"%s\",s2);\n```\n\n(Variantele separate prin `|` sunt pentru C++, respectiv C.)",
+   "typed_answer": "11lau"
+  },
+  "II.4": {
+   "statement": "Într-un graf orientat cu 7 vârfuri, numerotate de la 1 la 7, pentru oricare două vârfuri ale sale `i` și `j` există arcul `(i,j)` fie dacă `j` este divizor al lui `i` (`i≠j`), fie dacă `i` și `j` au aceeași paritate, iar `i<j`. Enumerați vârfurile pentru care gradul interior este mai mare sau egal cu cel exterior.",
+   "typed_answer": "1 5 7"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură numere naturale din intervalul [3,10²], în această ordine: `n` și `m`, apoi elementele unui tablou bidimensional cu `n` linii și `m` coloane, iar la final un număr `x`.\n\nProgramul afișează pe ecran mesajul `DA`, dacă există cel puțin un element egal cu `x` aflat pe conturul tabloului (format din prima linie, ultima linie, prima coloană și ultima coloană), sau mesajul `NU` în caz contrar.\n\nExemplu: pentru `n=4`, `m=5`, tabloul alăturat și `x=12`, se afișează pe ecran mesajul `DA`.\n\n```text\n12  5 12 11  4\n 3 20 10 20 12\n 4  5 30 12  6\n 8 13  7 12 14\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramele `f1` și `f2` sunt definite mai jos.\n\n```cpp\nint f1(int n)\n{ if(n==0) return 1;\n  else return n*f1(n-1);\n}\nint f2(int n)\n{ if(n!=1) return n*f2(n-1);\n  else return 0;\n}\n```\n\nLa apel, pentru parametrul `n=5`, returnează valoarea 120:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "atât `f1`, cât și `f2`"
+    },
+    {
+     "letter": "b",
+     "text": "numai `f1`"
+    },
+    {
+     "letter": "c",
+     "text": "numai `f2`"
+    },
+    {
+     "letter": "d",
+     "text": "nici `f1`, nici `f2`"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Utilizând metoda backtracking se generează în ordine lexicografică toate șirurile de 5 litere distincte din mulțimea {C, A, R, T, E}, astfel încât în fiecare șir litera T precede litera A. Primele trei soluții generate sunt, în această ordine: `CERTA`, `CETAR`, `CETRA`. Scrieți cea de a patra și cea de a cincea soluție, în ordinea generării acestora.",
+   "typed_answer": "CRETA CRTAE"
+  },
+  "III.3": {
+   "statement": "Subprogramul `duplicare` are doi parametri:\n- `n`, prin care primește un număr natural (`n∈[1,10⁴]`);\n- `d`, prin care furnizează numărul obținut prin duplicarea fiecărei cifre pare a lui `n` sau `-1` dacă acesta nu are nicio cifră pară.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă `n=2380`, după apel `d=2238800`."
+  },
+  "III.4": {
+   "statement": "Fișierul `bac.txt` conține un șir de cel mult 10⁶ numere naturale distincte din intervalul [0,10⁹]. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se determine cei mai mari doi termeni pari din șir care sunt precedați de doar trei termeni impari. Termenii determinați se afișează pe ecran, în ordine strict crescătoare, separați printr-un spațiu, iar dacă în șir nu există doi astfel de termeni, se afișează pe ecran mesajul `Nu exista`.\n\nPentru determinarea termenilor ceruți se utilizează un algoritm eficient din punctul de vedere al spațiului de memorie și al timpului de executare.\n\nExemplu: dacă fișierul conține numerele\n\n```text\n4 3 5 312 27 30 14 212 11 15 17 400\n```\n\nse afișează pe ecran numerele `30 212` (4 este precedat de 0 numere impare, 312 este precedat de 2 numere impare, 30, 14 și 212 sunt precedate de 3 numere impare, iar 400 este precedat de 6 numere impare; dintre numerele 30, 14 și 212 cele mai mari sunt 30 și 212).\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

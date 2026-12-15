@@ -1,0 +1,143 @@
+{
+ "paper": "2027 Model",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia C/C++ a cărei valoare este 0.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`27==27/(3*3*3)`"
+    },
+    {
+     "letter": "b",
+     "text": "`27==(27+1)/3*3`"
+    },
+    {
+     "letter": "c",
+     "text": "`27==27/3+27/3+27/3`"
+    },
+    {
+     "letter": "d",
+     "text": "`27==(27+2)/3+(27+1)/3+27/3`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Variabila p, declarată alăturat, memorează mărimea și prețul pentru fiecare dintre cele 100 de perechi de pantofi dintr-un magazin. Indicați expresia C/C++ prin care se accesează prețul celei de a treia perechi.\n\n```cpp\nstruct pantof\n{ int marime;\n  float pret;\n}p[100];\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`pret[2].p`"
+    },
+    {
+     "letter": "b",
+     "text": "`pret.p[2]`"
+    },
+    {
+     "letter": "c",
+     "text": "`p.pret[2]`"
+    },
+    {
+     "letter": "d",
+     "text": "`p[2].pret`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(97,0).\n\n```cpp\nint f(int n, int k)\n{ if(n==0) return 0;\n  else if(k*k<=n) return k+f(n/2,k+1);\n       else return k+f(n/2,n);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "10"
+    },
+    {
+     "letter": "b",
+     "text": "16"
+    },
+    {
+     "letter": "c",
+     "text": "19"
+    },
+    {
+     "letter": "d",
+     "text": "30"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking se generează toate seturile de echipamente pentru drumeție din mulțimea ordonată astfel: {rucsac (100 de lei), bocanci (200 de lei), lanternă (50 de lei), bidon (20 de lei), pelerină (100 de lei), busolă (50 de lei), hartă (30 de lei)}. Într-un set, echipamentele sunt distincte și costă, în total, 200 de lei. Două soluții diferă prin cel puțin un echipament. Primele trei soluții generate sunt, în această ordine: (rucsac, lanternă, bidon, hartă), (rucsac, lanternă, busolă), (rucsac, bidon, busolă, hartă). Indicați a șasea soluție.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(bocanci)"
+    },
+    {
+     "letter": "b",
+     "text": "(rucsac, pelerină)"
+    },
+    {
+     "letter": "c",
+     "text": "(lanternă, pelerină, busolă)"
+    },
+    {
+     "letter": "d",
+     "text": "(lanternă, bidon, pelerină, hartă)"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x, dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nUn arbore cu rădăcină are cinci niveluri. Nodurile de pe nivelul 2 au câte patru descendenți direcți („fii”), toate nodurile de pe același nivel au același număr de descendenți direcți și oricare două noduri aflate pe niveluri diferite au număr diferit de descendenți direcți. Indicați numărul de noduri de pe ultimul nivel, astfel încât numărul total de noduri ale arborelui să fie minim.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "16"
+    },
+    {
+     "letter": "b",
+     "text": "24"
+    },
+    {
+     "letter": "c",
+     "text": "32"
+    },
+    {
+     "letter": "d",
+     "text": "40"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y\n  (numere naturale)\nn ← 1\ncât timp x>0 execută\n  ok ← 1\n  cât timp ok=1 execută\n    dacă x%2=0 atunci\n      y ← y*y; x ← [x/2]\n    altfel\n      x ← x-1; ok ← 0\n  n ← n*y\nscrie n\n```\n\na. Scrieți valoarea afișată în urma executării algoritmului dacă se citesc, în această ordine, numerele 11, 2.",
+   "typed_answer": "2048"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y\n  (numere naturale)\nn ← 1\ncât timp x>0 execută\n  ok ← 1\n  cât timp ok=1 execută\n    dacă x%2=0 atunci\n      y ← y*y; x ← [x/2]\n    altfel\n      x ← x-1; ok ← 0\n  n ← n*y\nscrie n\n```\n\nb. Dacă primul număr citit este 3, scrieți două numere din intervalul [1,10] care pot fi citite pentru variabila y astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, numărul afișat să fie din intervalul [27,127]."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y\n  (numere naturale)\nn ← 1\ncât timp x>0 execută\n  ok ← 1\n  cât timp ok=1 execută\n    dacă x%2=0 atunci\n      y ← y*y; x ← [x/2]\n    altfel\n      x ← x-1; ok ← 0\n  n ← n*y\nscrie n\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y\n  (numere naturale)\nn ← 1\ncât timp x>0 execută\n  ok ← 1\n  cât timp ok=1 execută\n    dacă x%2=0 atunci\n      y ← y*y; x ← [x/2]\n    altfel\n      x ← x-1; ok ← 0\n  n ← n*y\nscrie n\n```\n\nd. Scrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat prima structură cât timp...execută cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Un graf orientat are 5 vârfuri, numerotate de la 1 la 5 și arcele (4,5), (2,1), (3,1), (1,4), (1,2), (5,3). Scrieți un drum cu lungimea minimum 3 și un circuit care nu este elementar."
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 8 linii și 8 coloane, numerotate de la 0, având inițial toate elementele egale cu -1.\n\nScrieți secvența de instrucțiuni C/C++ de mai jos, înlocuind punctele de suspensie cu instrucțiuni adecvate, dintre care cel mult trei de atribuire, astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul alăturat.\n\n```cpp\nfor(i=0;i<8;i++)\n  for(j=0;j<8;j++)\n     ......................\n```\n\nTabloul (8 linii, toate identice):\n\n```text\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n2 2 0 0 2 2 7 7\n```"
+  },
+  "III.1": {
+   "statement": "Un grădinar are un teren dreptunghiular pe care îl împarte în parcele pătrate, toate de latură egală, număr natural. Subprogramul **parcele** are doi parametri, **x** și **y**, prin care primește câte un număr natural din intervalul [1,10^4], reprezentând lățimea, respectiv lungimea terenului, măsurate în metri. Subprogramul afișează pe ecran, pentru fiecare variantă de împărțire a terenului, o pereche formată din numărul de parcele obținute și latura unei astfel de parcele, în această ordine. Valorile din pereche sunt separate prin expresia `cu latura`, iar fiecare pereche este urmată de simbolul punct și virgulă (;), ca în exemplu.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: pentru x=18 și y=24, se afișează pe ecran, cu perechile nu neapărat în această ordine:\n\n`432 cu latura 1;108 cu latura 2;48 cu latura 3;12 cu latura 6;`"
+  },
+  "III.2": {
+   "statement": "Într-un text de cel mult 200 de caractere, cuvintele sunt separate prin câte un spațiu și sunt formate din litere mici ale alfabetului englez, cifre și simboluri din mulțimea parantezelor: (, ), [, ], {, }.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul precizat și afișează pe ecran numărul cuvintelor care conțin atât paranteze, cât și litere, în număr egal.\n\nExemplu: pentru textul `a(b5) xyz [x1]y2 (x) {a6bc} 27 pq {ba}a)` se afișează pe ecran 3"
+  },
+  "III.3": {
+   "statement": "La un concurs, fiecare echipă are câte un indicativ, număr natural din intervalul [10,99]; indicativele sunt acordate la rând, în ordinea înscrierii. Fiecare echipă are de rezolvat câte trei probleme și fiecare problemă este evaluată cel mult o dată și notată cu un punctaj, număr natural din intervalul [0,99]. Rezultatul pentru fiecare problemă trimisă spre evaluare este înregistrat sub forma unui număr natural, format prin concatenarea, în această ordine, a numărului problemei (1, 2 sau 3), a punctajului obținut și a indicativului echipei. Problemele pentru care nu se trimit rezolvări spre evaluare sunt notate implicit cu câte 0 puncte. Clasamentul se face în funcție de punctajul total obținut, în ordine descrescătoare, la punctaj egal departajarea fiind în funcție de numărul de probleme cu punctaj 99, iar în caz de egalitate în funcție de ordinea înscrierii.\n\nFișierul bac.txt conține cel mult 10^6 numere naturale din intervalul [10^3,10^5), reprezentând rezultatele obținute la problemele evaluate. Numerele sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran indicativul primei echipe din clasament. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul are conținutul de mai jos, pe ecran se afișează 12 (primele cinci echipe din clasament sunt, în această ordine, 12, 15, 11, 10, 30, primele trei obținând câte 259 de puncte, primele două cu câte o problemă de punctaj 99 și prima echipă fiind înscrisă înaintea celei de a doua).\n\n```text\n19912 19910 28012\n38012 29011 3010 19015\n38011 37015 22030\n29915 29910 18911\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

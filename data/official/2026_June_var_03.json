@@ -1,0 +1,149 @@
+{
+ "paper": "2026 June var 03",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele x și y sunt întregi. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numerele naturale memorate în variabilele x și y au aceeași paritate.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(x*y)%2==0`"
+    },
+    {
+     "letter": "b",
+     "text": "`x%2==0 && y%2==0`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x+y)%2==0`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x%2==y%2)`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Subprogramul alăturat, f, este incomplet definit. Indicați expresia cu care pot fi înlocuite punctele de suspensie, astfel încât, în urma apelului de mai jos, să se afișeze 7.\n\n```cpp\nf(35,17);\n\nvoid f(int n, int d)\n{ if(n%d==0)\n    cout<<d;       // în C: printf(\"%d\",d);\n  else f(........);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`n+1,d+1`"
+    },
+    {
+     "letter": "b",
+     "text": "`n-1,d-1`"
+    },
+    {
+     "letter": "c",
+     "text": "`n,d+1`"
+    },
+    {
+     "letter": "d",
+     "text": "`n,d-1`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Variabila p, declarată alăturat, memorează primul termen și rația unei progresii aritmetice. Știind că diferența dintre un termen al progresiei și termenul anterior este egală cu rația, indicați expresia a cărei valoare este egală cu cel de al 10-lea termen al progresiei.\n\n```cpp\nstruct progresie\n{ int prim;\n  int ratie;\n}p;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`prim.p+ratie.p*9`"
+    },
+    {
+     "letter": "b",
+     "text": "`p.prim+9*p.ratie`"
+    },
+    {
+     "letter": "c",
+     "text": "`progresie.prim.p+9*progresie.ratie.p`"
+    },
+    {
+     "letter": "d",
+     "text": "`p.progresie.prim+9*p.progresie.ratie`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, este reprezentat prin matricea de adiacență alăturată. Indicați numărul de vârfuri ale grafului cu proprietatea că valoarea absolută a diferenței gradelor intern și extern este 1.\n\n```text\n0 1 0 0 1\n1 0 0 0 0\n1 1 0 1 0\n0 0 1 0 1\n0 0 1 1 0\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, este reprezentat alăturat (figura). Indicați numărul maxim de muchii care pot fi adăugate, astfel încât graful obținut să fie eulerian.\n\nGraful din figură are muchiile [1,2], [1,3], [2,3], [1,5], [5,6], [3,6]; nodul 4 este izolat (nu are nicio muchie).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "9"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "2"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; x ← 0; p ← 1\nrepetă\n  citește y (număr natural nenul)\n  dacă y>x atunci\n    s ← s+y; x ← y\n  altfel\n    dacă x=y atunci s ← s-y\n  p ← p+1\npână când p>n\nscrie s\n```\n\na. Scrieți valoarea afișată dacă se citesc, în această ordine, numerele 8, 3, 1, 5, 2, 4, 5, 5, 7.",
+   "typed_answer": "5"
+  },
+  "II.1b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; x ← 0; p ← 1\nrepetă\n  citește y (număr natural nenul)\n  dacă y>x atunci\n    s ← s+y; x ← y\n  altfel\n    dacă x=y atunci s ← s-y\n  p ← p+1\npână când p>n\nscrie s\n```\n\nb. Dacă pentru n se citește numărul 3, scrieți un set de date care pot fi citite în continuare, astfel încât, în urma executării algoritmului, să se afișeze 0."
+  },
+  "II.1c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; x ← 0; p ← 1\nrepetă\n  citește y (număr natural nenul)\n  dacă y>x atunci\n    s ← s+y; x ← y\n  altfel\n    dacă x=y atunci s ← s-y\n  p ← p+1\npână când p>n\nscrie s\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; x ← 0; p ← 1\nrepetă\n  citește y (număr natural nenul)\n  dacă y>x atunci\n    s ← s+y; x ← y\n  altfel\n    dacă x=y atunci s ← s-y\n  p ← p+1\npână când p>n\nscrie s\n```\n\nd. Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind structura repetitivă cu o structură de tip pentru...execută."
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking se generează toate seturile de câte cel mult trei materiale de promovare turistică din mulțimea ordonată {broșură, ghid, pliant, revistă}, astfel încât din același set să nu facă parte simultan un pliant și o revistă. Două seturi sunt distincte dacă diferă prin cel puțin un material. Primele cinci soluții generate sunt, în această ordine, (broșură), (broșură, ghid), (broșură, ghid, pliant), (broșură, ghid, revistă), (broșură, pliant). Scrieți a șasea și a șaptea soluție generată.",
+   "typed_answer": "(broșură, revistă); (ghid)",
+   "accepted": [
+    "(broșură, revistă) (ghid)",
+    "(broșură, revistă), (ghid)",
+    "(broșură, revistă)(ghid)"
+   ]
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 0 la 4, având inițial toate elementele nule.\n\nFără a utiliza alte variabile, scrieți secvența C/C++ de mai jos, înlocuind punctele de suspensie cu instrucțiuni adecvate, dintre care cel mult patru atribuiri, astfel încât, în urma executării secvenței obținute, tabloul memorat în variabila a să aibă elementele alăturate.\n\n```cpp\nfor(i=0;i<5;i++)\n  for(j=0;j<5;j++)\n     ..................\n```\n\nTabloul dorit:\n\n```text\n0  9 10 19 20\n1  8 11 18 21\n2  7 12 17 22\n3  6 13 16 23\n4  5 14 15 24\n```"
+  },
+  "III.1": {
+   "statement": "Numim număr uniform asociat unei valori naturale numărul obținut din aceasta prin eliminarea fie a tuturor cifrelor sale pare, fie a tuturor cifrelor sale impare.\n\nExemplu: lui 19472 i se asociază numerele uniforme 197 și 42.\n\nSubprogramul **ImparPar** are un singur parametru, **n**, prin care primește un număr natural cu toate cifrele nenule (n∈[11,10^9)), având cel puțin o cifră pară și cel puțin o cifră impară. Subprogramul returnează un număr obținut din cifrele numărului uniform impar asociat lui n, urmate de cifrele numărului uniform par asociat lui n, ca în exemplu.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: dacă n=19472, subprogramul returnează numărul 19742."
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un cuvânt format din cel puțin două și cel mult 100 de caractere, numai litere mici ale alfabetului englez, și afișează pe ecran mesajul `alterneaza`, dacă în text nu există două vocale sau două consoane pe poziții consecutive, sau mesajul `nu alterneaza`, în caz contrar.\n\nExemplu: pentru cuvintele `imunopolizaharide` sau `pas` se afișează mesajul `alterneaza`, iar pentru cuvântul `aer` se afișează mesajul `nu alterneaza`."
+  },
+  "III.3": {
+   "statement": "De-a lungul timpului, o persoană a participat la mai multe concursuri de șah și de go. Un rezultat motivant corespunde unei poziții mai bune (cu un număr mai mic) în clasamentul unui concurs, comparativ cu poziția obținută la concursul anterior de același tip.\n\nFișierul bac.txt conține un șir de cel mult 10^4 numere naturale, reprezentând rezultatele obținute la concursurile la care a participat, în ordine cronologică: pentru fiecare dintre rezultate, câte o pereche formată din poziția ocupată în clasamentul concursului corespunzător (un număr din intervalul [1,300]), urmată de valoarea 1, dacă acesta a fost concurs de șah, sau de valoarea 2, dacă acesta a fost concurs de go. Fiecare pereche se află pe câte o linie a fișierului, cu valorile separate printr-un spațiu.\n\nSe cere să se afișeze pe ecran, separate printr-un spațiu, două valori naturale, reprezentând, în această ordine, numărul de rezultate motivante obținute la concursurile de șah, respectiv la cele de go. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă fișierul conține numerele de mai jos, pe ecran se afișează 3 2\n\n```text\n6 1\n8 2\n7 1\n5 2\n3 1\n4 1\n5 1\n1 2\n4 2\n1 1\n2 1\n1 1\n```\n\npentru că la șah a obținut trei rezultate motivante (poziția 3 după poziția 7, poziția 1 după poziția 5 și poziția 1 după poziția 2), iar la go două rezultate motivante (poziția 5 după poziția 8, poziția 1 după poziția 5).\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

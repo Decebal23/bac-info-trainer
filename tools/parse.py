@@ -434,6 +434,40 @@ def paper_order_key(p):
     return (-p["year"], rank, p["paper"])
 
 
+def merge_official(all_items):
+    """Overlay the official statements / options transcribed in data/official/*.json."""
+    byid = {i["id"]: i for i in all_items}
+    stats = {"statement": 0, "mcq": 0, "typed": 0, "files": 0, "unknown": 0}
+    for f in sorted((HERE / "data" / "official").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        stats["files"] += 1
+        pid = d["paper"].replace(" ", "_")
+        for label, o in d.get("items", {}).items():
+            it = byid.get(f"{pid}|{label}")
+            if not it:
+                stats["unknown"] += 1
+                print("  official item not in notes:", f.name, label)
+                continue
+            if o.get("statement"):
+                it["statement"] = o["statement"].strip()
+                it["thin"] = False
+                it["partial"] = False
+                stats["statement"] += 1
+            opts = o.get("options") or []
+            if len(opts) >= 2 and o.get("correct"):
+                it["options"] = [{"letter": x["letter"].lower(), "text": x["text"]} for x in opts]
+                it["correct"] = o["correct"].strip().upper()[:1]
+                it["kind"] = "mcq"
+                stats["mcq"] += 1
+            elif it["kind"] == "open":
+                acc = [a for a in ([o.get("typed_answer")] + list(o.get("accepted") or [])) if a]
+                if acc:
+                    it["typed"] = [str(a) for a in acc]
+                    it["kind"] = "typed"
+                    stats["typed"] += 1
+    print("official merge:", stats)
+
+
 def main():
     cat_table, cats = load_category_tables()
     all_items, all_unparsed = [], []
@@ -448,6 +482,7 @@ def main():
                            "layoutOld": items[0]["layoutOld"], "items": [i["id"] for i in items],
                            "points": sum(i["points"] for i in items)})
     papers.sort(key=paper_order_key)
+    merge_official(all_items)
     # category point weights from the current format (2019+)
     weights = {c["id"]: 0 for c in cats}
     for it in all_items:

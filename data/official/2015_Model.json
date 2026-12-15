@@ -1,0 +1,126 @@
+{
+ "paper": "2015 Model",
+ "items": {
+  "I.1": {
+   "statement": "Valoarea expresiei C/C++ alăturate este:\n\n```cpp\n5*9/2*3\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "7"
+    },
+    {
+     "letter": "b",
+     "text": "7.5"
+    },
+    {
+     "letter": "c",
+     "text": "66"
+    },
+    {
+     "letter": "d",
+     "text": "67.5"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nm←0\np←1\ncât timp n≥10 execută\n  c1←n%10\n  n←[n/10]\n  c2←n%10\n  dacă c1≠c2 atunci\n    dacă c1>c2 atunci\n      m←m+(c1-c2)*p\n    altfel\n      m←m+(c2-c1)*p\n    sfârșit dacă\n    p←p*10\n  sfârșit dacă\nsfârșit cât timp\nscrie m\n```\n\na) Scrieți numărul afișat dacă se citește valoarea 216553.",
+   "typed_answer": "1512"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nm←0\np←1\ncât timp n≥10 execută\n  c1←n%10\n  n←[n/10]\n  c2←n%10\n  dacă c1≠c2 atunci\n    dacă c1>c2 atunci\n      m←m+(c1-c2)*p\n    altfel\n      m←m+(c2-c1)*p\n    sfârșit dacă\n    p←p*10\n  sfârșit dacă\nsfârșit cât timp\nscrie m\n```\n\nb) Scrieți două numere de trei cifre care pot fi citite, astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 1."
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nm←0\np←1\ncât timp n≥10 execută\n  c1←n%10\n  n←[n/10]\n  c2←n%10\n  dacă c1≠c2 atunci\n    dacă c1>c2 atunci\n      m←m+(c1-c2)*p\n    altfel\n      m←m+(c2-c1)*p\n    sfârșit dacă\n    p←p*10\n  sfârșit dacă\nsfârșit cât timp\nscrie m\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura cât timp...execută cu o structură repetitivă cu test final."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nm←0\np←1\ncât timp n≥10 execută\n  c1←n%10\n  n←[n/10]\n  c2←n%10\n  dacă c1≠c2 atunci\n    dacă c1>c2 atunci\n      m←m+(c1-c2)*p\n    altfel\n      m←m+(c2-c1)*p\n    sfârșit dacă\n    p←p*10\n  sfârșit dacă\nsfârșit cât timp\nscrie m\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Un arbore cu 4 noduri, numerotate de la 1 la 4, poate fi reprezentat prin vectorul de „tați”:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(2,0,3,1)`"
+    },
+    {
+     "letter": "b",
+     "text": "`(2,1,0,3)`"
+    },
+    {
+     "letter": "c",
+     "text": "`(4,3,2,1)`"
+    },
+    {
+     "letter": "d",
+     "text": "`(4,3,4,0)`"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Variabila `s` poate memora un șir cu maximum 20 de caractere. În urma executării secvenței de instrucțiuni alăturate se afișează:\n\n```cpp\nstrcpy(s,\"3x2y1\");\ns[2]='x'+2;\nstrcpy(s,s+1);\nstrcpy(s+3,s+4);\ncout<<s;  |  printf(\"%s\",s);\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`xzy`"
+    },
+    {
+     "letter": "b",
+     "text": "`xyy`"
+    },
+    {
+     "letter": "c",
+     "text": "`3x417`"
+    },
+    {
+     "letter": "d",
+     "text": "`42241`"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.3": {
+   "statement": "Scrieți listele de adiacență prin care poate fi reprezentat graful orientat cu 5 vârfuri, numerotate de la 1 la 5, ilustrat în figura alăturată.\n\nGraful din figură are arcele: (1,2), (1,5), (2,5), (3,2), (4,1), (5,1), (5,2), (5,4) (de exemplu, între nodurile 1 și 5 există atât arcul (1,5), cât și arcul (5,1); nodul 3 are doar arcul (3,2); nodul 4 are doar arcul (4,1)).",
+   "note": "figure transcribed by reading the image; arcs read visually"
+  },
+  "II.4": {
+   "statement": "Se consideră graful neorientat cu 9 noduri, numerotate de la 1 la 9, și muchiile [1,2], [1,4], [2,3], [2,5], [2,7], [3,7], [4,5], [5,6], [5,8], [6,9], [8,9]. Scrieți muchiile care pot forma un graf parțial al său care să fie arbore."
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale, `m` și `n` (2≤m≤20, 2≤n≤20), și construiește în memorie un tablou bidimensional `A`, cu `m` linii și `n` coloane, astfel încât parcurgându-l linie cu linie, de jos în sus, și fiecare linie de la dreapta la stânga, să se obțină șirul primelor `n·m` numere naturale, impare, care NU sunt divizibile cu 3, ordonat strict crescător. Programul afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: pentru `m=4` și `n=3` se obține tabloul:\n\n```text\n35 31 29\n25 23 19\n17 13 11\n 7  5  1\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma succesiuni de câte 5 tipuri de creații literare din mulțimea {baladă, basm, eseu, epopee, poem}, astfel încât în fiecare succesiune eseul precede epopeea. Două succesiuni sunt distincte dacă tipurile de creații literare sunt în altă ordine.\n\nPrimele cinci soluții generate sunt, în această ordine: (baladă, basm, eseu, epopee, poem), (baladă, basm, eseu, poem, epopee), (baladă, basm, poem, eseu, epopee), (baladă, eseu, basm, epopee, poem), (baladă, eseu, basm, poem, epopee). Imediat înainte de (poem, eseu, epopee, baladă, basm) este generată soluția:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(basm, baladă, epopee, eseu, poem)"
+    },
+    {
+     "letter": "b",
+     "text": "(basm, baladă, eseu, epopee, poem)"
+    },
+    {
+     "letter": "c",
+     "text": "(poem, eseu, basm, epopee, baladă)"
+    },
+    {
+     "letter": "d",
+     "text": "(poem, basm, eseu, epopee, baladă)"
+    }
+   ],
+   "correct": "c"
+  },
+  "III.2": {
+   "statement": "Se consideră subprogramul `f`, definit mai jos. Scrieți valorile `f(10,5)` și `f(20,9)`.\n\n```cpp\nint f(int a, int b)\n{ if (a<b) return a;\n  if (a%b==0) return b;\n  return f(a-1,b+2);\n}\n```",
+   "typed_answer": "5 16"
+  },
+  "III.3": {
+   "statement": "Un număr natural nenul se numește subperfect dacă este strict mai mic decât suma divizorilor săi proprii (divizori naturali diferiți de 1 și de el însuși).\n\nExemplu: 12 este număr subperfect pentru că 12<2+3+4+6.\n\nSe consideră subprogramul `subperfect`, cu doi parametri, `a` și `b`, prin care primește câte un număr natural (2≤a<b≤10⁹). Subprogramul afișează pe ecran, separate prin câte un spațiu, în ordine descrescătoare, toate numerele subperfecte din intervalul [a,b]. Dacă în interval nu există astfel de numere, subprogramul afișează pe ecran mesajul `nu exista`.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: pentru `a=10` și `b=20`, se afișează pe ecran: `20 18 12`"
+  },
+  "III.4": {
+   "statement": "Fișierul `bac.txt` conține pe prima linie un număr natural, `n` (1≤n≤10⁶), iar pe a doua linie cel mult 1000000 de numere naturale de forma 2ᵖ (0≤p≤9), separate prin câte un spațiu. Se cere să se afișeze pe ecran numărul care ar apărea pe poziția `n` în șirul ordonat descrescător obținut din toate numerele aflate pe a doua linie a fișierului. Dacă șirul are mai puțin de `n` termeni, se afișează pe ecran mesajul `Nu exista`.\n\nPentru determinarea numărului cerut se utilizează un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul `bac.txt` conține numerele\n\n```text\n5\n16 32 1 64 128 32 128 32\n```\n\natunci pe ecran se afișează valoarea `32`.\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

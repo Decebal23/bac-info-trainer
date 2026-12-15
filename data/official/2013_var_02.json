@@ -1,0 +1,141 @@
+{
+ "paper": "2013 var 02",
+ "items": {
+  "I.1": {
+   "statement": "Variabila `x` este de tip întreg și poate memora un număr natural cu cel mult două cifre. Valoarea maximă pe care o poate avea expresia C/C++ alăturată este: `x%4`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "3"
+    },
+    {
+     "letter": "b",
+     "text": "24.75"
+    },
+    {
+     "letter": "c",
+     "text": "95"
+    },
+    {
+     "letter": "d",
+     "text": "396"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b, c   (numere naturale, a ≤ b, 0 ≤ c ≤ 9)\ns ← 0\npentru x ← a, b execută\n   y ← x\n   cât timp y > 0 execută\n      dacă y%10 = c atunci\n         s ← s+1\n      y ← [y/10]\nscrie s\n```\n\na) Scrieți valoarea afișată dacă se citesc, în această ordine, numerele 19, 23 și 2.",
+   "typed_answer": "5"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b, c   (numere naturale, a ≤ b, 0 ≤ c ≤ 9)\ns ← 0\npentru x ← a, b execută\n   y ← x\n   cât timp y > 0 execută\n      dacă y%10 = c atunci\n         s ← s+1\n      y ← [y/10]\nscrie s\n```\n\nb) Dacă pentru variabila `a` se citește valoarea 1, iar pentru variabila `c` se citește valoarea 1, scrieți toate numerele naturale care pot fi citite pentru variabila `b`, astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 12.",
+   "typed_answer": "19, 20",
+   "accepted": [
+    "19 20",
+    "19,20",
+    "20, 19",
+    "20 19"
+   ]
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b, c   (numere naturale, a ≤ b, 0 ≤ c ≤ 9)\ns ← 0\npentru x ← a, b execută\n   y ← x\n   cât timp y > 0 execută\n      dacă y%10 = c atunci\n         s ← s+1\n      y ← [y/10]\nscrie s\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura `cât timp ... execută` cu o structură repetitivă cu test final."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b, c   (numere naturale, a ≤ b, 0 ≤ c ≤ 9)\ns ← 0\npentru x ← a, b execută\n   y ← x\n   cât timp y > 0 execută\n      dacă y%10 = c atunci\n         s ← s+1\n      y ← [y/10]\nscrie s\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Expresia `strlen(\"bine\")` are valoarea:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "4"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Se consideră un graf orientat cu 6 vârfuri și fără circuite. Numărul maxim de arce ale grafului este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "7"
+    },
+    {
+     "letter": "c",
+     "text": "10"
+    },
+    {
+     "letter": "d",
+     "text": "15"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.3": {
+   "statement": "Se consideră declararea alăturată. Scrieți o secvență de instrucțiuni în urma executării căreia câmpul `paritate` al variabilei `x` să memoreze litera `p`, dacă numărul memorat în câmpul `v` al acesteia este par, sau litera `i` dacă numărul memorat în câmpul `v` al acesteia este impar.\n\n```cpp\nstruct numar\n{\n    int v;\n    char paritate;\n} x;\n```"
+  },
+  "II.4": {
+   "statement": "Se consideră un arbore cu 5 noduri, dintre care doar trei au gradul egal cu 1. Scrieți două valori care să reprezinte gradele celorlalte două noduri.",
+   "typed_answer": "2 3",
+   "accepted": [
+    "2, 3",
+    "3 2",
+    "3, 2"
+   ]
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale `m` și `n` (2≤m≤50, 2≤n≤50) și elementele unui tablou bidimensional cu `m` linii și `n` coloane, numere naturale cu cel mult patru cifre fiecare. Programul determină coloanele care au toate elementele egale cu aceeași valoare și, pentru fiecare astfel de coloană afișează pe ecran valoarea respectivă. Valorile afișate sunt separate prin câte un spațiu, iar dacă nu există astfel de valori, programul afișează pe ecran mesajul `Nu exista`.\n\nExemplu: pentru m=4, n=5 și tabloul alăturat, se afișează pe ecran numerele `3 7 7`, nu neapărat în această ordine.\n\n| 2 | 3 | 7 | 5 | 7 |\n|---|---|---|---|---|\n| 3 | 3 | 7 | 4 | 7 |\n| 7 | 3 | 7 | 1 | 7 |\n| 8 | 3 | 7 | 6 | 7 |"
+  },
+  "III.1": {
+   "statement": "Se consideră subprogramele `f1` și `f2`, definite mai jos.\n\n```cpp\nint f1(int x, int y)\n{\n    return x*y;\n}\nint f2(int x, int y)\n{\n    if (y==1) return x;\n    else return x*f2(x, y-1);\n}\n```\n\nLa apel, pentru parametrii `x=2` și `y=3`, returnează x^y:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "atât `f1`, cât și `f2`"
+    },
+    {
+     "letter": "b",
+     "text": "numai `f1`"
+    },
+    {
+     "letter": "c",
+     "text": "numai `f2`"
+    },
+    {
+     "letter": "d",
+     "text": "nici `f1`, nici `f2`"
+    }
+   ],
+   "correct": "c"
+  },
+  "III.2": {
+   "statement": "Utilizând metoda backtracking se generează toate cuvintele de 5 litere din mulțimea {A, M}, cuvinte care încep și se termină cu M. Primele patru soluții generate sunt, în această ordine: `MAAAM`, `MAAMM`, `MAMAM`, `MAMMM`. Scrieți cea de a cincea și cea de a șasea soluție, în ordinea generării acestora.",
+   "typed_answer": "MMAAM MMAMM",
+   "accepted": [
+    "MMAAM, MMAMM"
+   ]
+  },
+  "III.3": {
+   "statement": "Se consideră subprogramul `valuri`, cu doi parametri:\n- `n`, prin care primește o valoare naturală 2<n<50;\n- `v`, prin care furnizează un tablou unidimensional cu 2·n elemente, valori întregi din intervalul [1, 2·n].\n\nSubprogramul construiește tabloul `v` astfel încât, în acesta, șirul elementelor impare să fie strict crescător, iar șirul elementelor pare să fie strict descrescător. Primul element al tabloului este impar, iar două elemente cu aceeași paritate nu pot ocupa poziții consecutive în tablou, ca în exemplu.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=4 atunci, după apel, v=(1, 8, 3, 6, 5, 4, 7, 2)."
+  },
+  "III.4": {
+   "statement": "Se consideră șirul definit alăturat (unde n este un număr natural nenul), în care nu există doi termeni cu aceeași paritate aflați pe poziții consecutive:\n\n```text\n         1,                  dacă n = 1\nf(n) =   f(n-1) + 1,         dacă n este par\n         2·f(n-2) + 1,       altfel\n```\n\n1, 2, 3, 4, 7, 8, 15, 16, ...\n\nSe citește de la tastatură un număr natural `x`, cu cel mult nouă cifre, termen al șirului dat, și se cere să se scrie în fișierul text `bac.txt`, în ordine strict descrescătoare, separați prin câte un spațiu, toți termenii șirului care sunt mai mici sau egali cu `x`.\n\nPentru determinarea termenilor ceruți se utilizează un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă x=15, fișierul `bac.txt` conține numerele `15 8 7 4 3 2 1`.\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

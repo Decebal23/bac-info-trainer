@@ -1,0 +1,137 @@
+{
+ "paper": "2013 var 06",
+ "items": {
+  "I.1": {
+   "statement": "Valoarea expresiei C/C++ alăturate este: `7+5/2`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "9"
+    },
+    {
+     "letter": "c",
+     "text": "9.5"
+    },
+    {
+     "letter": "d",
+     "text": "10"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b   (numere naturale nenule, a ≤ b)\nnr ← 0\npentru i ← a, b execută\n   x ← i\n   c ← x%10\n   cât timp x ≠ 0 și x%10 = c execută\n      x ← [x/10]\n   dacă x = 0 atunci\n      nr ← nr+1\nscrie nr\n```\n\na) Scrieți numărul afișat dacă pentru variabila `a` se citește valoarea 65, iar pentru variabila `b` se citește valoarea 80.",
+   "typed_answer": "2"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b   (numere naturale nenule, a ≤ b)\nnr ← 0\npentru i ← a, b execută\n   x ← i\n   c ← x%10\n   cât timp x ≠ 0 și x%10 = c execută\n      x ← [x/10]\n   dacă x = 0 atunci\n      nr ← nr+1\nscrie nr\n```\n\nb) Dacă pentru variabila `a` se citește valoarea 1234, scrieți cel mai mare număr de patru cifre care poate fi citit pentru variabila `b` astfel încât, în urma executării algoritmului, valoarea afișată să fie 5.",
+   "typed_answer": "7776"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b   (numere naturale nenule, a ≤ b)\nnr ← 0\npentru i ← a, b execută\n   x ← i\n   c ← x%10\n   cât timp x ≠ 0 și x%10 = c execută\n      x ← [x/10]\n   dacă x = 0 atunci\n      nr ← nr+1\nscrie nr\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura `pentru ... execută` cu o structură repetitivă cu test final."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește a, b   (numere naturale nenule, a ≤ b)\nnr ← 0\npentru i ← a, b execută\n   x ← i\n   c ← x%10\n   cât timp x ≠ 0 și x%10 = c execută\n      x ← [x/10]\n   dacă x = 0 atunci\n      nr ← nr+1\nscrie nr\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Variabila `i` este de tip întreg (0≤i≤99), iar variabila `a` memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. În limbajul C/C++, un element aflat pe linia `i` și pe diagonala principală a tabloului poate fi accesat prin:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`a[i,i]`"
+    },
+    {
+     "letter": "b",
+     "text": "`a(i,i)`"
+    },
+    {
+     "letter": "c",
+     "text": "`a(i)(i)`"
+    },
+    {
+     "letter": "d",
+     "text": "`a[i][i]`"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Se consideră un graf neorientat conex cu 50 de noduri și 52 de muchii. Numărul minim de muchii ce pot fi eliminate astfel încât graful parțial obținut să nu aibă niciun ciclu este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "Se consideră arborele cu 8 noduri, numerotate de la 1 la 8, reprezentat prin vectorul de „tați”: (3, 0, 2, 5, 2, 5, 2, 5). Enumerați nodurile arborelui care au același „tată” cu nodul 4.",
+   "typed_answer": "6 8",
+   "accepted": [
+    "6, 8",
+    "8 6",
+    "8, 6",
+    "4 6 8",
+    "4, 6, 8"
+   ]
+  },
+  "II.4": {
+   "statement": "În declarările alăturate:\n- variabila `p` memorează coordonatele unui punct în sistemul de coordonate xOy;\n- variabila `d` memorează în câmpurile `A` și `B` coordonatele, în același sistem de coordonate, ale vârfurilor din stânga – sus, respectiv din dreapta – jos ale unui dreptunghi cu laturile paralele cu axele sistemului de coordonate.\n\n```cpp\nstruct punct {\n    int x, y;\n} p;\n\nstruct dreptunghi {\n    punct A, B;\n} d;\n```\n\nScrieți o expresie C/C++ care să aibă valoarea 1 dacă punctul corespunzător variabilei `p` se află în interiorul dreptunghiului corespunzător variabilei `d` (dar nu pe laturile acestuia) sau valoarea 0 în caz contrar."
+  },
+  "II.5": {
+   "statement": "Se consideră un text cu cel mult 100 de caractere (litere mici ale alfabetului englez și spații), în care cuvintele sunt separate prin unul sau mai multe spații. Înaintea primului cuvânt și după ultimul cuvânt nu există spațiu.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul menționat mai sus și determină transformarea acestuia în memorie prin eliminarea unor spații, astfel încât între oricare două cuvinte alăturate să rămână exact un spațiu. Programul afișează pe ecran textul obținut.\n\nExemplu: pentru textul\n\n`in  vacanta    plec la         mare`\n\nse obține și se afișează\n\n`in vacanta plec la mare`"
+  },
+  "III.1": {
+   "statement": "Se consideră subprogramul `f`, definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nvoid f(int n)\n{\n    if (n != 0)\n    {\n        f(n-1);\n        cout << n;   // sau: printf(\"%d\", n);\n    }\n}\n```\n\nApel: `f(3);`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`12`"
+    },
+    {
+     "letter": "b",
+     "text": "`123`"
+    },
+    {
+     "letter": "c",
+     "text": "`321`"
+    },
+    {
+     "letter": "d",
+     "text": "`3210`"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Utilizând metoda backtracking, se generează în ordine lexicografică toate șirurile de câte 5 litere distincte din mulțimea {A, B, C, D, E}, astfel încât în fiecare șir litera D precede literele A și B. Primele cinci soluții generate sunt, în această ordine: `CDABE`, `CDAEB`, `CDBAE`, `CDBEA`, `CDEAB`. Scrieți cea de a șasea și cea de a șaptea soluție, în ordinea generării acestora.",
+   "typed_answer": "CDEBA CEDAB",
+   "accepted": [
+    "CDEBA, CEDAB"
+   ]
+  },
+  "III.3": {
+   "statement": "Se consideră subprogramul `sub`, cu trei parametri:\n- `n`, prin care primește un număr natural (2<n<50);\n- `v`, prin care primește un tablou unidimensional cu `n` elemente, numere naturale cu cel mult 4 cifre;\n- `k`, prin care primește un număr natural (1<k≤n).\n\nSubprogramul returnează suma primelor `k` elemente cu valoare impară ale tabloului. Dacă nu există `k` elemente impare în tablou, subprogramul returnează valoarea -1.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=8, v=(2, 7, 6, 8, 3, 7, 5, 1), k=3, atunci subprogramul returnează valoarea 17 (7+3+7=17)."
+  },
+  "III.4": {
+   "statement": "Fiind date două numere `a` și `b`, îl numim pe `a` sufix al lui `b` dacă `a` este egal cu `b` sau dacă `b` se poate obține din `a` prin alipirea la stânga a unor noi cifre.\n\nExemplu: 12 este sufix al lui 12, iar 15 este sufix al lui 31415.\n\nFișierul `bac.txt` conține pe prima linie un număr natural `x`, cu cel mult nouă cifre, iar pe a doua linie un șir de cel puțin două și cel mult 1000000 de numere naturale cu cel mult nouă cifre. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran ultimul termen al șirului care are ca sufix numărul `x`. Dacă în șir nu există o astfel de valoare, pe ecran se afișează mesajul `Nu exista`.\n\nPentru determinarea numărului cerut se utilizează un algoritm eficient din punctul de vedere al memoriei și al timpului de executare.\n\nExemplu: dacă fișierul `bac.txt` conține numerele\n\n```text\n12\n3445 89312 1245 12 67120 312 1234578\n```\n\natunci pe ecran se afișează `312`.\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

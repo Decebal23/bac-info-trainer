@@ -1,0 +1,145 @@
+{
+ "paper": "2021 Training test 08",
+ "items": {
+  "I.1": {
+   "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are cel mult două cifre.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x/10==0`"
+    },
+    {
+     "letter": "b",
+     "text": "`x%10==0`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x/10)/10==0`"
+    },
+    {
+     "letter": "d",
+     "text": "`(x%10)%10==0`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Se consideră subprogramele f și g definite mai jos.\n\n```cpp\nint g(int x)\n{ if (x>9) return (x/10 + x%10);\n  return x;\n}\nint f(int c)\n{ if (c<1) return 1;\n  return g(c+f(c-1));\n}\n```\n\nIndicați o mulțime de valori posibile pentru variabila întreagă a, astfel încât, pentru fiecare dintre acestea, valoarea f(a) să fie egală cu 2.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`{4,6}`"
+    },
+    {
+     "letter": "b",
+     "text": "`{7,9}`"
+    },
+    {
+     "letter": "c",
+     "text": "`{1,3,8}`"
+    },
+    {
+     "letter": "d",
+     "text": "`{1,4,7}`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking, se generează toate modalitățile de a pregăti o ținută, luând, într-o anumită ordine, articolele din mulțimea {cămașă, cravată, pantaloni, pantofi, sacou, șosete}, având în vedere următoarele restricții: cămașa va fi luată înaintea cravatei, cravata înaintea sacoului și atât șosetele, cât și pantalonii, înaintea pantofilor. Primele trei soluții generate sunt, în această ordine: (cămașă, cravată, pantaloni, sacou, șosete, pantofi), (cămașă, cravată, pantaloni, șosete, pantofi, sacou), (cămașă, cravată, pantaloni, șosete, sacou, pantofi). Indicați numărul soluțiilor generate care au pe primele două poziții articolele cămașă, respectiv cravată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "8"
+    },
+    {
+     "letter": "c",
+     "text": "12"
+    },
+    {
+     "letter": "d",
+     "text": "24"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (5,3,0,1,3,3,8,3,1). Indicați un nod de tip „frate” cu nodul 6.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "7"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.5": {
+   "statement": "Matricea de adiacență a unui graf neorientat cu 2021 de noduri are 202 elemente nenule. Indicați numărul minim de componente conexe ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2006"
+    },
+    {
+     "letter": "b",
+     "text": "2000"
+    },
+    {
+     "letter": "c",
+     "text": "1980"
+    },
+    {
+     "letter": "d",
+     "text": "1920"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n (număr natural)\nx ← 0\npentru i←1,n execută\n   dacă i%2=0 atunci\n      x ← x+i*i\n   altfel\n      x ← x+(i+1)*(i+1)\nscrie x\n```\n\n**a.** Scrieți valoarea afișată dacă se citește numărul 10. (6p.)",
+   "typed_answer": "440"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n (număr natural)\nx ← 0\npentru i←1,n execută\n   dacă i%2=0 atunci\n      x ← x+i*i\n   altfel\n      x ← x+(i+1)*(i+1)\nscrie x\n```\n\n**b.** Scrieți cel mai mic și cel mai mare număr care pot fi citite, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului să se afișeze o valoare din intervalul [100,999]. (6p.)",
+   "typed_answer": "6 13"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n (număr natural)\nx ← 0\npentru i←1,n execută\n   dacă i%2=0 atunci\n      x ← x+i*i\n   altfel\n      x ← x+(i+1)*(i+1)\nscrie x\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n (număr natural)\nx ← 0\npentru i←1,n execută\n   dacă i%2=0 atunci\n      x ← x+i*i\n   altfel\n      x ← x+(i+1)*(i+1)\nscrie x\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura pentru...execută cu o structură repetitivă cu test inițial. (6p.)"
+  },
+  "II.2": {
+   "statement": "Variabila p memorează simultan numărul de elevi dintr-o clasă (număr natural din intervalul [2,40]) și, pentru fiecare elev al clasei, media de pe primul semestru precum și media de pe cel de-al doilea semestru (numere reale cu cel mult două zecimale) la disciplina informatică. Știind că expresiile C/C++ de mai jos au ca valori numărul de elevi din clasă, respectiv mediile pe primul și pe al doilea semestru pentru primul dintre elevii clasei, scrieți definiția unei structuri cu eticheta clasa, care permite memorarea datelor despre elevii clasei, și declarați corespunzător variabila p.\n\n```cpp\np.numar     p.elev[0].sem1     p.elev[0].sem2\n```\n(6p.)"
+  },
+  "II.3": {
+   "statement": "Variabila i este de tip întreg, iar variabilele s și aux permit memorarea câte unui șir cu cel mult 15 caractere. Scrieți ce se afișează pe ecran în urma executării secvenței de program alăturate. (6p.)\n\n```cpp\nstrcpy(s,\"voalata\");\ncout<<strlen(s);   // sau: printf(\"%d\",strlen(s));\ni=0;\nwhile (i<strlen(s))\n  if (strchr(\"aeiou\",s[i])!=NULL)\n  { strcpy(aux,s+i+1);strcpy(s+i,aux); i=i+1; }\n  else i=i+2;\ncout<<s;           // sau: printf(\"%s\",s);\n```",
+   "typed_answer": "7volt"
+  },
+  "III.1": {
+   "statement": "Subprogramul nrfp are doi parametri:\n- n, prin care primește un număr natural (n∈[2,10⁵]);\n- m, prin care furnizează numărul din intervalul închis [2,n] care are cei mai mulți factori primi; dacă există mai multe numere cu această proprietate, subprogramul îl returnează pe cel mai mare dintre ele.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=100 atunci, în urma apelului, m=90. (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură numărul natural n (n∈[5,50]) și elementele unui tablou bidimensional cu n linii și n coloane, numere naturale din intervalul [0,10²]. Programul afișează pe ecran suma numerelor din zona delimitată de cele două diagonale și ultima coloană a tabloului, ca în exemplu.\n\nExemplu: pentru n=7 și tabloul de mai jos, se afișează pe ecran 12 (zona cerută cuprinde doar elementele aflate strict între cele două diagonale și ultima coloană, adică 1+2+4+5=12; elementele de pe diagonale și de pe ultima coloană nu se adună). (10p.)\n\n```text\n1 2 3 4 5 5 6\n7 8 9 0 3 1 2\n4 6 8 0 1 1 3\n8 6 3 6 2 4 7\n5 7 9 2 2 5 8\n1 4 7 0 5 3 6\n9 2 5 8 5 9 1\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul bac.txt conține un șir de cel mult 10⁶ numere naturale din intervalul [0,10⁹].\n\nSe cere să se determine și să se afișeze pe ecran, separate printr-un spațiu, ultimele două numere impare (nu neapărat distincte) din șirul aflat în fișier, sau mesajul `nu exista`, dacă nu există două astfel de numere. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul conține valorile `122 1635 628 1413 1647 900 3001 4252` se afișează pe ecran `1647 3001`\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

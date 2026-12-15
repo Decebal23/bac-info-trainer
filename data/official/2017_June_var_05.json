@@ -1,0 +1,125 @@
+{
+ "paper": "2017 June var 05",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg. Numărul de valori întregi distincte ale lui x pentru care expresia C/C++ alăturată are valoarea 0 este:\n\n```cpp\nx/2017\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2016"
+    },
+    {
+     "letter": "b",
+     "text": "2017"
+    },
+    {
+     "letter": "c",
+     "text": "2·2016+1"
+    },
+    {
+     "letter": "d",
+     "text": "2·2017+1"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, cu [a] partea întreagă a numărului real a.\n\n```text\ncitește a, b\n  (numere naturale nenule, a ≤ b)\ns ← 0\npentru x ← a, b execută\n  pentru j ← 1, [x/2] execută\n    dacă x%j = 0 și [√j]*[√j] = j atunci\n      s ← s+j\nscrie s\n```\n\nScrieți ce se afișează dacă se citesc, în această ordine, numerele 11 și 16.",
+   "typed_answer": "14"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, cu [a] partea întreagă a numărului real a.\n\n```text\ncitește a, b\n  (numere naturale nenule, a ≤ b)\ns ← 0\npentru x ← a, b execută\n  pentru j ← 1, [x/2] execută\n    dacă x%j = 0 și [√j]*[√j] = j atunci\n      s ← s+j\nscrie s\n```\n\nScrieți un set de date care pot fi citite astfel încât, în urma executării algoritmului, să se afișeze valoarea 10."
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, cu [a] partea întreagă a numărului real a.\n\n```text\ncitește a, b\n  (numere naturale nenule, a ≤ b)\ns ← 0\npentru x ← a, b execută\n  pentru j ← 1, [x/2] execută\n    dacă x%j = 0 și [√j]*[√j] = j atunci\n      s ← s+j\nscrie s\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat prima structură pentru...execută cu o structură repetitivă de alt tip."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, cu [a] partea întreagă a numărului real a.\n\n```text\ncitește a, b\n  (numere naturale nenule, a ≤ b)\ns ← 0\npentru x ← a, b execută\n  pentru j ← 1, [x/2] execută\n    dacă x%j = 0 și [√j]*[√j] = j atunci\n      s ← s+j\nscrie s\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Variabila s permite accesarea unui șir de maximum 49 de caractere. Indicați expresia egală cu 1 dacă și numai dacă șirul 2017 coincide cu subșirul format din primele patru caractere ale șirului accesat prin variabila s și NU mai apare pe alte poziții în acesta.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`strstr(s,\"2017\")==0 && strstr(s+4,\"2017\")==s+4`"
+    },
+    {
+     "letter": "b",
+     "text": "`strstr(s,\"2017\")!=s || strstr(s+4,\"2017\")!=s+4`"
+    },
+    {
+     "letter": "c",
+     "text": "`strstr(s,\"2017\")!=0 || strstr(s+4,\"2017\")!=0`"
+    },
+    {
+     "letter": "d",
+     "text": "`strstr(s,\"2017\")==s && strstr(s+4,\"2017\")==0`"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nPe fiecare nivel nenul al unui arbore cu rădăcină există cel puțin o frunză. Dacă ultimul nivel este 3, atunci numărul minim de noduri din arbore este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "7"
+    },
+    {
+     "letter": "d",
+     "text": "8"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.3": {
+   "statement": "Se consideră declararea alăturată, în care variabila t memorează, pentru fiecare dintre cele 10 triunghiuri, lungimile laturilor. Scrieți o expresie C/C++ care are valoarea 1 dacă și numai dacă primul triunghi dintre cele menționate este echilateral.\n\n```cpp\nstruct triunghi {\n         int x,y,z;\n       } t[10];\n```"
+  },
+  "II.4": {
+   "statement": "Scrieți matricea de adiacență a unui graf orientat cu 5 vârfuri și 3 arce, știind că el are un număr maxim de vârfuri care au gradul intern egal cu gradul extern."
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,50], m și n, și elementele unui tablou bidimensional cu m linii și n coloane, numere naturale distincte, din intervalul [0,10^4]. Programul interschimbă valoarea minimă din ultima coloană a tabloului cu valoarea minimă din prima coloană a tabloului, apoi afișează pe ecran tabloul modificat, câte o linie a tabloului pe câte o linie a ecranului, elementele fiecărei linii fiind separate prin câte un spațiu.\n\nExemplu: dacă m=4, n=3 și tabloul este\n\n```text\n7 5 19\n3 8 4\n23 6 1\n10 2 9\n```\n\natunci se obține tabloul următor:\n\n```text\n7 5 19\n1 8 4\n23 6 3\n10 2 9\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează toate modalitățile de a scrie numărul 6 ca sumă de numere naturale impare. Termenii fiecărei sume sunt în ordine crescătoare. Cele patru soluții sunt obținute în această ordine: 1+1+1+1+1+1; 1+1+1+3; 1+5; 3+3. Aplicând același algoritm, numărul soluțiilor obținute pentru scrierea lui 8 este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "8"
+    },
+    {
+     "letter": "d",
+     "text": "9"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Se consideră subprogramul f, definit alăturat. Scrieți ce se afișează în urma executării instrucțiunii:\n\n```cpp\ncout<<f(10)<<' '<<f(11);   |   printf(\"%d %d\",f(10),f(11));\n```\n\n```cpp\nint f (int x)\n{ if (x%2==0)\n     return x;\n  return f(x/2);\n}\n```",
+   "typed_answer": "10 2"
+  },
+  "III.3": {
+   "statement": "Subprogramul `produs` are doi parametri:\n- a, prin care primește un număr natural (a∈[1,10^6]);\n- k, prin care furnizează cea mai mare valoare naturală impară cu proprietatea că produsul tuturor numerelor impare din intervalul [1,k] este mai mic sau egal cu a.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă a=200, atunci k=7 (1·3·5·7≤200<1·3·5·7·9)."
+  },
+  "III.4": {
+   "statement": "Fișierul bac.txt conține un șir de cel mult 10^6 numere naturale din intervalul [1,10^9], ordonate crescător. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran cel mai mic număr din șir care apare în fișier de un număr impar de ori. Dacă în fișier nu se află o astfel de valoare, pe ecran se afișează mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al spațiului de memorie utilizat și al timpului de executare.\n\nExemplu: dacă fișierul bac.txt conține numerele `5 5 8 8 8 8 20 20 20 34 54 54 65 65 65` atunci pe ecran se afișează 20.\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

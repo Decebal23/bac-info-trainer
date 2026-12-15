@@ -1,0 +1,143 @@
+{
+ "paper": "2025 var 01",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia C/C++ cu aceeași valoare ca a expresiei alăturate.\n\n```cpp\n2025%2019+6\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`2025/2020+5`"
+    },
+    {
+     "letter": "b",
+     "text": "`2025/2021+8`"
+    },
+    {
+     "letter": "c",
+     "text": "`2025%2020+5`"
+    },
+    {
+     "letter": "d",
+     "text": "`2025%2021+8`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nvoid f(int n)\n{ int i;\n  for(i=1;i<=n;i++)\n    if(i%2==0)\n    { cout<<i;      // sau printf(\"%d\",i);\n      f(i-1);\n    }\n    else\n    { f(i-1);\n      cout<<i;      // sau printf(\"%d\",i);\n    }\n}\n```\n\nApel: `f(3);`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1211213"
+    },
+    {
+     "letter": "b",
+     "text": "123121"
+    },
+    {
+     "letter": "c",
+     "text": "123"
+    },
+    {
+     "letter": "d",
+     "text": "01201012013"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Indicați o declarare a unui tablou bidimensional m, care poate memora maximum 100 de numere reale.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`float m[2,50];`"
+    },
+    {
+     "letter": "b",
+     "text": "`float m[4][25];`"
+    },
+    {
+     "letter": "c",
+     "text": "`float m[10] x float m[10];`"
+    },
+    {
+     "letter": "d",
+     "text": "`int m[100];`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking, s-au generat toate codurile posibile pentru deblocarea unor telefoane, coduri de câte 6 cifre distincte, din mulțimea cifrelor, ordonată crescător. Fiecare cod are primele trei cifre impare și ultimele trei cifre pare. Primele patru coduri sunt 135024, 135026, 135028, 135042. Indicați penultimul cod generat.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "957862"
+    },
+    {
+     "letter": "b",
+     "text": "957846"
+    },
+    {
+     "letter": "c",
+     "text": "975862"
+    },
+    {
+     "letter": "d",
+     "text": "975846"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.5": {
+   "statement": "Un graf orientat fără circuite are 10 vârfuri. Indicați numărul maxim de arce ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "10"
+    },
+    {
+     "letter": "b",
+     "text": "45"
+    },
+    {
+     "letter": "c",
+     "text": "50"
+    },
+    {
+     "letter": "d",
+     "text": "90"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\nnr←0; i←m\nrepetă\n  x←1\n  cât timp x*x<i execută\n    x←x+1\n  dacă x*x=i atunci\n    nr←i\n  altfel\n    i←i+1\npână când i>n sau nr≠0\nscrie nr\n```\n\nScrieți ce se afișează în urma executării algoritmului dacă se citesc, în această ordine, numerele 7 și 17.",
+   "typed_answer": "9"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\nnr←0; i←m\nrepetă\n  x←1\n  cât timp x*x<i execută\n    x←x+1\n  dacă x*x=i atunci\n    nr←i\n  altfel\n    i←i+1\npână când i>n sau nr≠0\nscrie nr\n```\n\nDacă pentru variabila n se citește valoarea 25, scrieți două numere distincte care pot fi citite pentru variabila m, astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 25."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\nnr←0; i←m\nrepetă\n  x←1\n  cât timp x*x<i execută\n    x←x+1\n  dacă x*x=i atunci\n    nr←i\n  altfel\n    i←i+1\npână când i>n sau nr≠0\nscrie nr\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\nnr←0; i←m\nrepetă\n  x←1\n  cât timp x*x<i execută\n    x←x+1\n  dacă x*x=i atunci\n    nr←i\n  altfel\n    i←i+1\npână când i>n sau nr≠0\nscrie nr\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind structura `cât timp…execută` cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, este reprezentat prin listele de adiacență alăturate. Scrieți mulțimea nodurilor și mulțimea muchiilor unui subgraf al acestuia, fără noduri izolate, care să fie graf eulerian.\n\n```text\n1: 2, 3, 4, 6\n2: 1, 3, 5\n3: 1, 2, 5\n4: 1, 5, 6\n5: 2, 3, 4, 6\n6: 1, 4, 5\n```"
+  },
+  "II.3": {
+   "statement": "Variabila p memorează simultan, pentru un tip de prăjitură, codul (un număr natural de două cifre), prețul (număr real) și un set de trei numere naturale din intervalul [1,10^2], reprezentând informații specifice, în această ordine: tipul glazurii, tipul cremei principale și numărul de blaturi. Știind că expresiile C/C++ de mai jos au ca valori codul, prețul, respectiv tipul glazurii pentru o prăjitură, scrieți definiția unei structuri cu eticheta `prajitura`, care permite memorarea datelor despre o prăjitură, și declarați corespunzător variabila p.\n\n```cpp\np.cod   p.pret   p.informatii[0]\n```"
+  },
+  "III.1": {
+   "statement": "Numărul natural `an` este ascendent al numărului natural `n`, dacă oricare dintre cifrele lui `an` este mai mare sau egală cu cifra unităților lui `n`.\n\nExemplu: oricare dintre numerele 7, 9, 98 sau 7998 este ascendent al lui 827, dar numărul 857 nu este ascendent al lui 827.\n\nSubprogramul `ascendent` are trei parametri:\n- `n`, prin care primește un număr natural (n∈[0,10^3));\n- `x` și `y`, prin care primește câte un număr natural din intervalul [0,10^3) (x<y).\n\nSubprogramul returnează suma ascendenților lui n din intervalul [x,y], sau valoarea 0, dacă nu există niciun astfel de ascendent. Scrieți definiția completă a subprogramului C/C++.\n\nExemplu: dacă n=827, x=9, y=800, subprogramul returnează 7893 (9+77+78+79+87+88+89+97+98+99+777+778+779+787+788+789+797+798+799=7893)."
+  },
+  "III.2": {
+   "statement": "Un cuvânt semioglindit se obține dintr-un cuvânt cu 2·k (k∈[1,10^2]) litere, prin interschimbarea în acesta a secvenței formate din primele k litere cu secvența formată din ultimele k litere.\n\nExemplu: din cuvântul `platim` se obține cuvântul semioglindit `timpla`.\n\nÎntr-un text de cel mult 200 de caractere, cuvintele sunt formate din litere mici ale alfabetului englez și sunt separate prin câte un spațiu. Scrieți un program C/C++ care citește de la tastatură un text de tipul precizat, pe care îl transformă în memorie, prin înlocuirea fiecărui cuvânt cu număr par de litere, cu cel semioglindit obținut din acesta, ca în exemplu. Programul afișează pe ecran textul obținut, sau mesajul `nu exista`, dacă toate cuvintele au număr impar de litere.\n\nExemplu: pentru textul `am facut fotografii unei flori mari` se afișează pe ecran textul `ma facut rafiifotog eiun flori rima`"
+  },
+  "III.3": {
+   "statement": "Un tânăr pasionat de călătorii are o listă cu muzee virtuale și, pentru fiecare, câte un singur interval orar, în care acesta poate fi vizitat online, gratuit. Tânărul dispune zilnic de același interval orar pentru vizite; un muzeu este convenabil dacă poate fi vizitat online gratuit în timpul disponibil și dacă pentru vizită îi poate aloca cel puțin o oră. Muzeele din listă sunt numerotate cu valori naturale consecutive, începând cu 1, și cel puțin unul este convenabil.\n\nFișierul text `bac.in` conține cel mult 10^5 linii, iar pe fiecare linie câte o pereche de numere, reprezentând limitele câte unui interval orar: pe prima linie intervalul orar de care tânărul dispune zilnic, iar pe fiecare dintre următoarele linii, intervalul orar de vizitare gratuită pentru câte un muzeu, în ordinea din listă. Limitele intervalelor sunt ore fixe, numere naturale din intervalul [8,22], iar cele aflate pe aceeași linie a fișierului sunt în ordine strict crescătoare și sunt separate printr-un spațiu.\n\nSe cere să se afișeze pe ecran, separate printr-un spațiu, două valori, reprezentând numărul de muzee convenabile, respectiv numărul de ordine al ultimului astfel de muzeu din lista tânărului. Utilizați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul conține valorile de mai jos, atunci pe ecran se afișează numerele `3 4` (pot fi vizitate trei muzee cu numerele de ordine 1, 2 și 4, în intervalele 16-18, 17-19, respectiv 18-19).\n\n```text\n16 19\n15 18\n17 21\n19 21\n18 20\n12 13\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

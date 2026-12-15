@@ -1,0 +1,145 @@
+{
+ "paper": "2021 Training test 01",
+ "items": {
+  "I.1": {
+   "statement": "Indicați o expresie C/C++ echivalentă cu cea alăturată.\n\n```cpp\n(x>5) && (x<20) || (x!=y)\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(x>5 || x<20) && (x==y)`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x<=5 || x>=20) || (x!=y)`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x>5 || x<20) && (x!=y)`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x<5 || x>20) && (x!=y)`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(4770777,7).\n\n```cpp\nint f (int n, int k)\n{ if (n!=0)\n    if(n%10==k) return 1+f(n/10,k);\n  return 0;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "Variabila x este declarată alăturat. Indicați secvența care, în urma executării, memorează în variabila x ziua, luna și anul corespunzătoare unei date calendaristice citite de la tastatură.\n\n```cpp\nstruct data\n{\n   int zi, luna, an;\n}x;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`cin>>x.zi>>x.luna>>x.an;` | `scanf(\"%d%d%d\",&x.zi,&x.luna,&x.an);`"
+    },
+    {
+     "letter": "b",
+     "text": "`cin>>zi.x>>luna.x>>an.x;` | `scanf(\"%d%d%d\",&zi.x,&luna.x,&an.x);`"
+    },
+    {
+     "letter": "c",
+     "text": "`cin>>x(zi,luna,an);` | `scanf(\"%d%d%d\",&x(zi,luna,an));`"
+    },
+    {
+     "letter": "d",
+     "text": "`cin>>x(zi)>>x(luna)>>x(an);` | `scanf(\"%d%d%d\",&x(zi),&x(luna),&x(an));`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Un arbore cu rădăcină are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Știind că rădăcina arborelui este nodul numerotat cu 6, indicați nodurile de tip frunză ale arborelui dat.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6,8"
+    },
+    {
+     "letter": "b",
+     "text": "2,6"
+    },
+    {
+     "letter": "c",
+     "text": "4,7,8"
+    },
+    {
+     "letter": "d",
+     "text": "2,7,8"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 6 noduri și fiecare dintre acestea are gradul egal cu 1. Indicați numărul de componente conexe ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 10\ndacă n=0 atunci\n   m ← 0\naltfel\n   repetă\n      c ← n%10; n ← [n/10]\n      dacă c≤m atunci m ← c\n      altfel m ← -1\n   până când n=0\nscrie m\n```\n\n**a.** Scrieți numărul afișat în urma executării algoritmului dacă pentru n se citește valoarea 205579. (6p.)",
+   "typed_answer": "-1"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 10\ndacă n=0 atunci\n   m ← 0\naltfel\n   repetă\n      c ← n%10; n ← [n/10]\n      dacă c≤m atunci m ← c\n      altfel m ← -1\n   până când n=0\nscrie m\n```\n\n**b.** Scrieți trei numere din intervalul [10³,10⁴) care pot fi citite astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze 7. (6p.)"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 10\ndacă n=0 atunci\n   m ← 0\naltfel\n   repetă\n      c ← n%10; n ← [n/10]\n      dacă c≤m atunci m ← c\n      altfel m ← -1\n   până când n=0\nscrie m\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\nm ← 10\ndacă n=0 atunci\n   m ← 0\naltfel\n   repetă\n      c ← n%10; n ← [n/10]\n      dacă c≤m atunci m ← c\n      altfel m ← -1\n   până când n=0\nscrie m\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura repetă...până când cu o structură repetitivă de alt tip. (6p.)"
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking, sunt generate toate numerele din intervalul [100,999], cu proprietatea că au cifrele în ordine crescătoare, cifrele aflate pe poziții consecutive sunt de paritate diferită, iar suma lor este egală cu 14. Scrieți toate numerele generate, în ordinea obținerii lor. (6p.)",
+   "typed_answer": "149 167 347"
+  },
+  "II.3": {
+   "statement": "Variabilele s1 și s2 pot memora câte un șir de cel mult 50 de caractere. Scrieți ce se afișează în urma executării secvenței alăturate. (6p.)\n\n```cpp\nstrcpy(s1,\"bac2021\");\ncout<<strlen(s1)<<endl;   // sau: printf(\"%d\\n\",strlen(s1));\nstrcpy(s2,s1+3); strcpy(s2+2,\"20-\");\nstrcat(s2,s1+3);\ncout<<s2;                 // sau: printf(\"%s\",s2);\n```",
+   "typed_answer": "7\n2020-2021"
+  },
+  "III.1": {
+   "statement": "Subprogramul divX are doi parametri, n și x, prin care primește câte un număr natural din intervalul [2,50]. Subprogramul afișează pe ecran, în ordine descrescătoare, separate prin câte un spațiu, primele n numere naturale nenule divizibile cu x.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=4 și x=15, în urma apelului se afișează numerele `60 45 30 15` (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură numărul natural n (n∈[2,10²]) și elementele unui tablou bidimensional cu n linii și n coloane, numere naturale din intervalul [0,10⁹].\n\nProgramul afișează pe ecran, separate prin câte un spațiu, elementele primului pătrat concentric, parcurs în sens invers al acelor de ceasornic, începând din colțul său stânga-sus, ca în exemplu. Primul pătrat concentric este format din prima și ultima linie, prima și ultima coloană a tabloului.\n\nExemplu: pentru n=5 și tabloul de mai jos, se afișează pe ecran numerele `1 2 3 4 5 6 7 8 9 0 2 4 6 8 1 3` (10p.)\n\n```text\n1 3 1 8 6\n2 9 2 7 4\n3 5 8 5 2\n4 1 6 3 0\n5 6 7 8 9\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul bac.in conține cel mult 10⁶ numere naturale din intervalul [0,10⁹], separate prin câte un spațiu. Se cere să se afișeze pe ecran, în ordine descrescătoare, cele mai mari două numere de două cifre distincte care NU se află în fișier. Numerele afișate sunt separate printr-un spațiu, iar dacă nu există două astfel de numere, se afișează pe ecran mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul bac.in conține numerele `12 235 123 67 98 6 96 94 123 67 98 100` se afișează pe ecran, în această ordine, numerele `97 95`.\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

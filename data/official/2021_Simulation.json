@@ -1,0 +1,149 @@
+{
+ "paper": "2021 Simulation",
+ "items": {
+  "I.1": {
+   "statement": "Expresia C/C++ `!(x<2001) && !(x<2002 || x>2020) && !(x>2021)` are valoarea 1 dacă și numai dacă valoarea memorată de variabila reală x aparține intervalului:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "[2001,2002]"
+    },
+    {
+     "letter": "b",
+     "text": "[2001,2020]"
+    },
+    {
+     "letter": "c",
+     "text": "[2002,2020]"
+    },
+    {
+     "letter": "d",
+     "text": "[2002,2021]"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Utilizând metoda backtracking se generează toate valorile naturale formate cu cifre ale numărului 289 și care sunt strict mai mici decât acesta. Primele șase numere generate sunt, în această ordine, 2, 22, 222, 228, 229, 28. Indicați al câtelea număr generat este 8.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "al 10-lea"
+    },
+    {
+     "letter": "b",
+     "text": "al 9-lea"
+    },
+    {
+     "letter": "c",
+     "text": "al 8-lea"
+    },
+    {
+     "letter": "d",
+     "text": "al 7-lea"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Variabila s este declarată alăturat. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.\n\n```cpp\nstruct site\n{ char cod;\n  struct\n  { int nrAccesari,nrAprecieri;\n  }vizite;\n}s;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`s(cod,nrAccesari,nrAprecieri)=(1,10,2);`"
+    },
+    {
+     "letter": "b",
+     "text": "`s=(1,(10,2));`"
+    },
+    {
+     "letter": "c",
+     "text": "`s.vizite.nrAccesari=2*s.vizite.nrAprecieri;`"
+    },
+    {
+     "letter": "d",
+     "text": "`s.site.cod=2021;`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Subprogramul f este definit alăturat. Indicați o expresie care poate înlocui punctele de suspensie, astfel încât valoarea f(50,2020) să fie egală cu cel mai mare divizor comun al numerelor 50 și 2020.\n\n```cpp\nint f(int x, int y)\n{ if(x==y) return x;\n  else if(..........) return f(x-y,y);\n       else return f(x,y-x);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x/10!=0`"
+    },
+    {
+     "letter": "b",
+     "text": "`x%10!=0`"
+    },
+    {
+     "letter": "c",
+     "text": "`x+y>0`"
+    },
+    {
+     "letter": "d",
+     "text": "`x-y>0`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 40 de noduri și 5 componente conexe, fiecare dintre acestea fiind arbore. Indicați numărul de muchii ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "33"
+    },
+    {
+     "letter": "b",
+     "text": "35"
+    },
+    {
+     "letter": "c",
+     "text": "39"
+    },
+    {
+     "letter": "d",
+     "text": "41"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np ← 1; y ← 0\nrepetă\n  c ← x%10; x ← [x/10]\n  dacă c≠0 atunci\n    dacă x%10<c atunci\n      y ← y*10+c\n    altfel\n      y ← c*p+y\n    ■\n    p ← p*10\n  ■\npână când x=0\nscrie y\n```\n\nScrieți valoarea afișată dacă se citește numărul 35210579. (6p.)",
+   "typed_answer": "2197553"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np ← 1; y ← 0\nrepetă\n  c ← x%10; x ← [x/10]\n  dacă c≠0 atunci\n    dacă x%10<c atunci\n      y ← y*10+c\n    altfel\n      y ← c*p+y\n    ■\n    p ← p*10\n  ■\npână când x=0\nscrie y\n```\n\nScrieți două numere din intervalul [10^3,10^4) care pot fi citite, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, numărul afișat să fie 212. (6p.)",
+   "accepted": [
+    "2012",
+    "2201",
+    "2210"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np ← 1; y ← 0\nrepetă\n  c ← x%10; x ← [x/10]\n  dacă c≠0 atunci\n    dacă x%10<c atunci\n      y ← y*10+c\n    altfel\n      y ← c*p+y\n    ■\n    p ← p*10\n  ■\npână când x=0\nscrie y\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np ← 1; y ← 0\nrepetă\n  c ← x%10; x ← [x/10]\n  dacă c≠0 atunci\n    dacă x%10<c atunci\n      y ← y*10+c\n    altfel\n      y ← c*p+y\n    ■\n    p ← p*10\n  ■\npână când x=0\nscrie y\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind structura repetă...până când cu o structură repetitivă cu test inițial. (6p.)"
+  },
+  "II.2": {
+   "statement": "Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, este reprezentat prin listele de adiacență alăturate. Pentru acest graf scrieți un lanț care să nu fie elementar, precum și un ciclu elementar. (6p.)\n\n```text\n1: 2,6\n2: 1,4,6\n3: 5,6\n4: 2,5\n5: 3,4,6\n6: 1,2,3,5\n```"
+  },
+  "II.3": {
+   "statement": "Variabila i este de tip întreg, iar variabila s permite memorarea unui șir de cel mult 20 de caractere. Scrieți șirul accesat prin variabila s în urma executării secvenței alăturate. (6p.)\n\n```cpp\nstrcpy(s,\"ELITIST\");\nfor(i=2;i<6;i++)\n  if(i%2==0) s[i]=s[0];\n  else s[i]=s[1]+i/2;\n```",
+   "typed_answer": "ELEMENT"
+  },
+  "III.1": {
+   "statement": "Subprogramul **putere** are un parametru, **n**, prin care primește un număr natural (n∈[2,10^9]). Subprogramul returnează numărul prim care apare la puterea cea mai mică în descompunerea în factori primi a lui n. Dacă sunt mai multe astfel de numere, se returnează cel mai mic dintre acestea.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=880, subprogramul returnează numărul 5 (880=2^4·5·11). (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură numere naturale, în această ordine: n (n∈[2,20]), apoi n·n numere din intervalul [0,10^2], elemente ale unui tablou bidimensional cu n linii și n coloane, iar la final valoarea k (k∈[2,n]); programul transformă tabloul în memorie, prin deplasarea circulară spre dreapta, cu câte o poziție, a tuturor valorilor aflate pe linia a k-a, în stânga diagonalei principale, ca în exemplu. Elementele tabloului obținut sunt afișate pe ecran, linie cu linie, fiecare linie pe câte o linie a ecranului, cu elementele fiecărei linii separate prin câte un spațiu.\n\nExemplu: pentru n=6, k=5 și tabloul\n\n```text\n0 1 4 5 3 2\n0 6 0 7 5 0\n4 0 0 6 0 6\n2 0 0 5 0 0\n3 0 6 4 0 8\n0 6 9 0 0 0\n```\n\nse obține tabloul\n\n```text\n0 1 4 5 3 2\n0 6 0 7 5 0\n4 0 0 6 0 6\n2 0 0 5 0 0\n4 3 0 6 0 8\n0 6 9 0 0 0\n```\n(10p.)"
+  },
+  "III.3": {
+   "statement": "La proiectarea unui site web se utilizează elemente grafice realizate pe baza unor modele. Fiecare model este de formă pătrată și oricare două modele distincte au dimensiuni diferite ale laturilor. Toate elementele grafice realizate pe baza unui anumit model au aceeași formă și aceleași dimensiuni ca ale acestuia. În vederea asigurării elementelor grafice necesare, pentru fiecare model dintre cele utilizate se plătește o taxă unică de proiectare, de 10 lei, iar pentru fiecare element grafic realizat pe baza acelui model se plătește o sumă în lei, egală cu valoarea suprafeței acestuia (aria pătratului), calculată în centimetri pătrați.\n\nFișierul **bac.in** conține un șir de cel mult 10^6 numere naturale din intervalul [1,10], separate prin câte un spațiu, reprezentând dimensiunile laturilor tuturor elementelor grafice utilizate, date în centimetri; fiecare termen al șirului corespunde unui element grafic distinct. Se cere să se afișeze pe ecran suma totală plătită pentru asigurarea elementelor grafice necesare. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele `1 7 2 1 1 2 1 7 2` se afișează pe ecran valoarea 144 (10 lei pentru modelul de lățime 1 cm și câte 1·1 lei pentru fiecare dintre cele patru elemente grafice care îl au la bază, 10 lei pentru modelul de lățime 2 cm și câte 2·2 lei pentru fiecare dintre cele trei elemente grafice care îl au la bază, respectiv 10 lei pentru modelul de lățime 7 cm și câte 7·7 lei pentru fiecare dintre cele două elemente grafice care îl au la bază).\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

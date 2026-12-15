@@ -1,0 +1,127 @@
+{
+ "paper": "2011 var 03",
+ "items": {
+  "I.1": {
+   "statement": "Expresia C/C++ `!(-20>=x) && (x<=-10) || (x>=-5) && !(x>5)` are valoarea 1 dacă și numai dacă valoarea memorată de variabila reală `x` aparține reuniunii de intervale:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(-∞,-10] ∪ [5,∞)"
+    },
+    {
+     "letter": "b",
+     "text": "[-20,-10] ∪ (-5,5)"
+    },
+    {
+     "letter": "c",
+     "text": "(-20,-10) ∪ (-5,5)"
+    },
+    {
+     "letter": "d",
+     "text": "(-20,-10] ∪ [-5,5]"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n, m   (numere naturale)\ndacă n < m atunci\n   x ← n\n   n ← m\n   m ← x\np ← 1\ncât timp m > 0 execută\n   c ← m%10\n   m ← [m/10]\n   n ← n - p*c\n   p ← p*10\nscrie n\n```\n\na) Scrieți numărul care se afișează în urma executării algoritmului dacă pentru variabila `n` se citește valoarea 1034, iar pentru variabila `m` valoarea 1234.",
+   "typed_answer": "200"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n, m   (numere naturale)\ndacă n < m atunci\n   x ← n\n   n ← m\n   m ← x\np ← 1\ncât timp m > 0 execută\n   c ← m%10\n   m ← [m/10]\n   n ← n - p*c\n   p ← p*10\nscrie n\n```\n\nb) Scrieți toate perechile distincte de valori naturale, de câte două cifre fiecare, valori care pot fi citite pentru variabilele `n` și `m` astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, numărul afișat să fie 86.",
+   "typed_answer": "(10,96), (96,10), (11,97), (97,11), (12,98), (98,12), (13,99), (99,13)"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n, m   (numere naturale)\ndacă n < m atunci\n   x ← n\n   n ← m\n   m ← x\np ← 1\ncât timp m > 0 execută\n   c ← m%10\n   m ← [m/10]\n   n ← n - p*c\n   p ← p*10\nscrie n\n```\n\nc) Scrieți în pseudocod un algoritm care să nu folosească structuri repetitive și care să fie echivalent cu cel dat."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n, m   (numere naturale)\ndacă n < m atunci\n   x ← n\n   n ← m\n   m ← x\np ← 1\ncât timp m > 0 execută\n   c ← m%10\n   m ← [m/10]\n   n ← n - p*c\n   p ← p*10\nscrie n\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Se consideră graful orientat cu 6 vârfuri, numerotate de la 1 la 6, reprezentat prin listele de adiacență alăturate. Două drumuri sunt distincte dacă diferă prin cel puțin un arc.\n\n```text\n1: 3\n2: 1, 5, 6\n3: listă vidă\n4: 3\n5: listă vidă\n6: 4, 5\n```\n\nNumărul de drumuri elementare distincte de la vârful 2 la vârful 3 este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0"
+    },
+    {
+     "letter": "b",
+     "text": "1"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "3"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.2": {
+   "statement": "Frunzele arborelui cu rădăcină, având 8 noduri, numerotate de la 1 la 8, reprezentat prin vectorul „de tați” (6,6,5,0,6,4,4,7) sunt:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1,2,3,8"
+    },
+    {
+     "letter": "b",
+     "text": "1,2,8"
+    },
+    {
+     "letter": "c",
+     "text": "3,7"
+    },
+    {
+     "letter": "d",
+     "text": "4,6,7"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.3": {
+   "statement": "Structura cu numele `CARTE` permite memorarea unui număr real, reprezentând valoarea exprimată în euro a unei cărți, a unui număr întreg, reprezentând numărul de pagini ale cărții, și a unui șir de caractere reprezentând titlul cărții, format din cel mult 50 de caractere.\n\nScrieți în limbajul C/C++ o definiție a structurii menționate și declarați o variabilă `x` de acest tip. Denumiți sugestiv câmpurile acestei structuri."
+  },
+  "II.4": {
+   "statement": "În secvența de program alăturată variabila `a` memorează un șir cu cel mult 100 de caractere, iar variabilele `i` și `k` sunt de tip întreg.\n\n```cpp\nk = 'a' - 'A';\nstrcpy(a, \"bacalaureat\");\nfor (i=0; i<strlen(a); i++)\n    if (strchr(\"aeiou\", a[i]) != NULL)\n        a[i] = a[i] - k;\ncout << a;    // sau: printf(\"%s\", a);\n```\n\nScrieți șirul afișat pe ecran în urma executării secvenței.",
+   "typed_answer": "bAcAlAUrEAt"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale `n` și `m` (2<n≤24, 2<m≤24) și construiește în memorie un tablou bidimensional cu `n` linii și `m` coloane, în care orice element aflat pe ultima linie sau pe ultima coloană are valoarea 1 și oricare alt element este egal cu ultima cifră a sumei celor două elemente alăturate lui, aflate pe aceeași linie și pe coloana din dreapta, respectiv pe aceeași coloană și pe linia următoare, ca în exemplu.\n\nProgramul afișează pe ecran tabloul obținut, câte o linie a tabloului pe câte o linie a ecranului, elementele fiecărei linii fiind separate prin câte un spațiu.\n\nExemplu: pentru n=4 și m=5 se afișează tabloul:\n\n```text\n5 0 0 4 1\n5 0 6 3 1\n5 4 3 2 1\n1 1 1 1 1\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează în ordine crescătoare numere naturale de câte patru cifre din mulțimea A={1,2,3,4,5}, numere care nu conțin două cifre impare alăturate. Primele opt numere generate sunt, în această ordine, 1212, 1214, 1221, 1222, 1223, 1224, 1225, 1232. Numărul de valori generate care au cifra miilor egală cu 2 și cifra unităților egală cu 4 este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "20"
+    },
+    {
+     "letter": "b",
+     "text": "16"
+    },
+    {
+     "letter": "c",
+     "text": "12"
+    },
+    {
+     "letter": "d",
+     "text": "9"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Scrieți ce se afișează în urma apelului de mai jos pentru subprogramul `f`, definit alăturat.\n\n```cpp\nvoid f(int x)\n{\n    cout << \"*\";      // sau: printf(\"*\");\n    if (x > 0) {\n        cout << x;     // sau: printf(\"%d\", x);\n        f(x/100);\n        cout << \"*\";  // sau: printf(\"*\");\n    }\n}\n```\n\nApel: `f(12345);`",
+   "typed_answer": "*12345*123*1****"
+  },
+  "III.3": {
+   "statement": "Subprogramul `inter` are patru parametri:\n- `na`, `nb`, prin care primește câte un număr natural (0<na<100, 0<nb<100);\n- `a`, `b`, prin care primește câte un tablou unidimensional care memorează câte o mulțime de `na`, respectiv `nb` numere naturale, fiecare având cel mult patru cifre.\n\nSubprogramul returnează numărul de elemente aparținând intersecției celor două mulțimi menționate.\n\nScrieți în limbajul C/C++ definiția completă a subprogramului `inter`.\n\nExemplu: pentru na=4, a=(35, 149, 72, 3798), nb=5, b=(72, 151, 149, 9, 623), în urma apelului, subprogramul returnează valoarea 2."
+  },
+  "III.4": {
+   "statement": "Fișierul `BAC.TXT` conține un șir de cel puțin 11 și cel mult un milion de numere naturale, despărțite prin câte un spațiu. Fiecare număr are cel puțin două și cel mult nouă cifre. Primul termen al șirului are numărul de ordine 1, al doilea are numărul de ordine 2 etc.\n\nSe citește șirul din fișier și se cere ca, utilizând un algoritm eficient din punct de vedere al timpului de executare, să se determine și să se afișeze pe ecran numărul de ordine al unui termen al șirului care este precedat în fișier de un număr maxim de valori care au cifra zecilor egală cu a sa. Dacă sunt mai mulți termeni cu această proprietate, se afișează numărul de ordine doar al unuia dintre ei.\n\nExemplu: dacă fișierul `BAC.TXT` conține numerele\n\n```text\n12 36 265 18 139 19 32 34 112 14 68\n```\n\npe ecran se afișează `10` (numărul de ordine al termenului 14).\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

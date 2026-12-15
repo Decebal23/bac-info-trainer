@@ -1,0 +1,150 @@
+{
+ "paper": "2026 August var 01",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg și memorează un număr natural nenul. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este divizibilă cu 26, dar NU este divizibilă cu 2026.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!(x%26!=0) || x%2026!=0`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x%26!=0) && !(x%2026==0)`"
+    },
+    {
+     "letter": "c",
+     "text": "`!(x%26==0 || x%2026==0)`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x%26!=0 && x%2026!=0)`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul alăturat, f, este incomplet definit. Indicați o expresie cu care pot fi înlocuite punctele de suspensie astfel încât, în urma apelului de mai jos, să se afișeze, în ordine strict crescătoare, primele 10 numere naturale nenule, separate prin câte un spațiu.\n\n```cpp\nf(10);\n\nvoid f(int x)\n{ if(......)\n  { f(x-1);\n    cout<<x<<' ';     // în C: printf(\"%d \",x);\n  }\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x<=10`"
+    },
+    {
+     "letter": "b",
+     "text": "`x<=11`"
+    },
+    {
+     "letter": "c",
+     "text": "`x>=2`"
+    },
+    {
+     "letter": "d",
+     "text": "`x>=1`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Variabila m memorează simultan, pentru o casă de marcat a unui magazin, numărul de tipuri de bancnote prezente la sfârșitul zilei (maximum 20) și, pentru fiecare tip, valoarea unei bancnote (număr natural) și numărul de exemplare existente. Indicați expresia C/C++ care are valoarea egală cu suma de bani obținută cu bancnotele de primul tip.\n\n```cpp\nstruct magazin\n{ int nr;\n  int valoare[20];\n  int exemplare[20];\n}m;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`m[0].valoare*m[0].exemplare`"
+    },
+    {
+     "letter": "b",
+     "text": "`m.[0][valoare]*m.[0][exemplare]`"
+    },
+    {
+     "letter": "c",
+     "text": "`m.valoare[0]*m.exemplare[0]`"
+    },
+    {
+     "letter": "d",
+     "text": "`m.[valoare.0]*m.[exemplare.0]`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a selecta poezii ale autorilor din mulțimea ordonată astfel: {Arghezi, Blaga, Coșbuc, Eminescu}. Două soluții diferă prin cel puțin un autor. Primele patru soluții generate sunt, în această ordine: {Arghezi}, {Arghezi, Blaga}, {Arghezi, Blaga, Coșbuc}, {Arghezi, Blaga, Coșbuc, Eminescu}. Indicați a 5-a soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "{Arghezi, Blaga, Eminescu}"
+    },
+    {
+     "letter": "b",
+     "text": "{Arghezi, Coșbuc, Eminescu, Blaga}"
+    },
+    {
+     "letter": "c",
+     "text": "{Blaga, Coșbuc, Eminescu}"
+    },
+    {
+     "letter": "d",
+     "text": "{Coșbuc, Eminescu}"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.5": {
+   "statement": "Într-un arbore cu rădăcină, un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui, are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nSe consideră următoarea operație prin care se transformă un arbore cu rădăcină: i se adaugă un nod „frunză”, astfel încât acesta să aibă cel mult un nod „frate”, iar valoarea absolută a diferenței dintre eticheta nodului adăugat și eticheta nodului său ascendent direct („tată”) să fie minimă.\n\nAsupra unui arbore cu rădăcină, având inițial doar un nod, cu eticheta 4, se efectuează de șase ori, succesiv, operația precizată, etichetele nodurilor adăugate fiind, în această ordine: 2, 3, 1, 5, 7, 6. Indicați numărul minim de niveluri ale arborelui obținut.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; i ← 1\ncât timp s<n execută\n  j ← i; nr ← 0\n  cât timp j ≠ 0 execută\n    nr ← nr+j%2; j ← [j/2]\n  dacă nr=1 atunci\n    s ← s+i\n  i ← i+1\nscrie s\n```\n\na. Scrieți valoarea afișată dacă se citește numărul 10.",
+   "typed_answer": "15"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; i ← 1\ncât timp s<n execută\n  j ← i; nr ← 0\n  cât timp j ≠ 0 execută\n    nr ← nr+j%2; j ← [j/2]\n  dacă nr=1 atunci\n    s ← s+i\n  i ← i+1\nscrie s\n```\n\nb. Scrieți două valori care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, numărul afișat să fie 31."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; i ← 1\ncât timp s<n execută\n  j ← i; nr ← 0\n  cât timp j ≠ 0 execută\n    nr ← nr+j%2; j ← [j/2]\n  dacă nr=1 atunci\n    s ← s+i\n  i ← i+1\nscrie s\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural nenul)\ns ← 0; i ← 1\ncât timp s<n execută\n  j ← i; nr ← 0\n  cât timp j ≠ 0 execută\n    nr ← nr+j%2; j ← [j/2]\n  dacă nr=1 atunci\n    s ← s+i\n  i ← i+1\nscrie s\n```\n\nd. Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind a doua structură cât timp...execută cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Un graf neorientat are 8 noduri și 10 muchii. Scrieți numărul de valori nenule și numărul de valori nule din matricea de adiacență corespunzătoare grafului (în această ordine).",
+   "typed_answer": "20 44",
+   "accepted": [
+    "20 și 44",
+    "20, 44",
+    "20;44",
+    "20 si 44"
+   ]
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 1 la 5, cu elemente numere întregi.\n\nFără a utiliza alte variabile, scrieți secvența C/C++ de mai jos, înlocuind punctele de suspensie cu instrucțiuni adecvate, dintre care cel mult trei atribuiri, astfel încât, în urma executării secvenței obținute, tabloul memorat în variabila a să aibă elementele alăturate.\n\n```cpp\nfor(i=1;i<=5;i++)\n  for(j=1;j<=5;j++)\n     ..................\n```\n\nTabloul dorit:\n\n```text\n2 3 2 3 2\n3 0 3 0 3\n2 3 2 3 2\n3 0 3 0 3\n2 3 2 3 2\n```"
+  },
+  "III.1": {
+   "statement": "Un număr este reprezentat în baza b dacă cifrele sale aparțin intervalului [0,b-1].\n\nSubprogramul **baza** are doi parametri, **n** și **b**, prin care primește câte un număr natural (n∈[0,10^9], b∈[2,10]). Subprogramul returnează valoarea 1, dacă n este reprezentat în baza b, sau -1, în caz contrar.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: dacă n=32412 și b=8, subprogramul returnează valoarea 1, iar dacă n=32412 și b=3, subprogramul returnează valoarea -1."
+  },
+  "III.2": {
+   "statement": "Un text, de cel mult 200 de caractere, reprezintă o succesiune de date despre flori de tipuri distincte. Pentru fiecare floare, textul conține câte o pereche formată, în această ordine, din denumire (un șir de cel mult 20 de caractere, litere mici ale alfabetului limbii engleze) și o valoare naturală din intervalul [1,9], reprezentând necesarul zilnic de lumină, dat în număr de ore; fiecare valoare din pereche este urmată de câte un spațiu, ca în exemplu.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul precizat și afișează pe ecran denumirea florii cu cel mai mic necesar zilnic de lumină, iar dacă sunt mai multe astfel de flori, se alege prima, în ordine alfabetică.\n\nExemplu: dacă se citește textul `lavanda 7 impatiens 3 iris 5 dalie 6 begonie 3 petunie 7 ` se afișează pe ecran `begonie`"
+  },
+  "III.3": {
+   "statement": "În cadrul testării unor echipamente de comunicații se transmite un șir de biți (0 sau 1), care conține cel puțin un bit 1, iar atât primul cât și ultimul bit sunt 0. Șirul conține cel puțin un mesaj de avertisment de forma unei succesiuni de biți, aflați pe poziții consecutive în șir, dintre care doar unul este 0. Lungimea mesajului este egală cu numărul biților care îl compun.\n\nFișierul bac.txt conține cel mult 10^6 numere naturale din mulțimea {0,1}, reprezentând șirul de biți transmis. Numerele sunt separate prin câte un spațiu. Se cere să se afișeze pe ecran biții care compun cel mai lung mesaj de avertisment din șirul aflat în fișier. Dacă există mai multe astfel de mesaje, se afișează doar biții unuia dintre acestea. Biții afișați sunt separați prin câte un spațiu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă fișierul conține numerele\n\n```text\n0 1 1 1 1 1 1 1 0 0 1 1 1 0 1 1 1 1 0 1 1 0\n```\n\nse afișează pe ecran `0 1 1 1 1 1 1 1` sau `1 1 1 1 1 1 1 0` sau `1 1 1 0 1 1 1 1`\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

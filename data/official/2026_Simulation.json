@@ -1,0 +1,143 @@
+{
+ "paper": "2026 Simulation",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ alăturată are valoarea 1: `x<=20 || x>26`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!(x>20) || !(x<=26)`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x>=20) && !(x>=26)`"
+    },
+    {
+     "letter": "c",
+     "text": "`!(x<20 || x<=26)`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x<20 && x<26)`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Un mozaic este alcătuit din plăcuțe de formă pătrată, cu dimensiuni egale, de culoare albă sau roșie, așezate pe două rânduri și aliniate ca în exemplu. Mozaicul are un model în zig-zag dacă oricare două plăcuțe cu o latură comună au culoare diferită. Se știe că plăcuțele de pe latura din dreapta au culori diferite.\n\nVariabilele j și ok sunt întregi, iar variabila a este un tablou bidimensional cu două linii și 12 coloane, cu elemente de tip char, în care fiecare linie, în ordine, memorează succesiunea de plăcuțe aflate pe un rând al mozaicului, notându-se cu litera R cele roșii și cu litera A cele albe. Liniile și coloanele sunt numerotate începând de la 0.\n\nIndicați expresia care poate înlocui punctele de suspensie astfel încât, în urma executării secvenței C/C++ obținute, variabila ok să aibă valoarea 1, dacă mozaicul are un model în zig-zag, sau valoarea 0 în caz contrar.\n\n```cpp\nok=1; for(j=0;j<11;j++)\n  if(........) ok=0;\n```\n\nExemplu: în urma executării secvenței pentru tabloul de mai jos, unde sunt evidențiate două zone în care nu se respectă modelul (în figura originală), ok=0.\n\n```text\nR A A R A R A R A R A R\nA R R A R A R A R R R A\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`a[0][j]==a[0][j-1] || a[0][j]==a[1][j-1]`"
+    },
+    {
+     "letter": "b",
+     "text": "`a[0][j]==a[0][j+1] || a[0][j]==a[1][j+1]`"
+    },
+    {
+     "letter": "c",
+     "text": "`a[0][j]==a[0][j-1] || a[0][j]==a[1][j+1]`"
+    },
+    {
+     "letter": "d",
+     "text": "`a[0][j]==a[0][j+1] || a[0][j]==a[1][j]`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Subprogramul f este definit alăturat, iar variabila x este de tip întreg. Indicați ce se afișează în urma executării secvenței C/C++ de mai jos.\n\n```cpp\nx=3; f(x);\n\nvoid f(int &n)\n{ if(n>0)\n  { cout<<n;       // în C: printf(\"%d\",n);\n    n=n-1; f(n);\n    cout<<n;       // în C: printf(\"%d\",n);\n  }\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "321000"
+    },
+    {
+     "letter": "b",
+     "text": "321012"
+    },
+    {
+     "letter": "c",
+     "text": "321123"
+    },
+    {
+     "letter": "d",
+     "text": "3210123"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "La balul absolvenților se acordă șase premii pe baza unei tombole cu 30 de bilete, numerotate de la 30 la 1, în această ordine. Utilizând metoda backtracking, se generează toate variantele de a alege biletele celor șase câștigători, care sunt anunțați în ordine descrescătoare a numerelor de pe bilete. Două soluții diferă prin cel puțin un bilet. Primele trei soluții generate sunt, în această ordine: (30,29,28,27,26,25), (30,29,28,27,26,24), (30,29,28,27,26,23). Indicați penultima soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(7,6,5,4,3,2)"
+    },
+    {
+     "letter": "b",
+     "text": "(7,6,5,3,2,1)"
+    },
+    {
+     "letter": "c",
+     "text": "(7,6,4,3,2,1)"
+    },
+    {
+     "letter": "d",
+     "text": "(7,5,4,3,2,1)"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Într-un arbore cu 7 noduri, numerotate de la 1 la 7, nodul 3 este rădăcină și pentru orice nod numerotat cu i (i∈[1,7]), dacă se notează cu F(i) numărul de descendenți direcți („fii”) ai lui, atunci F(i)=0, dacă i este „frunză”, sau F(i)=i-1, în caz contrar. Indicați numărul maxim de „frați” ai nodului 1.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx ← 0; y ← 0; p ← 1\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c%2=0 atunci\n    x ← x*10+c\n    y ← c*p+y; p ← p*10\npână când n=0\ndacă x<y atunci scrie x\naltfel scrie y\n```\n\na. Scrieți ce se afișează în urma executării algoritmului dacă se citește numărul 250326.",
+   "typed_answer": "2026"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx ← 0; y ← 0; p ← 1\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c%2=0 atunci\n    x ← x*10+c\n    y ← c*p+y; p ← p*10\npână când n=0\ndacă x<y atunci scrie x\naltfel scrie y\n```\n\nb. Scrieți două numere din intervalul [1000,9999] care pot fi citite, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze valoarea 64."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx ← 0; y ← 0; p ← 1\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c%2=0 atunci\n    x ← x*10+c\n    y ← c*p+y; p ← p*10\npână când n=0\ndacă x<y atunci scrie x\naltfel scrie y\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx ← 0; y ← 0; p ← 1\nrepetă\n  c ← n%10; n ← [n/10]\n  dacă c%2=0 atunci\n    x ← x*10+c\n    y ← c*p+y; p ← p*10\npână când n=0\ndacă x<y atunci scrie x\naltfel scrie y\n```\n\nd. Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura repetă...până când cu o structură repetitivă cu test inițial."
+  },
+  "II.2": {
+   "statement": "Un graf neorientat, fără cicluri, are 26 de muchii și două componente conexe. Pentru fiecare dintre cele două componente, scrieți un exemplu de număr de noduri, respectiv de număr de muchii."
+  },
+  "II.3": {
+   "statement": "Pentru o sală de examen se memorează următoarele date specifice: numărul de locuri disponibile și durata examenului, exprimată în ore. Variabila s memorează datele specifice pentru fiecare dintre cele 10 săli ale unui centru de testare, iar expresiile de mai jos au valori întregi și reprezintă numărul de locuri ale primei săli, respectiv durata examenului din această sală.\n\nDefiniți o structură C/C++ cu eticheta **sala**, care să permită memorarea datelor pentru o sală de examen, și declarați corespunzător variabila s.\n\n```cpp\ns[0].nrLocuri    s[0].durata\n```"
+  },
+  "III.1": {
+   "statement": "Într-un depozit se montează un raft cu trei polițe de aceeași lungime și de lățimi x, y, respectiv z. Pe fiecare poliță se plasează, una lângă alta, cutii de forma unui cub cu latura egală cu lățimea poliței. În depozit există suficiente cutii de fiecare tip, iar raftul este echilibrat doar dacă fiecare poliță este ocupată complet de cutii.\n\nSubprogramul **depozit** are trei parametri, **x**, **y** și **z**, prin care primește trei numere naturale din intervalul [10,100], reprezentând lățimile celor trei polițe, exprimate în centimetri. Subprogramul returnează un număr natural, reprezentând lungimea minimă, exprimată în centimetri, a unei polițe a raftului echilibrat.\n\nScrieți definiția completă a subprogramului C/C++.\n\nExemplu: pentru x=40, y=20 și z=30, subprogramul returnează valoarea 120 (raftul are trei polițe, fiecare cu lungime de 120 cm: prima poate conține 3 cutii cu latura de 40 cm, a doua 6 cutii cu latura de 20 cm, iar a treia 4 cutii cu latura de 30 cm)."
+  },
+  "III.2": {
+   "statement": "O metodă de criptare a unui text se bazează pe un cifru format din mai multe coduri, numere naturale. Prin criptare se elimină spațiile, apoi la fiecare pas se ia în considerare o pereche formată dintr-o literă a textului și un cod al cifrului, iar această literă se înlocuiește cu cea obținută prin deplasarea circulară, spre dreapta, în alfabetul limbii engleze, cu un număr de poziții egal cu codul din pereche. Prima pereche este formată din prima literă a textului și primul cod al cifrului, iar după fiecare pereche urmează cea formată din litera următoare a textului, parcurs de la stânga la dreapta, respectiv din codul următor din cifru, parcurs circular, spre dreapta, ca în exemplu.\n\nÎntr-un text de cel mult 100 de caractere cuvintele sunt formate din litere mari ale alfabetului limbii engleze și sunt separate prin unul sau mai multe spații. Alfabetul limbii engleze are 26 de litere.\n\nScrieți un program C/C++ care citește de la tastatură trei numere naturale din intervalul [0,25], reprezentând, în această ordine, codurile unui cifru, apoi un text de tipul precizat. Programul modifică textul în memorie, criptându-l cu cifrul dat, apoi afișează pe ecran textul obținut.\n\nExemplu: pentru cifrul cu codurile 3, 1, 6 și textul `PIXEL BINE   MAPAT` se obține textul `SJDHMHLOKPBVDU` (primele patru perechi sunt P-3, I-1, X-6, E-3)."
+  },
+  "III.3": {
+   "statement": "Fișierul bac.txt conține numere naturale din intervalul [1,10^9]: pe prima linie două numere, x și y (x<y), iar pe a doua linie un șir de cel mult 10^6 numere, ordonate crescător, separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran numărul de valori pare distincte, din șirul aflat pe a doua linie a fișierului, care aparțin intervalului [x,y]. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul are conținutul de mai jos, pe ecran se afișează 3\n\n```text\n6 11\n1 1 1 2 2 3 5 5 5 5 6 6 7 8 10 10 12 15 15 21 21\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

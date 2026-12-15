@@ -1,0 +1,144 @@
+{
+ "paper": "2025 Model",
+ "items": {
+  "I.1": {
+   "statement": "Indicați intervalul căruia îi aparține valoarea variabilei reale x, dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n\n```cpp\n!(x<2004) && !(x<2005 || x>2024) && !(x>2025)\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "[2004,2005]"
+    },
+    {
+     "letter": "b",
+     "text": "[2004,2024]"
+    },
+    {
+     "letter": "c",
+     "text": "[2005,2024]"
+    },
+    {
+     "letter": "d",
+     "text": "[2005,2025]"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(2,5).\n\n```cpp\nint f(int n,int x)\n{ if(n>0)\n    return f(f(n-2,x)-2,x-5);\n  return x;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "3"
+    },
+    {
+     "letter": "b",
+     "text": "0"
+    },
+    {
+     "letter": "c",
+     "text": "-2"
+    },
+    {
+     "letter": "d",
+     "text": "-5"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Variabila s poate accesa un șir de cel mult 20 de caractere, variabila aux este de tip char, iar celelalte variabile sunt de tip întreg. Indicați șirul accesat prin intermediul variabilei s în urma executării secvenței alăturate.\n\n```cpp\nstrcpy(s,\"ROMANIA\"); i=strlen(s)-1; j=3;\nwhile(j>=0)\n{ aux=s[i]; s[i]=s[i-j]; s[i-j]=aux;\n  i=i-j; j=j-1;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "ARMONIA"
+    },
+    {
+     "letter": "b",
+     "text": "IAMARON"
+    },
+    {
+     "letter": "c",
+     "text": "MANIARO"
+    },
+    {
+     "letter": "d",
+     "text": "MARONIA"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Un graf orientat are 6 vârfuri, numerotate de la 1 la 6, și arcele (1,2), (1,6), (2,3), (3,1), (3,4), (4,5), (5,3), (5,6). Indicați un circuit elementar al acestui graf.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1,2,3"
+    },
+    {
+     "letter": "b",
+     "text": "1,2,3,1"
+    },
+    {
+     "letter": "c",
+     "text": "1,2,3,4,5,3,1"
+    },
+    {
+     "letter": "d",
+     "text": "1,2,3,4,5,6,1"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Indicați numărul de noduri ale unui graf neorientat, complet, cu 300 de muchii.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "25"
+    },
+    {
+     "letter": "b",
+     "text": "30"
+    },
+    {
+     "letter": "c",
+     "text": "299"
+    },
+    {
+     "letter": "d",
+     "text": "301"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n,x,y\n  (numere naturale nenule, x≤n, y≤n)\nnr←0\npentru i←n,1,-1 execută\n  dacă i%x=0 și i%y≠0 atunci\n    nr←nr+1\n  altfel\n    dacă i%x≠0 și i%y=0 atunci\n      nr←nr+1\nscrie nr\n```\n\nScrieți valoarea afișată în urma executării algoritmului, dacă se citesc, în această ordine, numerele 15, 3, 4.",
+   "typed_answer": "6"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n,x,y\n  (numere naturale nenule, x≤n, y≤n)\nnr←0\npentru i←n,1,-1 execută\n  dacă i%x=0 și i%y≠0 atunci\n    nr←nr+1\n  altfel\n    dacă i%x≠0 și i%y=0 atunci\n      nr←nr+1\nscrie nr\n```\n\nScrieți două seturi distincte de date de intrare, astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea să se afișeze valoarea 0."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n,x,y\n  (numere naturale nenule, x≤n, y≤n)\nnr←0\npentru i←n,1,-1 execută\n  dacă i%x=0 și i%y≠0 atunci\n    nr←nr+1\n  altfel\n    dacă i%x≠0 și i%y=0 atunci\n      nr←nr+1\nscrie nr\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește n,x,y\n  (numere naturale nenule, x≤n, y≤n)\nnr←0\npentru i←n,1,-1 execută\n  dacă i%x=0 și i%y≠0 atunci\n    nr←nr+1\n  altfel\n    dacă i%x≠0 și i%y=0 atunci\n      nr←nr+1\nscrie nr\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat structura `pentru…execută` cu o structură repetitivă cu test inițial."
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking, se generează toate numerele formate din cifre distincte, cifre a căror sumă să fie 6. Primele patru soluții generate sunt, în această ordine: 1023, 1032, 105 și 1203. Scrieți cea de a cincea și cea de a șasea soluție generată.",
+   "typed_answer": "123 1230"
+  },
+  "II.3": {
+   "statement": "Variabila m memorează date despre o mașină de epocă: anul fabricației și data (ziua și luna) ultimei prezentări în cadrul unei expoziții de profil care a avut loc în anul curent. Știind că expresiile C/C++ de mai jos memorează anul fabricației mașinii (număr natural din intervalul [1880,1950]), ziua (număr natural din intervalul [1,31]) și luna (șir de cel mult 15 caractere) din anul curent la care a fost prezentată aceasta la o expoziție, scrieți definiția unei structuri, cu eticheta `epoca`, înregistrare care să permită memorarea datelor unei mașini de epocă, și declarați variabila m, de acest tip.\n\n```cpp\nm.anFabricatie   m.expo.zi   m.expo.luna\n```"
+  },
+  "III.1": {
+   "statement": "Două numere se numesc oglindite dacă fiecare se obține din celălalt, prin parcurgerea cifrelor acestuia de la dreapta la stânga. Două numere se numesc par-oglindite dacă numerele obținute din acestea, prin îndepărtarea tuturor cifrelor lor impare sau nule, sunt oglindite.\n\nSubprogramul `pao` are trei parametri:\n- `x` și `y`, prin care primește câte un număr natural din intervalul [0,10^9];\n- `rez`, prin care furnizează valoarea 1, dacă x și y sunt par-oglindite, sau valoarea 0, în caz contrar.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă x=814 și y=7003485, sau x=14 și y=700345, după apel rez=1, iar dacă x=814 și y=7003465, sau x=814 și y=7003845, sau x=15 și y=510, după apel rez=0."
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,10^2], `k` și `n` (k≥n), și construiește în memorie un tablou bidimensional cu n linii și n coloane, astfel încât parcurgând diagonala principală, de sus în jos, să se obțină un șir strict crescător format din primii n multipli naturali nenuli ai lui k, și parcurgând fiecare linie a sa, de la stânga la dreapta, să se obțină câte un șir strict descrescător de numere naturale consecutive.\n\nProgramul afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: pentru k=5 și n=4 se obține tabloul:\n\n```text\n5 4 3 2\n11 10 9 8\n17 16 15 14\n23 22 21 20\n```"
+  },
+  "III.3": {
+   "statement": "La o expoziție auto se află, în șir, mașini de epocă, fiecare având câte un cod, format prin alipirea, în această ordine, a două numere naturale nenule: identificatorul colecționarului care deține mașina, respectiv anul fabricației acesteia.\n\nFișierul `bac.txt` conține numere naturale: pe prima linie un număr x (x∈[1880,1950]), reprezentând un an calendaristic, iar pe a doua linie cel mult 10^5 numere din intervalul [10^4,10^9], reprezentând codurile mașinilor, în ordinea din șirul în care sunt expuse. Numerele aflate pe aceeași linie în fișier sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran identificatorii colecționarilor care dețin ultimele două mașini, din șirul celor expuse, ambele fiind fabricate în anul x și aflate în șir pe poziții consecutive, ca în exemplu. Numerele, nu neapărat distincte, sunt afișate în ordinea în care mașinile corespunzătoare apar în șir, separate printr-un spațiu, iar dacă nu există două astfel de mașini, se afișează pe ecran mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul conține numerele\n\n```text\n1925\n31885 21925 8931925 31925 121900 11925 31925 151925 61950 201925 121880\n```\n\natunci pe ecran se afișează `3 15`\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

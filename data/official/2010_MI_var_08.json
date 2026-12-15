@@ -1,0 +1,130 @@
+{
+ "paper": "2010 MI var 08",
+ "items": {
+  "I.1": {
+   "statement": "Se consideră definite trei variabile de tip `int`: `x`, `y` și `z`. O expresie C/C++ care are valoarea 1 dacă și numai dacă `x`, `y` și `z` au valori identice este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x==y && x==z`"
+    },
+    {
+     "letter": "b",
+     "text": "`x==y==z`"
+    },
+    {
+     "letter": "c",
+     "text": "`x==y || x==z || y==z`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x!=y && x!=z)`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\n\n```text\ncitește n   (număr natural nenul)\ns ← 0\npentru i ← 1, n execută\n   a ← 0\n   b ← 1\n   j ← 1\n   cât timp j < i execută\n      r ← 2*b - a\n      a ← b\n      b ← r\n      j ← j+1\n   s ← s + b\nscrie s\n```\n\na) Scrieți numărul afișat în urma executării algoritmului dacă pentru `n` se citește valoarea 6.",
+   "typed_answer": "21"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\n\n```text\ncitește n   (număr natural nenul)\ns ← 0\npentru i ← 1, n execută\n   a ← 0\n   b ← 1\n   j ← 1\n   cât timp j < i execută\n      r ← 2*b - a\n      a ← b\n      b ← r\n      j ← j+1\n   s ← s + b\nscrie s\n```\n\nb) Scrieți o valoare care poate fi citită pentru `n` astfel încât să se afișeze valoarea 55.",
+   "typed_answer": "10"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\n\n```text\ncitește n   (număr natural nenul)\ns ← 0\npentru i ← 1, n execută\n   a ← 0\n   b ← 1\n   j ← 1\n   cât timp j < i execută\n      r ← 2*b - a\n      a ← b\n      b ← r\n      j ← j+1\n   s ← s + b\nscrie s\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, care să conțină o singură structură repetitivă."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\n\n```text\ncitește n   (număr natural nenul)\ns ← 0\npentru i ← 1, n execută\n   a ← 0\n   b ← 1\n   j ← 1\n   cât timp j < i execută\n      r ← 2*b - a\n      a ← b\n      b ← r\n      j ← j+1\n   s ← s + b\nscrie s\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Se consideră un graf neorientat cu 6 noduri și 9 muchii. Numărul de muchii ce trebuie adăugate, pentru ca graful obținut să fie complet, este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "12"
+    },
+    {
+     "letter": "d",
+     "text": "15"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Se consideră secvența de instrucțiuni alăturată, în care variabilele `i` și `j` sunt de tip întreg, iar variabila `s` poate memora un șir de cel mult 20 de caractere. Șirul afișat în urma executării secvenței este:\n\n```cpp\nstrcpy(s, \"bacalaureat\");\nj = strlen(s);\nfor (i=0; i<3; i++)\n    if (s[i] != s[j-i-1])\n        s[i] = s[j-i-1];\ncout << s;    // sau: printf(\"%s\", s);\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`aureatbacal`"
+    },
+    {
+     "letter": "b",
+     "text": "`bacalaureab`"
+    },
+    {
+     "letter": "c",
+     "text": "`taealaureat`"
+    },
+    {
+     "letter": "d",
+     "text": "`taerualacab`"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "Se consideră un arbore cu rădăcină având 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,4], [3,5], [3,6]. Considerând că rădăcina este nodul numerotat cu 1 și că ea este situată pe nivelul 0 al arborelui, scrieți toate nodurile situate pe nivelul 2 al arborelui dat.",
+   "typed_answer": "4 5 6",
+   "accepted": [
+    "4, 5, 6"
+   ]
+  },
+  "II.4": {
+   "statement": "Variabilele `e1` și `e2`, declarate alăturat, memorează numele și data nașterii pentru câte un elev. Știind că cei doi elevi sunt născuți în ani diferiți, scrieți secvența de instrucțiuni care afișează pe ecran numele elevului de vârstă mai mare.\n\n```cpp\nstruct data_n {\n    int an, luna, zi;\n};\nstruct elev {\n    char nume[20];\n    data_n d;\n} e1, e2;\n```"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural `n` (2≤n≤20) și construiește în memorie tabloul bidimensional cu `n` linii și `n` coloane, având proprietățile:\n- toate elementele situate pe diagonala principală sunt nule;\n- fiecare linie conține, începând cu diagonala principală, de la dreapta la stânga, un șir strict crescător de numere consecutive, iar începând cu diagonala principală, de la stânga la dreapta, tot un șir strict crescător de numere consecutive.\n\nProgramul afișează pe ecran tabloul construit, fiecare linie a tabloului pe câte o linie a ecranului, cu elementele aflate pe aceeași linie separate prin câte un spațiu.\n\nExemplu: dacă n=5 se afișează pe ecran tabloul:\n\n```text\n0 1 2 3 4\n1 0 1 2 3\n2 1 0 1 2\n3 2 1 0 1\n4 3 2 1 0\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează toate numerele pare cu câte trei cifre, cifre care aparțin mulțimii {7, 8, 1, 6, 2, 3}. Primele 4 soluții generate sunt, în această ordine: 778, 776, 772, 788. Cea de a 8-a soluție generată este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "712"
+    },
+    {
+     "letter": "b",
+     "text": "716"
+    },
+    {
+     "letter": "c",
+     "text": "718"
+    },
+    {
+     "letter": "d",
+     "text": "782"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Se consideră subprogramul `f`, definit alăturat. Scrieți două numere naturale din intervalul deschis (20,30), care pot fi memorate în variabilele întregi `x1`, respectiv `x2`, astfel încât valoarea lui `f(x1,3)` să fie 29, iar valoarea lui `f(3,x2)` să fie 1.\n\n```cpp\nint f(int a, int b)\n{\n    if (a >= b)\n        return (a-b) + f(a/b, b);\n    return 1;\n}\n```"
+  },
+  "III.3": {
+   "statement": "Se consideră șirul `s`, construit după regula alăturată:\n\n```text\n        1,                   dacă n ≤ 2\ns(n) =  3·s(n-1) - s(n-2),   dacă n > 3\n```\n\n(în exemplu, al treilea termen este 2, calculat pe baza celor doi termeni anteriori).\n\nSubprogramul `sir` primește prin parametrul `n` un număr natural (3<n<20) și furnizează prin parametrul `a` un tablou unidimensional care memorează primii `n` termeni ai șirului `s`, definit după regula de mai sus, astfel încât numerele impare să ocupe primele poziții în tablou, iar cele pare să fie memorate în continuarea celor impare.\n\nScrieți definiția completă a subprogramului `sir`.\n\nExemplu: dacă n=6, primii șase termeni ai șirului sunt 1, 1, 2, 5, 13, 34, iar, după apel, tabloul construit poate fi (1,1,5,13,2,34).",
+   "note": "printed rule reads 'n>3' (term 3 left unspecified; barem accepts value computed from previous two)"
+  },
+  "III.4": {
+   "statement": "Fișierul `bac.in` conține pe prima linie un număr natural `n` (3<n<1000), iar pe următoarea linie, un șir de `n` numere naturale distincte, de cel mult nouă cifre fiecare. Numerele din șir sunt separate prin câte un spațiu și cel puțin două dintre ele au ultima cifră egală cu 5.\n\na) Scrieți un program C/C++ care citește toate numerele din fișier și, utilizând un algoritm eficient din punct de vedere al timpului de executare și al memoriei utilizate, determină și afișează pe ecran cele mai mari două numere din șir care au ultima cifră egală cu 5. Numerele determinate sunt afișate în ordine crescătoare, separate printr-un spațiu.\n\nExemplu: dacă fișierul `bac.in` are conținutul\n\n```text\n10\n97 5 11 1 8 6 85 3 25 15\n```\n\npe ecran se vor afișa, în această ordine, numerele: `25 85`\n\nb) Descrieți succint, în limbaj natural (3-4 rânduri), algoritmul utilizat la punctul a) și justificați eficiența acestuia."
+  }
+ }
+}

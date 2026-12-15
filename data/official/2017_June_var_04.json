@@ -1,0 +1,126 @@
+{
+ "paper": "2017 June var 04",
+ "items": {
+  "I.1": {
+   "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are exact o cifră.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x%10==x`"
+    },
+    {
+     "letter": "b",
+     "text": "`x/10==x`"
+    },
+    {
+     "letter": "c",
+     "text": "`x%10==x/10`"
+    },
+    {
+     "letter": "d",
+     "text": "`(x%10)/10==x`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\npentru i ← 1, n execută\n  pentru j ← 1, n execută\n    dacă i = j sau i+j = n+1 atunci\n      scrie '#'\n    altfel\n      scrie j\n```\n\nScrieți ce se afișează dacă se citește numărul 3.",
+   "typed_answer": "#2#1#3#2#"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\npentru i ← 1, n execută\n  pentru j ← 1, n execută\n    dacă i = j sau i+j = n+1 atunci\n      scrie '#'\n    altfel\n      scrie j\n```\n\nScrieți un număr care poate fi citit, astfel încât, în urma executării algoritmului numărul de simboluri # afișate să fie 100.",
+   "typed_answer": "50"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\npentru i ← 1, n execută\n  pentru j ← 1, n execută\n    dacă i = j sau i+j = n+1 atunci\n      scrie '#'\n    altfel\n      scrie j\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat prima structură pentru...execută cu o structură repetitivă cu test inițial."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\n\n```text\ncitește n\n  (număr natural nenul)\npentru i ← 1, n execută\n  pentru j ← 1, n execută\n    dacă i = j sau i+j = n+1 atunci\n      scrie '#'\n    altfel\n      scrie j\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Indicați șirul afișat pe ecran în urma executării instrucțiunii următoare:\n\n```cpp\ncout<<strstr(\"veni,vidi,vici\",\"vi\");  |  printf(\"%s\",strstr(\"veni,vidi,vici\",\"vi\"));\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`vidi`"
+    },
+    {
+     "letter": "b",
+     "text": "`vidi,vici`"
+    },
+    {
+     "letter": "c",
+     "text": "`2`"
+    },
+    {
+     "letter": "d",
+     "text": "`6`"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Se consideră un graf neorientat cu 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "8"
+    },
+    {
+     "letter": "c",
+     "text": "10"
+    },
+    {
+     "letter": "d",
+     "text": "12"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "În declararea alăturată, variabila x memorează numele unui elev și cele două medii semestriale obținute de acesta la informatică. Scrieți o secvență de instrucțiuni C/C++ în urma executării căreia să se afișeze pe ecran prima literă a numelui și, pe linia următoare, media anuală la informatică a acestui elev.\n\n```cpp\nstruct elev\n       { char nume[30];\n         int media1, media2;\n       } x;\n```\n\nExemplu: dacă elevul are numele Popescu, iar cele două medii sunt 9, respectiv 10, se afișează pe ecran\n\n```text\nP\n9.5\n```"
+  },
+  "II.4": {
+   "statement": "Într-un graf orientat două circuite sunt distincte dacă ele diferă prin cel puțin un arc. Scrieți matricea de adiacență a unui graf orientat cu 5 vârfuri și 6 arce, care are două circuite elementare distincte."
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [3,50], n și m, și elementele unui tablou bidimensional cu n linii și m coloane, numere naturale din intervalul [0,10^4].\n\nProgramul modifică în memorie tabloul dat, atribuind valoarea elementului aflat pe ultima linie și pe ultima coloană a tabloului fiecărui element aflat pe conturul acestuia (pe prima linie, ultima linie, prima coloană, ultima coloană), apoi afișează pe ecran tabloul modificat, câte o linie a tabloului pe câte o linie a ecranului, elementele fiecărei linii fiind separate prin câte un spațiu.\n\nExemplu: dacă n=5, m=4 și tabloul este\n\n```text\n0 5 2 11\n3 2 10 2\n7 3 1 4\n4 5 0 12\n8 13 7 5\n```\n\natunci se obține tabloul următor:\n\n```text\n5 5 5 5\n5 2 10 5\n5 3 1 5\n5 5 0 5\n5 5 5 5\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează, în ordine strict crescătoare, toate numerele de trei cifre din mulțimea { 1, 2, 5, 7, 8 }, numere cu proprietatea că au cel mult două cifre impare. Primele șapte numere generate sunt, în această ordine: 112, 118, 121, 122, 125, 127, 128. Al optulea număr generat este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "151"
+    },
+    {
+     "letter": "b",
+     "text": "152"
+    },
+    {
+     "letter": "c",
+     "text": "157"
+    },
+    {
+     "letter": "d",
+     "text": "158"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Subprogramul f este definit alăturat. Scrieți valorile f(3,9) și f(1,1000).\n\n```cpp\nint f(int x,int y)\n{ if(x*5>y/5)\n    return x;\n  return f(x*5,y/5);\n}\n```",
+   "typed_answer": "3 25"
+  },
+  "III.3": {
+   "statement": "Subprogramul `duplicare` are un singur parametru, n, prin care primește un număr natural (n∈[1,10^4)). Subprogramul furnizează, prin același parametru, numărul obținut din n prin inserarea, după fiecare cifră pară din scrierea lui, a unei cifre egale cu jumătate din aceasta. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=2380 după apel, n=2138400, iar dacă n=35 după apel, n=35."
+  },
+  "III.4": {
+   "statement": "Numim secvență pară într-un șir o succesiune de termeni ai șirului cu proprietatea că sunt numere pare și că se află pe poziții consecutive în șir; orice secvență are cel puțin doi termeni și este maximală în raport cu proprietatea precizată (dacă i se adaugă un alt termen, secvența își pierde această proprietate). Lungimea secvenței este egală cu numărul termenilor săi.\n\nFișierul bac.txt conține un șir de cel mult 10^6 numere naturale din intervalul [0,10^9]. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran numărul de secvențe pare de lungime maximă din șir. Proiectați un algoritm eficient din punctul de vedere al spațiului de memorie utilizat și al timpului de executare.\n\nExemplu: dacă fișierul bac.txt conține valorile `1 2 3 4 6 10 2 8 5 7 9 4 6 10 121 20 4 11 10 2 5 2 6 8 10 16` se afișează pe ecran numărul 2.\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

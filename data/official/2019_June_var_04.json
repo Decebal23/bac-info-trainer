@@ -1,0 +1,150 @@
+{
+ "paper": "2019 June var 04",
+ "items": {
+  "I.1": {
+   "statement": "Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ alăturate să fie 1.\n\n```cpp\nx/2+x%y-x/y==0\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "x=4 și y=2"
+    },
+    {
+     "letter": "b",
+     "text": "x=6 și y=3"
+    },
+    {
+     "letter": "c",
+     "text": "x=8 și y=4"
+    },
+    {
+     "letter": "d",
+     "text": "x=10 și y=0"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Valoarea lui f(6) este:\n\n```cpp\nint f(int n)\n{ if (n<=2) return n;\n  if (n%2==1) return f(n-2)-f(n-1);\n  return f(n-1)-f(n-2);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "5"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "1"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "Variabila x este de tip char și memorează o literă mică a alfabetului englez. Indicați expresia C/C++ care are valoare nenulă dacă și numai dacă litera memorată în variabila x este o vocală. Se consideră vocale literele a, e, i, o, u.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`strcmp(x,\"aeiou\")==0`"
+    },
+    {
+     "letter": "b",
+     "text": "`strchr(\"aeiou\",x)`"
+    },
+    {
+     "letter": "c",
+     "text": "`'a'<=x && x<='u'`"
+    },
+    {
+     "letter": "d",
+     "text": "`x==a || x==e || x==i || x==o || x==u`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking, se generează, în ordine strict descrescătoare, toate numerele naturale de câte patru cifre distincte din mulțimea { 0, 1, 2, 3, 4, 5 }. Primele șase numere generate sunt, în această ordine: 5432, 5431, 5430, 5423, 5421, 5420. Al șaptelea număr generat este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5415"
+    },
+    {
+     "letter": "b",
+     "text": "5413"
+    },
+    {
+     "letter": "c",
+     "text": "5342"
+    },
+    {
+     "letter": "d",
+     "text": "5340"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 20 de noduri și 10 muchii. Numărul maxim de componente conexe pe care le poate avea acest graf este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "10"
+    },
+    {
+     "letter": "c",
+     "text": "16"
+    },
+    {
+     "letter": "d",
+     "text": "20"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește m, n, p, q\n  (numere naturale nenule, p ≤ q)\ns1 ← 0; s2 ← 0\ncât timp p ≤ q execută\n  dacă p%m = 0 sau p%n = 0 atunci\n    s1 ← s1+1\n  dacă p%m = 0 și p%n = 0 atunci\n    s2 ← s2+1\n  p ← p+1\ns ← s1-2*s2\nscrie s\n```\n\nScrieți valoarea afișată dacă se citesc, în această ordine, numerele 4, 3, 11 și 25.",
+   "typed_answer": "3"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește m, n, p, q\n  (numere naturale nenule, p ≤ q)\ns1 ← 0; s2 ← 0\ncât timp p ≤ q execută\n  dacă p%m = 0 sau p%n = 0 atunci\n    s1 ← s1+1\n  dacă p%m = 0 și p%n = 0 atunci\n    s2 ← s2+1\n  p ← p+1\ns ← s1-2*s2\nscrie s\n```\n\nDacă pentru m, n și p se citesc numerele 3, 5, respectiv 1, scrieți două numere care pot fi citite pentru q astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 10.",
+   "accepted": [
+    "25",
+    "26",
+    "30",
+    "31",
+    "32"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește m, n, p, q\n  (numere naturale nenule, p ≤ q)\ns1 ← 0; s2 ← 0\ncât timp p ≤ q execută\n  dacă p%m = 0 sau p%n = 0 atunci\n    s1 ← s1+1\n  dacă p%m = 0 și p%n = 0 atunci\n    s2 ← s2+1\n  p ← p+1\ns ← s1-2*s2\nscrie s\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b.\n\n```text\ncitește m, n, p, q\n  (numere naturale nenule, p ≤ q)\ns1 ← 0; s2 ← 0\ncât timp p ≤ q execută\n  dacă p%m = 0 sau p%n = 0 atunci\n    s1 ← s1+1\n  dacă p%m = 0 și p%n = 0 atunci\n    s2 ← s2+1\n  p ← p+1\ns ← s1-2*s2\nscrie s\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind structura cât timp...execută cu o structură repetitivă de tip pentru...execută."
+  },
+  "II.2": {
+   "statement": "Un graf orientat cu 6 vârfuri, numerotate de la 1 la 6, are arcele (1,2), (1,4), (2,5), (2,6), (3,5), (4,1), (5,1), (6,5). Scrieți un drum elementar de lungime maximă din graful dat."
+  },
+  "II.3": {
+   "statement": "Variabila fig, declarată alăturat, memorează lungimea razei unui cerc și coordonatele centrului acestuia, în sistemul de coordonate xOy.\n\n```cpp\nstruct punct\n{  float x,y;\n};\nstruct cerc\n{  struct punct centru;\n   float raza;\n}fig;\n```\n\nScrieți o secvență de instrucțiuni prin care se inițializează variabila fig, astfel încât cercul corespunzător acesteia să aibă raza 1 și centrul în originea sistemului de coordonate."
+  },
+  "III.1": {
+   "statement": "Subprogramul `Impare` are un singur parametru, n, prin care primește un număr natural (n∈[1,10^9]), cu cel puțin o cifră impară. Subprogramul înlocuiește fiecare cifră impară a lui n cu cea mai mare cifră pară strict mai mică decât ea (astfel cifra 1 se înlocuiește cu cifra 0, cifra 3 cu cifra 2 etc.) și furnizează numărul obținut tot prin parametrul n. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=235690, atunci, după apel, n=224680, iar dacă n=15690, atunci, după apel, n=4680."
+  },
+  "III.2": {
+   "statement": "Un tablou bidimensional cu număr impar de coloane este numit simetric față de coloana din mijloc dacă, pe fiecare linie a tabloului, elementele dispuse simetric față de elementul din mijloc al liniei respective au valori egale.\n\nScrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [3,21], m și n (n impar), și elementele unui tablou bidimensional cu m linii și n coloane, numere naturale din intervalul [0,10^4]. Programul afișează pe ecran mesajul DA, dacă tabloul este simetric față de coloana din mijloc, sau mesajul NU în caz contrar.\n\nExemplu: pentru m=4, n=5 și tabloul alăturat, se afișează pe ecran DA\n\n```text\n1 2 4 2 1\n3 5 5 5 3\n2 4 1 4 2\n1 1 1 1 1\n```"
+  },
+  "III.3": {
+   "statement": "Un termen al unui șir de numere se numește vârf local al acestuia dacă nu există niciun alt termen mai mare sau egal cu el care să îl preceadă în șir sau dacă este egal cu termenul vecin anterior, iar acesta este vârf local.\n\nFișierul bac.txt conține un șir format din cel puțin două și cel mult 10^6 numere naturale din intervalul [0,10^3], separate prin câte un spațiu. Se cere să se afișeze pe ecran, separate prin câte un spațiu, toate vârfurile locale ale șirului aflat în fișier. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă fișierul conține numerele `7 4 9 10 10 10 8 10 10 8 30` se afișează pe ecran `7 9 10 10 10 30`\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

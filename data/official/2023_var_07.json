@@ -1,0 +1,144 @@
+{
+ "paper": "2023 var 07",
+ "items": {
+  "I.1": {
+   "statement": "Indicați numerele pe care le pot memora variabilele întregi `x` și `y`, astfel încât valoarea expresiei C/C++ alăturate să fie 1.\n\n```cpp\ny%x-(x/y)*3!=0\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x=25` și `y=75`"
+    },
+    {
+     "letter": "b",
+     "text": "`x=25` și `y=15`"
+    },
+    {
+     "letter": "c",
+     "text": "`x=15` și `y=0`"
+    },
+    {
+     "letter": "d",
+     "text": "`x=10` și `y=30`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul `f` este definit alăturat. Indicați valoarea `f(3,2)`.\n\n```cpp\nint f(int x, int y)\n{ int z;\n  if (y==0) return 1;\n  z=f(x,y/2);\n  if (y%2!=0) return z*z*x;\n  return z*z;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "9"
+    },
+    {
+     "letter": "d",
+     "text": "18"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Variabila `s` poate accesa un șir cu cel mult 20 de caractere. Indicați șirul accesat prin `s` în urma executării secvenței alăturate.\n\n```cpp\nstrcpy(s,\"2019\");\nstrcpy(s+3,\"23\");\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`20123`"
+    },
+    {
+     "letter": "b",
+     "text": "`201923`"
+    },
+    {
+     "letter": "c",
+     "text": "`202223`"
+    },
+    {
+     "letter": "d",
+     "text": "`2023`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea { bergamotă, cireș, iris, lămâie, salcâm }. Două parfumuri sunt distincte dacă diferă prin cel puțin o esență. Primele patru soluții obținute sunt, în această ordine: (bergamotă, cireș, iris), (bergamotă, cireș, lămâie), (bergamotă, cireș, salcâm) și (bergamotă, iris, lămâie). Indicați penultima soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(cireș, iris, salcâm)"
+    },
+    {
+     "letter": "b",
+     "text": "(cireș, lămâie, salcâm)"
+    },
+    {
+     "letter": "c",
+     "text": "(lămâie, iris, salcâm)"
+    },
+    {
+     "letter": "d",
+     "text": "(iris, lămâie, salcâm)"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 5 noduri, numerotate de la 1 la 5, cu gradele figurate în tabelul alăturat. Indicați o pereche de valori posibile pentru x și y.\n\n| Nod | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| Grad | 2 | x | 3 | 3 | y |",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0 și 4"
+    },
+    {
+     "letter": "b",
+     "text": "1 și 5"
+    },
+    {
+     "letter": "c",
+     "text": "2 și 3"
+    },
+    {
+     "letter": "d",
+     "text": "3 și 3"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural nenul)\nx←0\ncât timp n>0 execută\n  citește a,b (numere naturale)\n  c←a; p←1\n  cât timp a>9 execută\n    a←[a/10]; p←p*10\n  a←a*p+b\n  dacă a≠c atunci\n    x←x+1\n  n←n-1\nscrie x\n```\n\nScrieți valoarea afișată dacă se citesc, în această ordine, numerele 3, 746, 82, 3067, 67, 78, 178.",
+   "typed_answer": "2"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural nenul)\nx←0\ncât timp n>0 execută\n  citește a,b (numere naturale)\n  c←a; p←1\n  cât timp a>9 execută\n    a←[a/10]; p←p*10\n  a←a*p+b\n  dacă a≠c atunci\n    x←x+1\n  n←n-1\nscrie x\n```\n\nDacă pentru n se citește numărul 2, scrieți un șir de numere naturale din intervalul [0,9] care pot fi citite în continuare, în acea ordine, astfel încât, în urma executării algoritmului, să se afișeze valoarea 0."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural nenul)\nx←0\ncât timp n>0 execută\n  citește a,b (numere naturale)\n  c←a; p←1\n  cât timp a>9 execută\n    a←[a/10]; p←p*10\n  a←a*p+b\n  dacă a≠c atunci\n    x←x+1\n  n←n-1\nscrie x\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural nenul)\nx←0\ncât timp n>0 execută\n  citește a,b (numere naturale)\n  c←a; p←1\n  cât timp a>9 execută\n    a←[a/10]; p←p*10\n  a←a*p+b\n  dacă a≠c atunci\n    x←x+1\n  n←n-1\nscrie x\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind prima structură `cât timp...execută` cu o structură repetitivă de tip `pentru...execută`."
+  },
+  "II.2": {
+   "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nUn arbore cu 6 noduri, numerotate de la 1 la 6, are muchiile [1,2], [2,3], [2,6], [3,4], [3,5]. Scrieți nodurile care pot fi desemnate ca rădăcină, astfel încât fiecare dintre arborii obținuți să aibă un număr minim de niveluri.",
+   "typed_answer": "2 3"
+  },
+  "II.3": {
+   "statement": "Variabila `p`, declarată alăturat, memorează caracteristicile unui produs: denumire și preț. Scrieți o secvență de instrucțiuni C/C++ prin care variabila `a` memorează valoarea primei litere a denumirii produsului respectiv, dacă acesta are prețul strict mai mic decât 100, sau caracterul `*` în caz contrar.\n\n```cpp\nstruct produs\n{ char denumire[20];\n  int pret;\n}p;\nchar a;\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul `DNPI` are un singur parametru, `n`, prin care primește un număr natural (n∈[1,10^9]), și afișează pe ecran, separați prin câte un spațiu, toți divizorii pozitivi impari ai lui n care NU sunt primi. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=90, se afișează pe ecran, nu neapărat în această ordine, numerele `1 9 15 45`."
+  },
+  "III.2": {
+   "statement": "Un joc folosește o tablă dreptunghiulară, pe care sunt reprezentate celule de dimensiune egală, dispuse pe m linii și pe n coloane. În fiecare celulă este înscris un număr natural.\n\nNumim pătrat de valoare p patru celule ale tablei, situate pe două linii consecutive și pe două coloane consecutive, cu proprietatea că suma valorilor înscrise în aceste celule este egală cu p. Scopul jocului este determinarea unui pătrat de valoare maximă.\n\nScrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,20], m și n, apoi elementele unui tablou bidimensional cu m linii și n coloane, numere naturale din intervalul [0,10^4], reprezentând numerele înscrise pe tabla de joc, în ordinea dispunerii celulelor corespunzătoare. Programul determină un pătrat de valoare maximă al tablei și afișează pe ecran această valoare.\n\nExemplu: pentru m=5, n=4 și tabloul de mai jos, se afișează pe ecran valoarea 36, corespunzătoare pătratului de celule care conține valorile 10, 1, 13 și 12.\n\n```text\n1  1  2 30\n3 10  1  2\n1 13 12  1\n1  2  3  1\n7  1 20  1\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul `date.in` conține pe prima linie două numere naturale din intervalul [1,10^6], m și n, iar pe următoarele două linii numere naturale din intervalul [0,10^2): pe a doua linie un șir A, de m numere, iar pe a treia linie un șir B, de n numere. Numerele aflate pe aceeași linie sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran numărul maxim de perechi de forma (pa,pb) (pa∈[1,m], pb∈[1,n]), cu proprietatea că termenul de pe poziția pa din șirul A are aceeași valoare cu termenul de pe poziția pb din șirul B și că fiecare poziție, corespunzătoare șirului A, respectiv șirului B, apare în cel mult o pereche, ca în exemplu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele de mai jos, se afișează pe ecran 6 (de exemplu, pentru perechile (1,1), (2,9), (4,2), (5,5), (6,6), (7,7) sau pentru perechile (1,2), (2,9), (4,1), (5,7), (6,8), (8,5)).\n\n```text\n8 9\n1 0 4 1 5 3 5 5\n1 1 1 7 5 3 5 3 0\n```\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

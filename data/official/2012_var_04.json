@@ -1,0 +1,128 @@
+{
+ "paper": "2012 var 04",
+ "items": {
+  "I.1": {
+   "statement": "Variabila `x` este de tip întreg și memorează un număr natural. Expresia alăturată are valoarea 0 dacă și numai dacă expresia `x%5` are valoarea:\n\n`((x%5+1)%5+1)%5`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y`.\n\n```text\ncitește n, p   (numere naturale nenule)\ns ← 0\npentru i ← 1, n execută\n   j ← i\n   cât timp j%p ≠ 0 execută\n      j ← j-1\n   s ← s + j\nscrie s\n```\n\na) Scrieți valoarea afișată dacă se citesc, în această ordine, numerele 7, 5.",
+   "typed_answer": "15"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y`.\n\n```text\ncitește n, p   (numere naturale nenule)\ns ← 0\npentru i ← 1, n execută\n   j ← i\n   cât timp j%p ≠ 0 execută\n      j ← j-1\n   s ← s + j\nscrie s\n```\n\nb) Scrieți două seturi de date de intrare, formate din numere naturale cu cel mult două cifre fiecare, astfel încât în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 28."
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y`.\n\n```text\ncitește n, p   (numere naturale nenule)\ns ← 0\npentru i ← 1, n execută\n   j ← i\n   cât timp j%p ≠ 0 execută\n      j ← j-1\n   s ← s + j\nscrie s\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura `pentru ... execută` cu o structură repetitivă cu test final."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y`.\n\n```text\ncitește n, p   (numere naturale nenule)\ns ← 0\npentru i ← 1, n execută\n   j ← i\n   cât timp j%p ≠ 0 execută\n      j ← j-1\n   s ← s + j\nscrie s\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul `x` dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea `x`. Pe nivelul 0 se află un singur nod (rădăcina).\n\nSe consideră arborele cu 7 noduri, numerotate de la 1 la 7, reprezentat prin vectorul de „tați” (0,1,1,3,4,2,3). Mulțimea tuturor nodurilor aflate pe nivelul 2 este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "{1, 2, 6}"
+    },
+    {
+     "letter": "b",
+     "text": "{2, 3}"
+    },
+    {
+     "letter": "c",
+     "text": "{4, 7}"
+    },
+    {
+     "letter": "d",
+     "text": "{4, 6, 7}"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Se consideră graful neorientat cu șase noduri, reprezentat în figură: muchiile sunt [1,2], [1,3], [1,5], [3,4], [4,6]. Numărul minim de muchii ce trebuie adăugate, astfel încât în graful obținut fiecare nod să aparțină unui ciclu, este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.3": {
+   "statement": "Se consideră declararea alăturată, în care variabilele `t1` și `t2` memorează lungimile laturilor a două triunghiuri.\n\n```cpp\nstruct triunghi {\n    int a, b, c;\n} t1, t2;\n```\n\nScrieți o expresie C/C++ care are valoarea 1 dacă și numai dacă triunghiul corespunzător variabilei `t1` are perimetrul strict mai mare decât perimetrul triunghiului corespunzător variabilei `t2`."
+  },
+  "II.4": {
+   "statement": "Se consideră două șiruri de caractere `a`, de lungime `na`, și `b`, de lungime `nb`. Șirul `a` este numit sufix al șirului `b` dacă na≤nb și subșirul lui `b` determinat de ultimele sale `na` caractere coincide cu `a`.\n\nÎn secvența de instrucțiuni de mai jos variabila `i` este de tip întreg, iar variabila `s` memorează un șir cu cel mult 20 de caractere.\n\nFără a utiliza alte variabile, scrieți una sau mai multe instrucțiuni care pot înlocui punctele de suspensie astfel încât, în urma executării secvenței obținute, să se afișeze pe ecran, în ordinea descrescătoare a lungimii, separate prin câte un spațiu, toate sufixele șirului memorat în variabila `s`, ca în exemplu.\n\nExemplu: pentru șirul `elevi` se afișează: `elevi levi evi vi i`\n\n```cpp\nfor (i=0; i<strlen(s); i++)\n    ..................\n```"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural `n` (2<n≤15) și construiește în memorie un tablou bidimensional cu `n` linii și `n` coloane în care:\n- toate elementele din prima coloană au valoarea 1;\n- ultima linie conține, în ordine strict crescătoare, numerele naturale din intervalul [1, n];\n- oricare alt element este obținut prin însumarea celor două elemente vecine cu el, aflate pe linia imediat următoare și pe aceeași coloană cu el, respectiv pe aceeași linie cu el și pe coloana anterioară, ca în exemplu.\n\nProgramul afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele fiecărei linii fiind separate prin câte un spațiu.\n\nExemplu: pentru n=4 pe ecran se afișează tabloul:\n\n```text\n1 5 15 35\n1 4 10 20\n1 3 6 10\n1 2 3 4\n```"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează, în ordine lexicografică, toate șirurile de maximum 4 litere distincte din mulțimea {a, v, i, o, n}. Primele 5 șiruri generate sunt, în această ordine: `a`, `ai`, `ain`, `aino`, `ainv`. Imediat după șirul `avn` se generează:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`avi`"
+    },
+    {
+     "letter": "b",
+     "text": "`avni`"
+    },
+    {
+     "letter": "c",
+     "text": "`avo`"
+    },
+    {
+     "letter": "d",
+     "text": "`iano`"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Se consideră subprogramul `f`, definit alăturat. Scrieți valorile `f(3,4)` și `f(2,20)`.\n\n```cpp\nint f(int x, int y)\n{\n    if (x*2 > y)\n        return x;\n    return f(x*2, y);\n}\n```",
+   "typed_answer": "3 16",
+   "accepted": [
+    "3, 16"
+   ]
+  },
+  "III.3": {
+   "statement": "Se consideră subprogramul `zero`, cu doi parametri:\n- `n`, prin care primește o valoare naturală 2<n<50;\n- `v`, prin care primește un tablou unidimensional cu 2·n elemente, numere naturale cu cel mult 4 cifre. Numărul de elemente pare este egal cu numărul de elemente impare. Elementele au indici de la 1 la 2·n.\n\nSubprogramul modifică tabloul astfel încât elementele impare să aibă indici impari, iar elementele pare să aibă indici pari. Tabloul modificat este furnizat tot prin parametrul `v`.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=5 și v=(4, 5, 0, 9, 10, 7, 15, 3, 8, 10), atunci după apel o soluție posibilă este: v=(5, 4, 9, 0, 15, 10, 7, 8, 3, 10)."
+  },
+  "III.4": {
+   "statement": "Fișierul `bac.txt` conține pe prima linie un număr natural par `n` cu cel mult 3 cifre, iar pe următoarea linie un șir de `n` numere naturale cu cel mult nouă cifre. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran mesajul `Da` dacă în șir există un element care să fie strict mai mare decât jumătate dintre numerele din șir. Dacă în șir nu se află o astfel de valoare, pe ecran se afișează mesajul `Nu`.\n\nPentru determinarea numărului cerut se utilizează un algoritm eficient din punctul de vedere al memoriei și al timpului de executare.\n\nExemplu: dacă fișierul `bac.txt` are conținutul\n\n```text\n6\n8 34 34 34 5 34\n```\n\natunci pe ecran se afișează `Nu`, iar dacă fișierul are conținutul\n\n```text\n8\n1 5 6 12 3 12 12 9\n```\n\natunci pe ecran se afișează `Da`.\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

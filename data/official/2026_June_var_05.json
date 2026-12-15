@@ -1,0 +1,150 @@
+{
+ "paper": "2026 June var 05",
+ "items": {
+  "I.1": {
+   "statement": "Indicați o expresie C/C++ cu valoarea 1.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!(2>3 || 3>4)`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(2>3) && 3>4`"
+    },
+    {
+     "letter": "c",
+     "text": "`2>3 && !(3>4)`"
+    },
+    {
+     "letter": "d",
+     "text": "`4>3>2`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea lui f(56579).\n\n```cpp\nint f(int n)\n{ if(n==0)return 0;\n  if(n%2==1)return f(n/10)+1;\n  return f(n/10)-1;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0"
+    },
+    {
+     "letter": "b",
+     "text": "1"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "3"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "În muzica clasică, o sonată este o lucrare compusă din trei părți. Variabila declarată alăturat memorează indicativul unei sonate și durata fiecăreia dintre cele trei părți ale acesteia, exprimată în minute și secunde. Indicați o expresie a cărei valoare este egală cu durata celei de a doua părți a sonatei, exprimată în secunde.\n\n```cpp\nstruct sonata\n{ int indicativ;\n  struct\n  { int min,sec;\n  }unu,doi,trei;\n}s;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`s.doi.sec+60*s.doi.min`"
+    },
+    {
+     "letter": "b",
+     "text": "`sonata.doi.sec+60*sonata.doi.min`"
+    },
+    {
+     "letter": "c",
+     "text": "`sec.doi.s+60*min.doi.s`"
+    },
+    {
+     "letter": "d",
+     "text": "`doi.sec.sonata.s+60*doi.min.sonata.s`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Un arbore cu 8 noduri, numerotate de la 1 la 8, este reprezentat prin vectorul de tați: (3,4,0,3,4,8,2,3). Indicați numărul de niveluri ale arborelui.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "7"
+    },
+    {
+     "letter": "b",
+     "text": "5"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "2"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.5": {
+   "statement": "Un graf orientat cu 7 vârfuri, numerotate de la 1 la 7, are arcele (1,2), (2,3), (3,1), (4,5), (4,6), (5,6), (6,7), (7,4). Indicați numărul minim de arce care pot fi adăugate și poziționate adecvat, astfel încât graful orientat obținut să fie tare conex.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n,k\n  (numere naturale nenule, m≤n, 0≤k≤9)\nnr ← 0\npentru i ← m,n execută\n  x ← i\n  repetă\n    dacă x%10=k atunci\n      nr ← nr+1\n    x ← [x/10]\n  până când x=0\nscrie nr\n```\n\na. Scrieți valoarea afișată în urma executării algoritmului dacă se citesc, în această ordine, numerele 120, 126, 2.",
+   "typed_answer": "8"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n,k\n  (numere naturale nenule, m≤n, 0≤k≤9)\nnr ← 0\npentru i ← m,n execută\n  x ← i\n  repetă\n    dacă x%10=k atunci\n      nr ← nr+1\n    x ← [x/10]\n  până când x=0\nscrie nr\n```\n\nb. Dacă pentru m se citește numărul 2026, iar pentru k se citește numărul 6, scrieți două numere din intervalul [10^3,10^4] care pot fi citite pentru n, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze valoarea 2."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n,k\n  (numere naturale nenule, m≤n, 0≤k≤9)\nnr ← 0\npentru i ← m,n execută\n  x ← i\n  repetă\n    dacă x%10=k atunci\n      nr ← nr+1\n    x ← [x/10]\n  până când x=0\nscrie nr\n```\n\nc. Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n,k\n  (numere naturale nenule, m≤n, 0≤k≤9)\nnr ← 0\npentru i ← m,n execută\n  x ← i\n  repetă\n    dacă x%10=k atunci\n      nr ← nr+1\n    x ← [x/10]\n  până când x=0\nscrie nr\n```\n\nd. Scrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat structura pentru...execută cu o structură de tip cât timp...execută."
+  },
+  "II.2": {
+   "statement": "Lacătul unei biciclete are un cifru format din 5 cifre distincte, astfel încât oricare două cifre alăturate au parități diferite. Pentru că a uitat cifrul, Andrei încearcă toate soluțiile posibile, pe care le generează în ordine lexicografică, utilizând metoda backtracking. Două cifruri diferă prin cel puțin o cifră sau prin ordinea acestora, primele șase fiind, în ordinea generării: 01234, 01236, 01238, 01254, 01256, 01258. Scrieți două soluții, una generată imediat înainte, iar cealaltă generată imediat după 16789.",
+   "typed_answer": "16785 16903",
+   "accepted": [
+    "16785, 16903",
+    "16785;16903",
+    "16785 și 16903",
+    "16785 si 16903"
+   ]
+  },
+  "II.3": {
+   "statement": "Variabilele s și t permit accesul la câte un șir de cel mult 50 de caractere; inițial t accesează un șir vid, iar s un șir ce memorează, în această ordine, numele și prenumele unui profesor, separate printr-un spațiu și formate din litere mari și mici ale alfabetului limbii engleze. Scrieți o secvență de instrucțiuni C/C++ în urma executării căreia variabila t accesează șirul format, în această ordine, din titlu (`Prof. `), urmat de prenume și nume, separate prin câte un spațiu, ca în exemplu. Declarați eventuale alte variabile necesare.\n\nExemplu: dacă s accesează șirul `POP Grigore`, atunci t accesează șirul `Prof. Grigore POP`."
+  },
+  "III.1": {
+   "statement": "O editură realizează seturi turistice, formate din câte o broșură de prezentare a zonei locale și câte un catalog al producătorilor locali, astfel încât dacă o broșură are p pagini, atunci p este un număr prim, iar catalogul din același set are 3·p pagini.\n\nSubprogramul **pagini** are un parametru, **n**, prin care primește un număr natural (n∈[2,10^4]). Subprogramul returnează valoarea 1 dacă, folosind toate cele n pagini, se poate realiza un set turistic, sau valoarea 0 în caz contrar. Scrieți în C/C++ definiția completă a subprogramului.\n\nExemplu: dacă n=44, subprogramul returnează valoarea 1 (se poate obține o broșură de 11 pagini și un catalog de 33=3·11 pagini), iar dacă n=48 sau n=27, subprogramul returnează 0."
+  },
+  "III.2": {
+   "statement": "Într-un tablou bidimensional, două coloane sunt numite stabile dacă suma valorilor de pe una dintre ele este egală cu suma valorilor de pe cealaltă, iar cele două coloane sunt consecutive în tablou.\n\nScrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [1,20], m și n, și m·n numere naturale din intervalul [0,10), elemente ale unui tablou bidimensional cu m linii și n coloane, numerotate începând de la 0. Programul afișează pe ecran toate perechile de numere x și y (x<y), pentru care coloanele x și y sunt stabile în tabloul dat, sau mesajul `nu exista`, dacă nu există astfel de coloane. Fiecare pereche se afișează pe câte o linie a ecranului, cu cele două valori în ordine strict crescătoare, separate prin câte un spațiu.\n\nExemplu: pentru m=6, n=7 și tabloul\n\n```text\n2 6 1 0 4 0 0\n0 3 5 2 3 1 0\n2 0 0 0 1 0 1\n6 0 5 0 6 0 1\n1 3 0 0 0 1 0\n1 0 1 0 2 0 0\n```\n\nse afișează pe ecran perechile de mai jos, nu neapărat în această ordine:\n\n```text\n0 1\n1 2\n5 6\n```"
+  },
+  "III.3": {
+   "statement": "Șirul 1, 2, 2, 5, 4, 11, 8, 23, 16, 47, ... este definit astfel: f₀=1, iar pentru orice n, număr natural strict pozitiv, fₙ=3·fₙ₋₁-1, dacă n este impar, sau fₙ=2·fₙ₋₂, dacă n este par.\n\nSe citește de la tastatură un număr natural x (x∈[4,10^9]), termen al șirului dat. Se cere să se scrie în fișierul bac.txt, în ordinea inversă apariției în șir, separați prin câte un spațiu, atât termenul citit, cât și toți cei care îl preced în șir pe acesta, ca în exemplu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă x=8, fișierul conține numerele `8 11 4 5 2 2 1`\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

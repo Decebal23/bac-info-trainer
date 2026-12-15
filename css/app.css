@@ -316,3 +316,13 @@ label.fld input, label.fld select { width: 100%; margin-top: 4px; padding: 10px 
 @media (hover: none), (max-width: 600px) { .kbd { display: none; } }
 body.inq .view:has(.onb)::before { content: ""; position: fixed; inset: -20%; z-index: -1; background: radial-gradient(40% 35% at 20% 20%, rgba(139,107,255,.35), transparent 70%), radial-gradient(35% 30% at 85% 70%, rgba(200,245,60,.18), transparent 70%); animation: drift 14s ease-in-out infinite alternate; }
 @keyframes drift { to { transform: translate(6%, -4%) rotate(8deg); } }
+
+.stmt { line-height: 1.55; }
+.stmt pre { font-size: 13px; }
+.typed { display: flex; gap: 8px; }
+.typed .tin { flex: 1; min-width: 0; font: inherit; font-size: 17px; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--s2); color: inherit; }
+.typed .tin:focus { outline: none; border-color: var(--brand); }
+.typed .tin.wrong { border-color: var(--bad); }
+.typed .tin.right { border-color: var(--ok); }
+
+code, pre, kbd, .opt .md, .tin { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }

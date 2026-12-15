@@ -1,0 +1,126 @@
+{
+ "paper": "2012 var 01",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia care are valoarea 1 dacă și numai dacă numărul memorat în variabila întreagă `x` aparține mulțimii {1,2,3}.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x==1 && x==2 && x==3`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x<=1 && x>=3)`"
+    },
+    {
+     "letter": "c",
+     "text": "`x==1 || x==2 || x==3`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x<=1 || x>=3)`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural)\nm ← 0\np ← 1\ncât timp n > 0 execută\n   dacă n%2 ≠ 0 atunci\n      n ← n-1\n   m ← m + (n%10)*p\n   n ← [n/10]\n   p ← p*10\nscrie m\n```\n\na) Scrieți numărul afișat dacă pentru variabila `n` se citește valoarea 56413.",
+   "typed_answer": "46402"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural)\nm ← 0\np ← 1\ncât timp n > 0 execută\n   dacă n%2 ≠ 0 atunci\n      n ← n-1\n   m ← m + (n%10)*p\n   n ← [n/10]\n   p ← p*10\nscrie m\n```\n\nb) Scrieți toate numerele naturale, fiecare având exact patru cifre, care pot fi citite pentru variabila `n` astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea să se afișeze valoarea 40.",
+   "typed_answer": "1040 1041 1050 1051 1140 1141 1150 1151"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural)\nm ← 0\np ← 1\ncât timp n > 0 execută\n   dacă n%2 ≠ 0 atunci\n      n ← n-1\n   m ← m + (n%10)*p\n   n ← [n/10]\n   p ← p*10\nscrie m\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura `cât timp ... execută` cu o structură repetitivă de alt tip."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural)\nm ← 0\np ← 1\ncât timp n > 0 execută\n   dacă n%2 ≠ 0 atunci\n      n ← n-1\n   m ← m + (n%10)*p\n   n ← [n/10]\n   p ← p*10\nscrie m\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Se consideră graful orientat cu 7 vârfuri, numerotate de la 1 la 7, și arcele (1,2), (2,3), (3,4), (4,1), (5,4), (7,5), (5,6). Numărul de vârfuri ale grafului care au gradul extern egal cu gradul intern este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Se consideră graful neorientat cu cinci noduri, reprezentat în figură: muchiile sunt [1,2], [2,3], [3,4], [4,5] (graful este un lanț 1–2–3–4–5). Numărul minim de muchii ce trebuie adăugate astfel încât, în graful obținut, între oricare două noduri distincte să existe cel puțin un lanț elementar de lungime 2, este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.3": {
+   "statement": "Se consideră declarările alăturate, în care variabila `s` memorează coordonatele, în sistemul de coordonate xOy, ale extremităților unui segment.\n\n```cpp\nstruct punct {\n    float x, y;\n};\nstruct segment {\n    punct A, B;\n} s;\n```\n\nScrieți o instrucțiune care afișează pe ecran pătratul lungimii segmentului corespunzător variabilei `s`."
+  },
+  "II.4": {
+   "statement": "În secvența de instrucțiuni de mai jos variabilele `i` și `j` sunt de tip întreg, iar variabila `A` memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 1 la 5. Elementele tabloului sunt numere întregi.\n\nFără a utiliza alte variabile, scrieți una sau mai multe instrucțiuni care pot înlocui punctele de suspensie astfel încât, în urma executării secvenței obținute, tabloul memorat în variabila `A` să aibă elementele din figura de mai jos.\n\n```cpp\nfor (i=1; i<=5; i++)\n    for (j=1; j<=5; j++)\n        ..................\n```\n\n```text\n2 3 4 0 1\n3 4 0 1 2\n4 0 1 2 3\n0 1 2 3 4\n1 2 3 4 0\n```"
+  },
+  "II.5": {
+   "statement": "Se consideră două șiruri de caractere `a`, de lungime `na`, și `b`, de lungime `nb`.\nȘirul `a` este numit prefix al șirului `b` dacă na≤nb și subșirul lui `b` determinat de primele sale `na` caractere coincide cu `a`. Șirul `a` este numit sufix al șirului `b` dacă na≤nb și subșirul lui `b` determinat de ultimele sale `na` caractere coincide cu `a`.\n\nScrieți un program C/C++ care citește de la tastatură două cuvinte, fiecare fiind format din cel mult 30 de caractere, numai litere mici ale alfabetului englez. După primul cuvânt se tastează Enter. Programul afișează pe ecran, separate prin câte un spațiu, toate sufixele primului cuvânt care sunt prefixe ale celui de al doilea cuvânt, ca în exemplu. Dacă nu există astfel de subșiruri, se afișează pe ecran mesajul `NU EXISTA`.\n\nExemple:\n- dacă se citesc, în ordine, cuvintele `rebele` și `elegant`, se afișează (nu neapărat în această ordine) subșirurile: `e ele`\n- iar dacă se citesc, în ordine, cuvintele `strai` și `rai`, se afișează subșirul `rai`"
+  },
+  "III.1": {
+   "statement": "Utilizând metoda backtracking se generează, în ordine lexicografică, toate șirurile de 5 cifre din mulțimea {0, 1, 2}, cu proprietatea că nu există două cifre pare pe poziții consecutive. Primele opt șiruri generate sunt, în această ordine: `01010`, `01011`, `01012`, `01101`, `01110`, `01111`, `01112`, `01121`. Al nouălea șir generat este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`01120`"
+    },
+    {
+     "letter": "b",
+     "text": "`01201`"
+    },
+    {
+     "letter": "c",
+     "text": "`01210`"
+    },
+    {
+     "letter": "d",
+     "text": "`10101`"
+    }
+   ],
+   "correct": "c"
+  },
+  "III.2": {
+   "statement": "Se consideră subprogramul `f`, definit alăturat. Scrieți ce se afișează în urma apelului de mai jos.\n\n```cpp\nvoid f(int x)\n{\n    cout << x;      // sau: printf(\"%d\", x);\n    if (x > 0)\n    {\n        if (x%2 == 0)\n            cout << '*';   // sau: printf(\"*\");\n        f(x/2);\n    }\n}\n```\n\nApel: `f(9);`",
+   "typed_answer": "94*2*10"
+  },
+  "III.3": {
+   "statement": "Se consideră subprogramul `dublu`, cu doi parametri:\n- `n`, prin care primește o valoare naturală 2<n<50;\n- `v`, prin care primește un tablou unidimensional cu `n` elemente, numere întregi cu cel mult 4 cifre. Cel puțin unul dintre elementele tabloului este strict pozitiv.\n\nDupă fiecare element strict pozitiv din tablou, subprogramul inserează câte un nou element, cu aceeași valoare, ca în exemplu. Tabloul modificat, precum și valoarea actualizată a lui `n`, sunt furnizate tot prin parametrii `v`, respectiv `n`.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=6 și v=(4, -5, 0, 9, 9, -2), atunci după apel n=9, iar v=(4, 4, -5, 0, 9, 9, 9, 9, -2)."
+  },
+  "III.4": {
+   "statement": "Un număr natural cu cel puțin două cifre se numește x-ordonat dacă toate cifrele sale sunt în ordine crescătoare și valoarea absolută a diferenței dintre oricare două cifre aflate pe poziții consecutive este egală cu `x`.\n\nExemple: numărul 2468 este 2-ordonat, numărul 147 este 3-ordonat; numerele 179 sau 131 nu sunt de tipul menționat.\n\nSe citește de la tastatură un număr natural `x` (1≤x≤8) și se cere scrierea în fișierul `BAC.TXT` a tuturor numerelor naturale distincte x-ordonate. Fiecare număr este scris pe câte o linie a fișierului.\n\nPentru determinarea numerelor cerute se utilizează un algoritm eficient din punctul de vedere al timpului de executare.\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

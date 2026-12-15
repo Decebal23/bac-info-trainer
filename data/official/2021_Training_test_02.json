@@ -1,0 +1,143 @@
+{
+ "paper": "2021 Training test 02",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele x și y sunt de tip întreg și memorează numere naturale nenule. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în x are cifra zecilor egală cu 2 și este un multiplu al numărului memorat în y.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x/10%10==2 && x%y==0`"
+    },
+    {
+     "letter": "b",
+     "text": "`x/10%10==2 || y%x==0`"
+    },
+    {
+     "letter": "c",
+     "text": "`x/2%10==10 && x%y==0`"
+    },
+    {
+     "letter": "d",
+     "text": "`x/2%10==10 || y%x==0`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nf(4);\n\nvoid f(int x)\n{ while(x>1){ x=x-1; f(x-1);}\n  cout<<x;   // sau: printf(\"%d\",x);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`11111`"
+    },
+    {
+     "letter": "b",
+     "text": "`00000`"
+    },
+    {
+     "letter": "c",
+     "text": "`01010`"
+    },
+    {
+     "letter": "d",
+     "text": "`01101`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a forma selecții de câte 4 piese ale soliștilor/formațiilor din mulțimea {„Bono”, „Bruce Springsteen”, „Bon Jovi”, „Leonard Cohen”, „Portugal.The Man”}, astfel încât pe oricare două poziții alăturate să nu se afle două piese ale soliștilor/formațiilor din submulțimea {„Bono”, „Bon Jovi”, „Portugal.The Man”}. Primele cinci selecții generate sunt, în această ordine, („Bono”, „Bruce Springsteen”, „Bono”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bono”, „Leonard Cohen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bono”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bon Jovi”). Ultima selecție generată este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Portugal.The Man”)"
+    },
+    {
+     "letter": "b",
+     "text": "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Bruce Springsteen”)"
+    },
+    {
+     "letter": "c",
+     "text": "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Leonard Cohen”)"
+    },
+    {
+     "letter": "d",
+     "text": "(„Portugal.The Man”, „Leonard Cohen”, „Leonard Cohen”, „Portugal.The Man”)"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (0,1,1,1,2,3,3,7,4,6). Indicați numărul de frunze ale arborelui.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "3"
+    },
+    {
+     "letter": "b",
+     "text": "4"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,4], [1,10], [2,3], [2,6], [2,9], [3,6], [4,10], [5,7], [5,8], [5,10], [7,8]. Indicați numărul minim de muchii care trebuie adăugate pentru ca graful obținut să aibă cel puțin un ciclu care să traverseze toate muchiile sale.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural, n>9)\ns ← 1\nc1 ← n%10; n ← [n/10]; c2 ← n%10\ndacă c1=c2 atunci s ← 0\naltfel\n   dacă c1<c2 atunci s ← -1\ncât timp (c1-c2)*s>0 și n>9 execută\n   c1 ← n%10; n ← [n/10]; c2 ← n%10\nscrie s,' ',n\n```\n\n**a.** Scrieți ce se afișează dacă se citește valoarea 2186310. (6p.)",
+   "typed_answer": "-1 21"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural, n>9)\ns ← 1\nc1 ← n%10; n ← [n/10]; c2 ← n%10\ndacă c1=c2 atunci s ← 0\naltfel\n   dacă c1<c2 atunci s ← -1\ncât timp (c1-c2)*s>0 și n>9 execută\n   c1 ← n%10; n ← [n/10]; c2 ← n%10\nscrie s,' ',n\n```\n\n**b.** Scrieți două numere din intervalul [10⁴,10⁵) care pot fi citite astfel încât, în urma executării algoritmului pentru fiecare dintre acestea să se afișeze două valori egale. (6p.)"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural, n>9)\ns ← 1\nc1 ← n%10; n ← [n/10]; c2 ← n%10\ndacă c1=c2 atunci s ← 0\naltfel\n   dacă c1<c2 atunci s ← -1\ncât timp (c1-c2)*s>0 și n>9 execută\n   c1 ← n%10; n ← [n/10]; c2 ← n%10\nscrie s,' ',n\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural, n>9)\ns ← 1\nc1 ← n%10; n ← [n/10]; c2 ← n%10\ndacă c1=c2 atunci s ← 0\naltfel\n   dacă c1<c2 atunci s ← -1\ncât timp (c1-c2)*s>0 și n>9 execută\n   c1 ← n%10; n ← [n/10]; c2 ← n%10\nscrie s,' ',n\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura cât timp...execută cu o structură repetitivă de alt tip. (6p.)"
+  },
+  "II.2": {
+   "statement": "Variabila p memorează simultan gradul unui polinom (număr natural din intervalul [0,10²)) și toți coeficienții acestuia (numere reale). Știind că expresiile C/C++ de mai jos au ca valori gradul unui polinom, respectiv termenul liber al acestuia, scrieți definiția unei structuri cu eticheta polinom, care permite memorarea datelor despre un polinom, și declarați corespunzător variabila p.\n\n```cpp\np.grad      p.coeficient[0]\n```\n(6p.)"
+  },
+  "II.3": {
+   "statement": "Variabila s memorează un șir de cel mult 20 de caractere (litere mari și mici ale alfabetului englez). Declarați eventuale alte variabile necesare și scrieți o secvență de instrucțiuni în urma executării căreia se afișează pe ecran vocalele care NU apar în șirul menționat.\n\nSe consideră vocale literele a, e, i, o, u, A, E, I, O, U.\n\nExemplu: dacă se citește textul `PREafrUMoASA` se afișează pe ecran, nu neapărat în această ordine, vocalele: `euOiI` (6p.)"
+  },
+  "III.1": {
+   "statement": "Subprogramul factori are doi parametri, n și m, prin care primește câte un număr natural din intervalul [1,10⁹]. Subprogramul returnează numărul valorilor prime care apar la aceeași putere atât în descompunerea în factori primi a lui n, cât și în descompunerea în factori primi a lui m.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=16500 și m=10780, atunci subprogramul returnează 2 (16500=2²·3¹·5³·11¹, 10780=2²·5¹·7²·11¹). (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural, n (n∈[2,20]), și construiește în memorie un tablou bidimensional cu n linii și n coloane, astfel încât fiecare linie a sa are proprietățile:\n- elementul situat pe diagonala secundară are valoarea n;\n- începând de la diagonala secundară, spre stânga, elementele formează un șir strict descrescător de numere consecutive, iar începând de la diagonala secundară, spre dreapta, elementele formează tot un șir strict descrescător de numere consecutive.\n\nProgramul afișează pe ecran tabloul construit, fiecare linie a tabloului pe câte o linie a ecranului, cu elementele aflate pe aceeași linie separate prin câte un spațiu.\n\nExemplu: dacă n=5 se afișează pe ecran tabloul alăturat. (10p.)\n\n```text\n1 2 3 4 5\n2 3 4 5 4\n3 4 5 4 3\n4 5 4 3 2\n5 4 3 2 1\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul bac.in conține un șir de cel mult 10⁶ numere întregi din intervalul [-10⁹,10⁹], separate prin câte un spațiu. Cel puțin un număr din șir este pozitiv.\n\nSe cere să se afișeze pe ecran lungimea maximă a unei secvențe a șirului care fie începe, fie se încheie cu un număr pozitiv. O secvență este formată din termeni aflați pe poziții consecutive în șir, iar lungimea secvenței este egală cu numărul de termeni ai acesteia. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul conține numerele `-15 -7 4 -7 21 -5 -200 -26 52 -24 -7 -9 -20` pe ecran se afișează `11` (corespunzător secvenței `4 -7 21 -5 -200 -26 52 -24 -7 -9 -20`).\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

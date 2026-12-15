@@ -1,0 +1,132 @@
+{
+ "paper": "2011 var 09",
+ "items": {
+  "I.1": {
+   "statement": "Indicați care dintre expresiile C/C++ de mai jos are valoarea 1 dacă și numai dacă numărul memorat în variabila întreagă `x` aparține reuniunii de intervale [-3,-1] ∪ [1,3].",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x>=-3 && x<=-1 && x>=1 && x<=3`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x<-3 || x>-1) || !(x<1 || x>3)`"
+    },
+    {
+     "letter": "c",
+     "text": "`x>=-3 || x<=-1 || x>=1 || x<=3`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x<-3 && x>3 && x>-1 || x<1)`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\n\n```text\ncitește n, k   (numere naturale nenule)\nt ← 0\ncât timp n ≥ 1 execută\n   dacă n > k atunci i ← k\n   altfel i ← n\n   t ← t+1\n   n ← n-i\n   cât timp i ≥ 1 execută\n      scrie t, ' '\n      i ← i-1\n```\n\na) Scrieți numerele care se afișează în urma executării algoritmului, în ordine, dacă pentru `n` se citește valoarea 5, iar pentru `k` se citește valoarea 2.",
+   "typed_answer": "1 1 2 2 3"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\n\n```text\ncitește n, k   (numere naturale nenule)\nt ← 0\ncât timp n ≥ 1 execută\n   dacă n > k atunci i ← k\n   altfel i ← n\n   t ← t+1\n   n ← n-i\n   cât timp i ≥ 1 execută\n      scrie t, ' '\n      i ← i-1\n```\n\nb) Dacă pentru variabila `k` se citește valoarea 5, scrieți cea mai mică și cea mai mare valoare care pot fi citite pentru variabila `n` astfel încât, în urma executării algoritmului, ultimul număr care se afișează, pentru fiecare dintre aceste valori, să fie 7.",
+   "typed_answer": "31 35",
+   "note": "barem does not list the values; derived (7 groups of at most 5 => n in 31..35)"
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\n\n```text\ncitește n, k   (numere naturale nenule)\nt ← 0\ncât timp n ≥ 1 execută\n   dacă n > k atunci i ← k\n   altfel i ← n\n   t ← t+1\n   n ← n-i\n   cât timp i ≥ 1 execută\n      scrie t, ' '\n      i ← i-1\n```\n\nc) Scrieți în pseudocod un algoritm care să conțină o singură structură repetitivă în loc de două și care să fie echivalent cu cel dat."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, descris în pseudocod.\n\n```text\ncitește n, k   (numere naturale nenule)\nt ← 0\ncât timp n ≥ 1 execută\n   dacă n > k atunci i ← k\n   altfel i ← n\n   t ← t+1\n   n ← n-i\n   cât timp i ≥ 1 execută\n      scrie t, ' '\n      i ← i-1\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Numim pădure un graf neorientat în care fiecare componentă conexă a sa este un arbore. Orice pădure cu cel puțin doi arbori este un graf care:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "are cicluri și este conex"
+    },
+    {
+     "letter": "b",
+     "text": "are cicluri și nu este conex"
+    },
+    {
+     "letter": "c",
+     "text": "nu are cicluri și este conex"
+    },
+    {
+     "letter": "d",
+     "text": "nu are cicluri și nu este conex"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Se consideră graful orientat cu 6 vârfuri, numerotate de la 1 la 6, și mulțimea arcelor {(1,4), (2,1), (2,4), (2,6), (4,1), (4,6)}. Numărul de subgrafuri ale sale, fiecare având mulțimea arcelor {(1,4), (2,1), (2,4), (4,1)}, este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "4"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "Se consideră graful neorientat cu 5 noduri, numerotate de la 1 la 5, reprezentat prin listele de adiacență alăturate.\n\n```text\n1: 4, 5\n2: 3\n3: 2\n4: 1\n5: 1\n```\n\nEnumerați nodurile care fac parte din componenta conexă a grafului dat care are cele mai puține noduri.",
+   "typed_answer": "2 3",
+   "accepted": [
+    "2, 3",
+    "3 2",
+    "3, 2"
+   ]
+  },
+  "II.4": {
+   "statement": "În secvența de instrucțiuni de mai jos variabilele `i` și `j` sunt de tip întreg și variabila `A` este de tip tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 0 la 4, cu elemente numere întregi.\n\nFără a utiliza alte variabile, scrieți o instrucțiune care poate înlocui punctele de suspensie astfel încât, în urma executării secvenței obținute, tabloul memorat în variabila `A` să aibă elementele din figura de mai jos. Înainte de executarea secvenței toate elementele tabloului sunt nule.\n\n```cpp\nfor (i=0; i<5; i++)\n    for (j=0; j<5; j++)\n        ..............\n```\n\n```text\n0 1 2 3 4\n1 2 3 4 5\n2 3 4 5 6\n3 4 5 6 7\n4 5 6 7 8\n```"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural `n` (2≤n≤20) și apoi `n` cuvinte distincte, fiecare fiind format din cel mult 20 de caractere, numai litere mici ale alfabetului englez. La introducerea datelor, după fiecare cuvânt se tastează Enter. Programul afișează pe ecran numărul de cuvinte dintre ultimele n-1 citite, care încep cu primul cuvânt citit.\n\nExemplu: dacă n=5 și cuvintele citite sunt:\n\n```text\nbun\nbuncar\nbunici\nabundent\nbunavoie\n```\n\npe ecran se afișează `3` (deoarece numai cuvintele `buncar`, `bunici` și `bunavoie` încep cu `bun`)."
+  },
+  "III.1": {
+   "statement": "Se consideră subprogramele recursive `C1` și `C2`, definite mai jos.\n\n```cpp\nint C1(int a, int b)\n{\n    if (a==b) return a;\n    else if (a>b) return C1(a-b, b);\n         else return C1(a, b-a);\n}\nint C2(int a, int b)\n{\n    if (b==0) return a;\n    else return C2(b, a%b);\n}\n```\n\nLa apel, returnează valoarea celui mai mare divizor comun al celor două numere naturale nenule primite ca parametri:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "numai `C1`"
+    },
+    {
+     "letter": "b",
+     "text": "numai `C2`"
+    },
+    {
+     "letter": "c",
+     "text": "atât `C1`, cât și `C2`"
+    },
+    {
+     "letter": "d",
+     "text": "nici `C1`, nici `C2`"
+    }
+   ],
+   "correct": "c"
+  },
+  "III.2": {
+   "statement": "Având la dispoziție cinci mărgele de culori diferite, roșu, galben, verde, albastru, violet, se utilizează metoda backtracking pentru a obține toate posibilitățile de a forma șiruri de câte trei mărgele, știind că în cadrul unui șir contează ordinea de așezare a mărgelelor. Culorile mărgelelor, corespunzătoare primelor patru soluții obținute sunt, în această ordine: (roșu, galben, verde), (roșu, galben, albastru), (roșu, galben, violet), (roșu, verde, galben). Scrieți ultimele două soluții generate, în ordinea obținerii lor."
+  },
+  "III.3": {
+   "statement": "Subprogramul `inserare` are doi parametri:\n- `n`, prin care primește un număr natural (2≤n≤20);\n- `a`, prin care primește un tablou unidimensional care memorează un șir de `n` numere naturale, fiecare cu cel mult 4 cifre. Cel puțin un element al tabloului este număr par.\n\nSubprogramul modifică tabloul astfel încât după fiecare termen par al șirului inserează valoarea 2011 și furnizează, tot prin parametrii `n` și `a`, valorile actualizate ale datelor primite.\n\nScrieți în limbajul C/C++ definiția completă a subprogramului.\n\nExemplu: dacă n=7 și a=(1,4,5,3,82,6,2) atunci, după apel, n=11 și a=(1,4,2011,5,3,82,2011,6,2011,2,2011)."
+  },
+  "III.4": {
+   "statement": "Se citesc de la tastatură două numere naturale `s1` și `s2` (0<s1≤18, 0≤s2≤18) și se cere scrierea în fișierul `BAC.TXT`, fiecare pe câte o linie, în ordine strict crescătoare, a tuturor numerelor naturale cu exact 5 cifre, pentru care suma primelor două cifre este egală cu `s1`, iar suma ultimelor două cifre este egală cu `s2`. Pentru determinarea numerelor indicate se utilizează un algoritm eficient din punct de vedere al timpului de executare.\n\nExemplu: dacă s1=8, iar s2=7, atunci 35725 este unul dintre numerele care respectă proprietatea cerută (3+5=8 și 2+5=7).\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

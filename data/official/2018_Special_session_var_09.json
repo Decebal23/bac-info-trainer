@@ -1,0 +1,138 @@
+{
+ "paper": "2018 Special session var 09",
+ "items": {
+  "I.1": {
+   "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ alăturată are valoarea 1.\n\n```cpp\nx<=3 || x>10\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!(x<3 && x<10)`"
+    },
+    {
+     "letter": "b",
+     "text": "`x>=3 && !(x>=10)`"
+    },
+    {
+     "letter": "c",
+     "text": "`!(x<3 || x<=10)`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x>3) || !(x<=10)`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n, a\n  (numere naturale nenule)\nnr ← 0\ni ← 1\ncât timp i ≤ n execută\n  citește b\n    (număr natural nenul)\n  c ← 0\n  cât timp b%2 = 0 execută\n    b ← [b/2]\n    c ← c+1\n  dacă c = a atunci\n    nr ← nr+1\n  i ← i+1\nscrie nr\n```\n\nScrieți valoarea afișată dacă se citesc, în această ordine, numerele 5, 3, 9, 206, 200, 80, 24.",
+   "typed_answer": "2"
+  },
+  "I.2b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n, a\n  (numere naturale nenule)\nnr ← 0\ni ← 1\ncât timp i ≤ n execută\n  citește b\n    (număr natural nenul)\n  c ← 0\n  cât timp b%2 = 0 execută\n    b ← [b/2]\n    c ← c+1\n  dacă c = a atunci\n    nr ← nr+1\n  i ← i+1\nscrie nr\n```\n\nDacă pentru variabila n se citește numărul 4, iar pentru variabila a se citește numărul 2, scrieți un set de numere distincte din intervalul [10,99] care pot fi citite în continuare astfel încât, în urma executării algoritmului, să se afișeze valoarea 4.",
+   "accepted": [
+    "12",
+    "20",
+    "28",
+    "36",
+    "44",
+    "52",
+    "60",
+    "68",
+    "76",
+    "84",
+    "92"
+   ]
+  },
+  "I.2c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n, a\n  (numere naturale nenule)\nnr ← 0\ni ← 1\ncât timp i ≤ n execută\n  citește b\n    (număr natural nenul)\n  c ← 0\n  cât timp b%2 = 0 execută\n    b ← [b/2]\n    c ← c+1\n  dacă c = a atunci\n    nr ← nr+1\n  i ← i+1\nscrie nr\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat prima structură cât timp...execută cu o structură de tip pentru...execută."
+  },
+  "I.2d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n, a\n  (numere naturale nenule)\nnr ← 0\ni ← 1\ncât timp i ≤ n execută\n  citește b\n    (număr natural nenul)\n  c ← 0\n  cât timp b%2 = 0 execută\n    b ← [b/2]\n    c ← c+1\n  dacă c = a atunci\n    nr ← nr+1\n  i ← i+1\nscrie nr\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (3, 3, 0, 5, 2, 5, 2, 5, 8). Descendenții direcți („fii”) ai nodului cu eticheta 5 sunt:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2 7"
+    },
+    {
+     "letter": "b",
+     "text": "2 8"
+    },
+    {
+     "letter": "c",
+     "text": "3 3 0"
+    },
+    {
+     "letter": "d",
+     "text": "4 6 8"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.2": {
+   "statement": "Numărul de noduri ale unui graf neorientat fără cicluri, cu 26 de muchii și 12 componente conexe este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "18"
+    },
+    {
+     "letter": "b",
+     "text": "28"
+    },
+    {
+     "letter": "c",
+     "text": "38"
+    },
+    {
+     "letter": "d",
+     "text": "48"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.3": {
+   "statement": "Variabila d, declarată alăturat, memorează în câmpul mic cel mai mic divizor, strict mai mare decât 1, al numărului natural din intervalul [2,10^2], memorat în câmpul nr.\n\n```cpp\nstruct divizor\n{ int nr, mic;\n} d;\n```\n\nScrieți o secvență de instrucțiuni în urma executării căreia, pentru numărul memorat în câmpul nr al variabilei d, se afișează pe ecran mesajul `prim`, dacă numărul este prim, mesajul `patrat` dacă numărul este pătratul unui număr prim, sau două numere naturale, separate printr-un spațiu, reprezentând cel mai mic și cel mai mare dintre divizorii proprii pozitivi ai săi. Divizorii proprii pozitivi ai unui număr sunt divizori pozitivi diferiți de 1 și de el însuși.\n\nExemplu: dacă în câmpul nr se memorează numărul 12, iar în câmpul mic se memorează numărul 2, se afișează pe ecran `2 6`, iar dacă în câmpul nr se memorează numărul 9, iar în câmpul mic se memorează numărul 3, se afișează pe ecran mesajul `patrat`."
+  },
+  "II.4": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 9 linii și 9 coloane, numerotate de la 1 la 9, având inițial toate elementele nule.\n\nFără a utiliza alte variabile, scrieți secvența de instrucțiuni de mai jos, înlocuind punctele de suspensie astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul alăturat.\n\n```cpp\nfor(i=1;i<=9;i++)\n  for(j=1;j<=9;j++)\n    ..................\n```\n\n```text\n1 1 1 1 1 1 1 1 1\n1 2 2 2 2 2 2 2 2\n1 2 3 3 3 3 3 3 3\n1 2 3 4 4 4 4 4 4\n1 2 3 4 5 5 5 5 5\n1 2 3 4 5 6 6 6 6\n1 2 3 4 5 6 7 7 7\n1 2 3 4 5 6 7 8 8\n1 2 3 4 5 6 7 8 9\n```"
+  },
+  "II.5": {
+   "statement": "Un text are cel mult 100 de caractere și este format din cuvinte, numere naturale și spații. Cuvintele sunt formate numai din litere mici ale alfabetului englez. Cuvintele și numerele sunt separate prin câte un spațiu, ca în exemplu.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul menționat mai sus și afișează pe ecran numărul din text care începe cu cea mai mare cifră, ca în exemplu. Dacă există mai multe astfel de numere, se afișează doar unul dintre acestea, iar dacă textul nu conține niciun număr, se afișează pe ecran mesajul `nu exista`.\n\nExemplu: pentru textul `am 190 de nuci si 70 de castane` se afișează `70`"
+  },
+  "III.1": {
+   "statement": "Subprogramele f1 și f2 sunt definite mai jos.\n\n```cpp\nint f1(int x, int y)\n{ if(x%2!=0 || y%2!=0)return 1;\n  else return 2*f1(x/2,y/2);\n}\nint f2(int x, int y)\n{ if (x==y) return x;\n  else\n    if(x>y) return f2(x-y,y);\n    else return f2(x, y-x);\n}\n```\n\nCel mai mare divizor comun al lui 30 și 50 se obține în urma apelului:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`f1(30, 50)`"
+    },
+    {
+     "letter": "b",
+     "text": "`f2(30, 50)`"
+    },
+    {
+     "letter": "c",
+     "text": "`f1(30/2, 50)`"
+    },
+    {
+     "letter": "d",
+     "text": "`f2(30/2, 50)`"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma cutii cu bomboane de tipuri distincte din mulțimea { fondante, caramele, dropsuri, acadele }. Într-o cutie sunt cel puțin două tipuri de bomboane, dar nu pot fi și dropsuri și acadele simultan. Două cutii sunt distincte dacă ele conțin cel puțin un tip diferit de bomboane. Primele patru soluții generate sunt, în această ordine, (fondante, caramele), (fondante, caramele, dropsuri), (fondante, caramele, acadele), (fondante, dropsuri). Scrieți a cincea și a șasea soluție, în ordinea generării acestora.",
+   "typed_answer": "(fondante, acadele) (caramele, dropsuri)"
+  },
+  "III.3": {
+   "statement": "Un număr natural este numit echilibrat dacă suma cifrelor sale de pe poziții pare este un număr par, iar suma cifrelor sale de pe poziții impare este un număr impar. Pozițiile cifrelor sunt numerotate de la dreapta la stânga, astfel: cifra unităților este pe poziția 0, cifra zecilor este pe poziția 1 ș.a.m.d.\n\nSubprogramul `echilibrat` are un singur parametru, n, prin care primește un număr natural (n∈[10,10^9]). Subprogramul returnează valoarea 1 dacă n este echilibrat sau valoarea 0 în caz contrar. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=25163912, subprogramul returnează valoarea 1, iar dacă n=11211, subprogramul returnează valoarea 0."
+  },
+  "III.4": {
+   "statement": "Numim secvență încadrată a unui șir de numere naturale un subșir al acestuia, format din termeni aflați pe poziții consecutive în șirul dat, subșir care începe și se termină cu aceeași valoare. Lungimea secvenței este egală cu numărul de termeni ai acesteia.\n\nFișierul bac.txt conține un șir de cel puțin două și cel mult 10^6 numere naturale din intervalul [0, 9]. Numerele sunt separate prin câte un spațiu. În șir există cel puțin doi termeni egali.\n\nSe cere să se determine secvențele încadrate din acest șir care au lungime maximă și să se afișeze pe prima linie a ecranului lungimea maximă determinată, iar pe următoarea linie, pentru fiecare astfel de secvență, valoarea primului său termen. Numerele de pe a doua linie sunt afișate în ordine strict crescătoare, separate prin câte un spațiu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul bac.txt conține numerele `3 1 5 2 4 5 5 2 5 9 5 7 4 6 8 0 8` atunci pe ecran se afișează valorile:\n\n```text\n9\n4 5\n```\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

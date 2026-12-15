@@ -1,0 +1,154 @@
+{
+ "paper": "2022 var 05",
+ "items": {
+  "I.1": {
+   "statement": "Variabila `x` este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ alăturată are valoarea 1.\n\n```cpp\nx>=3 && x<10\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!(x<3 && x>=10)`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x<3 || x>=10)`"
+    },
+    {
+     "letter": "c",
+     "text": "`x<3 && !(x>=10)`"
+    },
+    {
+     "letter": "d",
+     "text": "`!(x<3) || x>=10`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.2": {
+   "statement": "Subprogramul `f` este definit incomplet, alăturat. Indicați o expresie cu care pot fi înlocuite punctele de suspensie pentru ca `f(n,3)` să aibă valoarea 1 pentru orice număr prim n (n∈[2,10^4]) și valoarea 0 în caz contrar.\n\n```cpp\nint f(int x, int y)\n{ if(x!=2 && x%2==0) return 0;\n  if(y*y>x) return 1;\n  if(x%y==0) return 0;\n  return f(x,.........);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`y+2`"
+    },
+    {
+     "letter": "b",
+     "text": "`y-2`"
+    },
+    {
+     "letter": "c",
+     "text": "`y*2`"
+    },
+    {
+     "letter": "d",
+     "text": "`y/2`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma platouri de câte trei fructe distincte din mulțimea { măr, gutuie, prună, caisă, piersică }, astfel încât pe același platou nu se află o gutuie și o piersică simultan. Două platouri sunt distincte dacă ele conțin cel puțin un fruct diferit. Primele patru soluții generate sunt, în această ordine, (măr, gutuie, prună), (măr, gutuie, caisă), (măr, prună, caisă), (măr, prună, piersică). Indicați soluția generată imediat după (gutuie, prună, caisă).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(caisă, piersică, măr)"
+    },
+    {
+     "letter": "b",
+     "text": "(gutuie, prună, piersică)"
+    },
+    {
+     "letter": "c",
+     "text": "(măr, caisă, piersică)"
+    },
+    {
+     "letter": "d",
+     "text": "(prună, caisă, piersică)"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.4": {
+   "statement": "Variabila `j` este de tip întreg, iar variabila `A` memorează un tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați valoarea variabilei `j`, dacă elementul `A[20][j]` se află pe diagonala secundară a tabloului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "20"
+    },
+    {
+     "letter": "b",
+     "text": "49"
+    },
+    {
+     "letter": "c",
+     "text": "79"
+    },
+    {
+     "letter": "d",
+     "text": "80"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 7 noduri, numerotate de la 1 la 7, și 8 muchii, dintre care șase sunt: [1,2], [2,4], [2,7], [3,4], [4,5], [4,6]. Știind că unul dintre lanțurile elementare care au lungimea maximă este 1, 2, 7, 5, 4, 6, indicați care ar putea fi celelalte două muchii ale grafului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "[1,4] și [4,7]"
+    },
+    {
+     "letter": "b",
+     "text": "[1,4] și [5,7]"
+    },
+    {
+     "letter": "c",
+     "text": "[2,5] și [4,7]"
+    },
+    {
+     "letter": "d",
+     "text": "[3,6] și [5,7]"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m<n)\nx←1\ncât timp x=1 execută\n  x←m; y←n; n←n-1\n  cât timp x≠y execută\n    dacă x>y atunci x←x-y\n      altfel y←y-x\nscrie n+1\n```\n\nScrieți ce se afișează în urma executării algoritmului dacă se citesc, în această ordine, valorile 21 și 47.",
+   "typed_answer": "45"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m<n)\nx←1\ncât timp x=1 execută\n  x←m; y←n; n←n-1\n  cât timp x≠y execută\n    dacă x>y atunci x←x-y\n      altfel y←y-x\nscrie n+1\n```\n\nDacă pentru variabila m se citește numărul 5, scrieți două valori care pot fi citite pentru variabila n astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 10.",
+   "accepted": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m<n)\nx←1\ncât timp x=1 execută\n  x←m; y←n; n←n-1\n  cât timp x≠y execută\n    dacă x>y atunci x←x-y\n      altfel y←y-x\nscrie n+1\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\n\n```text\ncitește m,n\n  (numere naturale nenule, m<n)\nx←1\ncât timp x=1 execută\n  x←m; y←n; n←n-1\n  cât timp x≠y execută\n    dacă x>y atunci x←x-y\n      altfel y←y-x\nscrie n+1\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat prima structură `cât timp...execută` cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, are muchiile [1,8], [2,3], [2,5], [2,7], [4,5], [5,6], [5,8], [8,9]. Scrieți două noduri care pot fi alese drept rădăcină, astfel încât nodul 5 să aibă doi „frați”.",
+   "accepted": [
+    "2",
+    "8"
+   ]
+  },
+  "II.3": {
+   "statement": "Variabila `x`, declarată alăturat, memorează simultan un an calendaristic și temperatura medie a aerului, măsurată în grade Celsius, înregistrată în București în anul respectiv.\n\n```cpp\nstruct meteo\n{ int an, temperatura;\n}x;\n```\n\nScrieți o secvență de instrucțiuni în urma executării căreia să se afișeze pe ecran mesajul `CALDUROS` dacă temperatura menționată a fost strict mai mare decât 11 °C, mesajul `RACOROS` dacă temperatura menționată a fost strict mai mică decât 10 °C, sau mesajul `NORMAL` în orice alt caz."
+  },
+  "III.1": {
+   "statement": "Subprogramul `schimb` are trei parametri:\n- `n` și `x`, prin care primește câte un număr natural (n∈[0,10^8], x∈[1,9]);\n- `p`, prin care primește un număr natural reprezentând poziția unei cifre a numărului n (0≤p). Pozițiile cifrelor sunt numerotate de la dreapta la stânga, astfel: cifra unităților este pe poziția 0, cifra zecilor este pe poziția 1 ș.a.m.d.\n\nSubprogramul transformă numărul n, înlocuind cifra de pe poziția p cu cifra x, și furnizează numărul obținut tot prin parametrul n. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=12587, x=6 și p=3, după apel, n=16587."
+  },
+  "III.2": {
+   "statement": "Se consideră o vocală oarecare a alfabetului englez, notată cu v, și o consoană oarecare a alfabetului englez, notată cu c. Litera v se numește vocală prietenă a lui c dacă în șirul literelor alfabetului englez, ordonat lexicografic, v îl precede pe c, iar între v și c nu există nicio vocală. Se consideră vocale literele a, e, i, o, u.\n\nExemplu: e este vocală prietenă pentru consoanele f, g și h, dar nu este vocală prietenă pentru consoanele d și j.\n\nUn elev vrea să transmită unui prieten o parolă, codificată. Parola este formată dintr-un singur cuvânt de cel mult 50 de caractere, litere mici ale alfabetului englez, cel puțin una fiind consoană. Codificarea se face prin înlocuirea fiecărei consoane cu vocala sa prietenă, ca în exemplu.\n\nScrieți un program C/C++ care citește de la tastatură un cuvânt, reprezentând o parolă de tipul precizat și determină, în memorie, forma codificată a acesteia. Programul afișează pe ecran parola codificată obținută.\n\nExemplu: pentru parola `rame` se afișează `oaie`, iar pentru parola `sport` se afișează `ooooo`."
+  },
+  "III.3": {
+   "statement": "Numim secvență paritară a unui șir de numere naturale un subșir al acestuia, format din termeni cu aceeași paritate, aflați pe poziții consecutive în șirul dat. Lungimea secvenței este egală cu numărul de termeni ai acesteia.\n\nFișierul `bac.txt` conține un șir de cel puțin două și cel mult 10^6 numere naturale din intervalul [0,10^9]. Numerele sunt separate prin câte un spațiu, iar în șir există cel puțin doi termeni cu aceeași paritate pe poziții consecutive.\n\nSe cere să se afișeze pe ecran numărul secvențelor paritare de lungime maximă din șirul aflat în fișier, precum și această lungime maximă. Numerele afișate sunt separate printr-un spațiu. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul conține numerele `2 3 5 1 7 9 8 4 4 11 15 17 21 11 6 11 15 17 21 11 6 5 2 6 4 0 16` atunci pe ecran se afișează valorile `4 5`.\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

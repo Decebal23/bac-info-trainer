@@ -1,0 +1,144 @@
+{
+ "paper": "2021 Training test 06",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele x și y sunt de tip întreg. Indicați o expresie C/C++ echivalentă cu expresia alăturată.\n\n```cpp\n!(x<3 && y>5)\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x>=3 && y<=5`"
+    },
+    {
+     "letter": "b",
+     "text": "`!(x<3) && y>5`"
+    },
+    {
+     "letter": "c",
+     "text": "`x<3 || y>5`"
+    },
+    {
+     "letter": "d",
+     "text": "`x>=3 || !(y>5)`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea lui f(2121,19).\n\n```cpp\nint f(int x, int y)\n{   if(x==0) return 0;\n    if(y==0) return 1;\n    return x%2+y%2+f(x/10, y/10);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "4"
+    },
+    {
+     "letter": "b",
+     "text": "5"
+    },
+    {
+     "letter": "c",
+     "text": "14"
+    },
+    {
+     "letter": "d",
+     "text": "17"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Pe parcursul vacanței au loc mai multe reprezentații online ale unei piese de teatru; pentru o reprezentație sunt necesari trei copii, unul pentru rolul principal, iar fiecare dintre ceilalți doi pentru câte un rol secundar. Pentru oricare două reprezentații distincte cel puțin un rol este atribuit, în cele două distribuții, unor copii diferiți. În urma audițiilor au fost selectați șase copii, Alex, Cezar, Tudor, Daria, Ela și Maria: doar Alex poate primi rolul principal, iar fiecare dintre ceilalți cinci copii poate interpreta oricare dintre cele două roluri secundare. De exemplu, pentru patru reprezentații sunt distribuiți, în ordinea rolurilor, copiii: (Alex, Ela, Maria), (Alex, Maria, Ela), (Alex, Maria, Cezar), (Alex, Cezar, Tudor). Indicați numărul maxim de reprezentații distincte în care poate fi distribuită Daria.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "8"
+    },
+    {
+     "letter": "c",
+     "text": "16"
+    },
+    {
+     "letter": "d",
+     "text": "24"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Un arbore cu 7 noduri, numerotate de la 1 la 7, are drept rădăcină nodul numerotat cu 4 și este reprezentat în figura alăturată. (Figura nu a putut fi redată din text; arborele din figură are muchiile [4,2], [4,5], [4,7], [5,3], [5,6], [7,1], cu rădăcina 4.)\n\nIndicați vectorul de „tați” al arborelui.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`(0,0,0,3,2,0,1)`"
+    },
+    {
+     "letter": "b",
+     "text": "`(0,5,7,2,3,6,1)`"
+    },
+    {
+     "letter": "c",
+     "text": "`(2,1,2,0,1,2,1)`"
+    },
+    {
+     "letter": "d",
+     "text": "`(7,4,5,0,4,5,4)`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [2,3], [2,10], [3,10], [4,5], [4,6], [5,6], [6,9], [7,8], [7,9], [8,9]. Indicați numărul minim de muchii care trebuie adăugate pentru ca în graful obținut toate nodurile să aibă drept grade numere pare.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "4"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "1"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y (numere naturale, x≤y)\nk ← 0; i ← x\ncât timp i≤y execută\n   n ← i; c ← 0\n   cât timp n>0 și c=0 execută\n      dacă n%2=1 atunci c ← 1\n      n ← [n/10]\n   k ← k+c\n   i ← i+1\nscrie k\n```\n\n**a.** Scrieți valoarea afișată în urma executării algoritmului dacă se citesc, în această ordine, numerele 404 și 413. (6p.)",
+   "typed_answer": "7"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y (numere naturale, x≤y)\nk ← 0; i ← x\ncât timp i≤y execută\n   n ← i; c ← 0\n   cât timp n>0 și c=0 execută\n      dacă n%2=1 atunci c ← 1\n      n ← [n/10]\n   k ← k+c\n   i ← i+1\nscrie k\n```\n\n**b.** Dacă pentru x se citește valoarea 58, scrieți două numere care pot fi citite pentru y astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului să se afișeze valoarea 3. (6p.)"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y (numere naturale, x≤y)\nk ← 0; i ← x\ncât timp i≤y execută\n   n ← i; c ← 0\n   cât timp n>0 și c=0 execută\n      dacă n%2=1 atunci c ← 1\n      n ← [n/10]\n   k ← k+c\n   i ← i+1\nscrie k\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x,y (numere naturale, x≤y)\nk ← 0; i ← x\ncât timp i≤y execută\n   n ← i; c ← 0\n   cât timp n>0 și c=0 execută\n      dacă n%2=1 atunci c ← 1\n      n ← [n/10]\n   k ← k+c\n   i ← i+1\nscrie k\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat prima structură repetitivă cu o structură de tip pentru...execută. (6p.)"
+  },
+  "II.2": {
+   "statement": "Pentru un cerc se memorează date specifice: coordonatele reale (abscisa și ordonata), în sistemul de coordonate xOy, ale centrului cercului, precum și lungimea diametrului acestuia. Știind că expresiile de mai jos au ca valori numere reale reprezentând datele specifice ale unui cerc, scrieți definiția unei structuri cu eticheta figura, care permite memorarea datelor specifice ale unui cerc, și declarați corespunzător variabila c.\n\n```cpp\nc.centru.x     c.centru.y     c.diametru\n```\n(6p.)"
+  },
+  "II.3": {
+   "statement": "Variabila i este de tip întreg, iar variabilele s și t permit memorarea câte unui șir de cel mult 20 de caractere. Scrieți șirul accesat prin variabila s în urma executării secvenței alăturate. (6p.)\n\n```cpp\nstrcpy(s,\"PRASLEA*CEL*VOINIC\"); i=0;\nwhile (i<strlen(s))\n if (strchr(\"ACEI\",s[i])!=NULL)\n { strcpy(t,s+i+1); strcpy(s+i,t);}\n else i=i+1;\n```",
+   "typed_answer": "PRSL*L*VON"
+  },
+  "III.1": {
+   "statement": "Subprogramul numar are trei parametri:\n- n și c, prin care primește câte un număr natural (n∈[0,10⁹], c∈[0,9]);\n- m, prin care furnizează numărul obținut din n, prin eliminarea din acesta a tuturor cifrelor egale cu c, sau -1 dacă toate cifrele lui n sunt egale cu c. Cifrele nule nesemnificative sunt ignorate, ca în exemplu.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=50752 sau n=72 și c=5, după apel m=72, dacă n=500 și c=5, după apel m=0, iar dacă n=55 și c=5, după apel m=-1. (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură un număr natural, n (n∈[3,20]), și construiește în memorie un tablou bidimensional cu n linii și n coloane, având proprietățile:\n- toate elementele situate pe diagonala secundară sunt nule;\n- prima linie conține un șir strict descrescător de numere consecutive, iar ultima linie conține un șir strict crescător de numere consecutive;\n- fiecare dintre celelalte linii conține, începând cu prima poziție, până la diagonala secundară inclusiv, de la stânga la dreapta, un șir strict descrescător de numere consecutive, iar începând de la diagonala secundară, inclusiv, până la ultima poziție, de la stânga la dreapta, un șir strict crescător de numere consecutive.\n\nProgramul afișează pe ecran tabloul construit, fiecare linie a tabloului pe câte o linie a ecranului, cu elementele aflate pe aceeași linie separate prin câte un spațiu.\n\nExemplu: dacă n=4 se afișează pe ecran tabloul de mai jos. (10p.)\n\n```text\n3 2 1 0\n2 1 0 1\n1 0 1 2\n0 1 2 3\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul bac.in conține un șir de cel puțin patru și cel mult 10⁵ numere întregi nenule din intervalul [-10⁹,10⁹], dintre care trei sunt negative, iar restul pozitive. Numerele sunt separate prin câte un spațiu. O secvență este formată din termeni aflați pe poziții consecutive în șir, iar lungimea secvenței este egală cu numărul de termeni ai acesteia.\n\nSe cere să se afișeze pe ecran lungimea unei secvențe din șirul aflat în fișier care conține o singură valoare negativă și un număr maxim de valori pozitive. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul conține numerele `15 21 -61 9 870 -23 11 5 8 -81 5 14` pe ecran se afișează `6` (corespunzător secvențelor `9 870 -23 11 5 8` sau `11 5 8 -81 5 14`).\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

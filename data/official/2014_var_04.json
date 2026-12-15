@@ -1,0 +1,131 @@
+{
+ "paper": "2014 var 04",
+ "items": {
+  "I.1": {
+   "statement": "Valoarea expresiei C/C++ alăturate este:\n\n```cpp\n42/10*29/10\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "8"
+    },
+    {
+     "letter": "c",
+     "text": "11"
+    },
+    {
+     "letter": "d",
+     "text": "18"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nd←2\ncât timp d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    p←p+1\n    n←[n/d]\n  sfârșit cât timp\n  dacă p%2=0 și p≠0 atunci\n    scrie d,' '\n  sfârșit dacă\n  d←d+1\nsfârșit cât timp\nscrie n\n```\n\na) Scrieți valorile afișate dacă se citește numărul 2352.",
+   "typed_answer": "2 7 1"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nd←2\ncât timp d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    p←p+1\n    n←[n/d]\n  sfârșit cât timp\n  dacă p%2=0 și p≠0 atunci\n    scrie d,' '\n  sfârșit dacă\n  d←d+1\nsfârșit cât timp\nscrie n\n```\n\nb) Scrieți două numere cu cel mult două cifre care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valorile 5 1.",
+   "accepted": [
+    "25",
+    "50",
+    "75"
+   ]
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nd←2\ncât timp d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    p←p+1\n    n←[n/d]\n  sfârșit cât timp\n  dacă p%2=0 și p≠0 atunci\n    scrie d,' '\n  sfârșit dacă\n  d←d+1\nsfârșit cât timp\nscrie n\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască prima structură cât timp...execută cu o structură repetitivă de alt tip."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat, reprezentat în pseudocod. S-a notat cu x%y restul împărțirii numărului natural x la numărul natural nenul y și cu [z] partea întreagă a numărului real z.\n\n```text\ncitește n\n  (număr natural nenul)\nd←2\ncât timp d≤n execută\n  p←0\n  cât timp n%d=0 execută\n    p←p+1\n    n←[n/d]\n  sfârșit cât timp\n  dacă p%2=0 și p≠0 atunci\n    scrie d,' '\n  sfârșit dacă\n  d←d+1\nsfârșit cât timp\nscrie n\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Un graf orientat are 8 vârfuri, numerotate de la 1 la 8, și arcele (1,7), (1,8), (3,5), (3,7), (4,3), (4,7), (6,3), (6,5), (6,7), (6,8), (8,5), (8,7). Numărul vârfurilor care au gradul extern nul este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.2": {
+   "statement": "Variabila `s` poate memora un șir cu maximum 20 de caractere. În urma executării secvenței de instrucțiuni alăturate se afișează:\n\n```cpp\nstrcpy(s,\"1b2d3\");\ns[2]='a'+2;\nstrcpy(s,s+1);\nstrcpy(s+3,s+4);\ncout<<s;  |  printf(\"%s\",s);\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`1b438`"
+    },
+    {
+     "letter": "b",
+     "text": "`1bcd8`"
+    },
+    {
+     "letter": "c",
+     "text": "`ba2`"
+    },
+    {
+     "letter": "d",
+     "text": "`bcd`"
+    }
+   ],
+   "correct": "d"
+  },
+  "II.3": {
+   "statement": "Se consideră declararea alăturată. Scrieți o secvență de instrucțiuni în urma executării căreia să se afișeze pe ecran mesajul `acceptat`, dacă momentul de timp corespunzător variabilei `start` precede momentul de timp din aceeași oră, corespunzător variabilei `stop`, sau mesajul `respins` în caz contrar.\n\n```cpp\nstruct timp\n{ int minut;\n  int secunda;\n} start,stop;\n```"
+  },
+  "II.4": {
+   "statement": "Considerăm că înălțimea unui arbore cu rădăcină este egală cu cea mai mare dintre lungimile lanțurilor elementare care au o extremitate în rădăcină și cealaltă extremitate în oricare dintre „frunzele” arborelui.\n\nSe consideră arborele cu 9 noduri, numerotate de la 1 la 9, și muchiile [1,2], [2,3], [2,5], [3,7], [4,5], [5,6], [5,8], [8,9]. Scrieți nodurile care pot fi alese drept rădăcină, astfel încât înălțimea arborelui să fie maximă.",
+   "typed_answer": "7 9"
+  },
+  "II.5": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale, `m` și `n` (3≤m≤50, 3≤n≤50), și elementele unui tablou bidimensional cu `m` linii și `n` coloane, numere naturale cu cel mult patru cifre, apoi modifică tabloul în memorie, eliminând penultima linie și penultima coloană a acestuia, ca în exemplu. Programul afișează pe ecran tabloul obținut, fiecare linie a tabloului pe câte o linie a ecranului, elementele de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: pentru `m=4`, `n=5` și tabloul\n\n```text\n5 1 2 3 4\n8 2 2 5 3\n2 1 7 3 9\n3 0 9 8 5\n```\n\nse afișează pe ecran tabloul de mai jos:\n\n```text\n5 1 2 4\n8 2 2 3\n3 0 9 5\n```"
+  },
+  "III.1": {
+   "statement": "Se consideră subprogramul `f`, definit mai jos. Indicați ce valoare are `f(15)`.\n\n```cpp\nint f(int n)\n{ if (n<10) return f(n+1)+3;\n  else if (n==10) return 7;\n       else return f(n-2)-1;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "7"
+    },
+    {
+     "letter": "c",
+     "text": "8"
+    },
+    {
+     "letter": "d",
+     "text": "10"
+    }
+   ],
+   "correct": "b"
+  },
+  "III.2": {
+   "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma șiraguri de câte 4 mărgele de culori distincte din mulțimea {roșu, galben, roz, albastru, violet}, astfel încât în fiecare șirag nu pot fi pe poziții alăturate mărgelele roșii și galbene. Două șiraguri sunt distincte dacă au cel puțin o mărgea de culoare diferită sau dacă ordinea culorilor mărgelelor este diferită.\n\nPrimele cinci soluții generate sunt, în această ordine, (roșu, roz, galben, albastru), (roșu, roz, galben, violet), (roșu, roz, albastru, galben), (roșu, roz, albastru, violet), (roșu, roz, violet, galben). Scrieți cea de a șasea și cea de a șaptea soluție, în ordinea generării acestora.",
+   "typed_answer": "(roșu, roz, violet, albastru) (roșu, albastru, galben, roz)"
+  },
+  "III.3": {
+   "statement": "Un interval cu proprietatea că există un singur număr natural, `n` (2≤n), pentru care valoarea produsului 1·2·3·…·n aparține acestui interval este numit interval factorial al lui `n`.\n\nExemplu: [5,8] și [3,23] sunt intervale factoriale ale lui 3, dar [1,15] și [7,10] nu sunt intervale factoriale ale niciunui număr.\n\nSe consideră subprogramul `interval`, cu trei parametri:\n- `n`, prin care primește un număr natural din intervalul [2,10];\n- `a` și `b`, prin care furnizează câte un număr natural, astfel încât expresia `b-a` să aibă valoare maximă, iar [a,b] să fie interval factorial al lui `n`.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă `n=3`, după apel `a=3` și `b=23`."
+  },
+  "III.4": {
+   "statement": "Un număr natural `x`, format din exact două cifre, este numit sub-număr al unui număr natural `y` dacă cifrele lui `x` apar, în aceeași ordine, pe ranguri consecutive, în numărul `y`.\n\nExemplu: 21 este sub-număr al lui 12145, al lui 213, al lui 21, dar nu și al lui 123 sau al lui 231.\n\nFișierul `bac.txt` conține cel mult 1000000 de numere naturale din intervalul [10,10⁹], separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran, separate prin câte un spațiu, sub-numerele care apar de cele mai multe ori în scrierea numerelor din fișier. Pentru determinarea sub-numerelor cerute se utilizează un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul `bac.txt` conține numerele\n\n```text\n393 17775787 72194942 12121774\n```\n\natunci pe ecran se afișează valorile de mai jos, nu neapărat în această ordine: `77 21`\n\na) Descrieți în limbaj natural algoritmul utilizat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

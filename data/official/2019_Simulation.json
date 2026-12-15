@@ -1,0 +1,144 @@
+{
+ "paper": "2019 Simulation",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia C/C++ cu valoarea 1.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`21/3*19==3/19*21`"
+    },
+    {
+     "letter": "b",
+     "text": "`21/19*3==19/3*21`"
+    },
+    {
+     "letter": "c",
+     "text": "`19/3*21==3/21*19`"
+    },
+    {
+     "letter": "d",
+     "text": "`19/21*3==3/19*21`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Utilizând metoda backtracking, se generează toate drapelele formate din câte 3 culori distincte din mulțimea { alb, galben, negru, roșu, verde }. Două drapele sunt distincte dacă diferă prin cel puțin o culoare sau prin ordinea culorilor. Primele patru soluții obținute sunt, în această ordine: (alb, galben, negru), (alb, galben, roșu), (alb, galben, verde) și (alb, negru, galben). Indicați soluția generată imediat înainte de (galben, verde, alb).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(negru, roșu, verde)"
+    },
+    {
+     "letter": "b",
+     "text": "(negru, alb, galben)"
+    },
+    {
+     "letter": "c",
+     "text": "(galben, verde, roșu)"
+    },
+    {
+     "letter": "d",
+     "text": "(galben, roșu, verde)"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Subprogramul f alăturat este incomplet definit. Indicați expresia cu care pot fi înlocuite punctele de suspensie, astfel încât valoarea lui f(2019,1) să fie egală cu numărul divizorilor pozitivi ai lui 2019.\n\n```cpp\nint f(int n, int d)\n{ if(..........) return 0;\n  if(d*d==n) return 1;\n  if(n%d==0) return 2+f(n,d+1);\n  return f(n,d+1);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`d*d>n`"
+    },
+    {
+     "letter": "b",
+     "text": "`d>n/2`"
+    },
+    {
+     "letter": "c",
+     "text": "`d>n`"
+    },
+    {
+     "letter": "d",
+     "text": "`d>2*n`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Un graf neorientat cu 8 noduri, numerotate de la 1 la 8, are muchiile [1,2], [1,6], [4,6], [3,6], [6,5], [5,3], [3,4], [7,8], [8,2]. Trei noduri care nu aparțin niciunui ciclu în acest graf pot fi:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1, 3, 4"
+    },
+    {
+     "letter": "b",
+     "text": "2, 7, 8"
+    },
+    {
+     "letter": "c",
+     "text": "3, 5, 6"
+    },
+    {
+     "letter": "d",
+     "text": "5, 6, 8"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un arbore cu 19 noduri, numerotate de la 1 la 19, are ca rădăcină nodul numerotat cu 1; nodul 1 are un singur fiu, și anume nodul 2, iar fiecare nod i (i≥2) fie este frunză, fie are drept fii (descendenți direcți) noduri numerotate cu valori din intervalul [i+1, 2·i-1]. Numărul maxim de frunze ale arborelui este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "9"
+    },
+    {
+     "letter": "b",
+     "text": "12"
+    },
+    {
+     "letter": "c",
+     "text": "13"
+    },
+    {
+     "letter": "d",
+     "text": "16"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește a, b, k\n  (numere naturale, 1 ≤ a ≤ b, k > 1)\npm ← 0; y ← 0; i ← b\ncât timp i ≥ a execută\n  x ← i; p ← 0\n  cât timp x%k = 0 execută\n    x ← [x/k]; p ← p+1\n  dacă p ≠ 0 și (p < pm sau pm = 0) atunci\n    pm ← p; y ← i\n  i ← i-1\nscrie y\n```\n\nScrieți valoarea afișată dacă se citesc, în această ordine, numerele 5, 19 și 4.",
+   "typed_answer": "12"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește a, b, k\n  (numere naturale, 1 ≤ a ≤ b, k > 1)\npm ← 0; y ← 0; i ← b\ncât timp i ≥ a execută\n  x ← i; p ← 0\n  cât timp x%k = 0 execută\n    x ← [x/k]; p ← p+1\n  dacă p ≠ 0 și (p < pm sau pm = 0) atunci\n    pm ← p; y ← i\n  i ← i-1\nscrie y\n```\n\nDacă pentru variabila b se citește numărul 2019, iar pentru variabila k se citește numărul 5, scrieți cea mai mică și cea mai mare valoare care pot fi citite pentru variabila a astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, valoarea afișată să fie 0.",
+   "typed_answer": "2016 2019"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește a, b, k\n  (numere naturale, 1 ≤ a ≤ b, k > 1)\npm ← 0; y ← 0; i ← b\ncât timp i ≥ a execută\n  x ← i; p ← 0\n  cât timp x%k = 0 execută\n    x ← [x/k]; p ← p+1\n  dacă p ≠ 0 și (p < pm sau pm = 0) atunci\n    pm ← p; y ← i\n  i ← i-1\nscrie y\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește a, b, k\n  (numere naturale, 1 ≤ a ≤ b, k > 1)\npm ← 0; y ← 0; i ← b\ncât timp i ≥ a execută\n  x ← i; p ← 0\n  cât timp x%k = 0 execută\n    x ← [x/k]; p ← p+1\n  dacă p ≠ 0 și (p < pm sau pm = 0) atunci\n    pm ← p; y ← i\n  i ← i-1\nscrie y\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind prima structură cât timp...execută cu o structură repetitivă de tip pentru...execută."
+  },
+  "II.2": {
+   "statement": "Expresiile de mai jos au ca valori numere naturale, reprezentând următoarele informații memorate pentru un eveniment din anul 2019: data desfășurării sale (ziua și luna) și un identificator. Scrieți definiția unei structuri cu eticheta `eveniment`, care să permită memorarea informațiilor menționate pentru un eveniment, și declarați corespunzător variabila `e`, de acest tip.\n\n```text\ne.data.zi     e.data.luna          e.id\n```"
+  },
+  "II.3": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 0 la 4, având inițial toate elementele nule.\n\nFără a utiliza alte variabile decât cele menționate, scrieți secvența de instrucțiuni de mai jos, înlocuind punctele de suspensie astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul alăturat.\n\n```cpp\nfor(i=0;i<5;i++)\n  for(j=0;j<5;j++)\n    ..................\n```\n\n| 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| 2 | 3 | 4 | 5 | 6 |\n| 4 | 5 | 6 | 7 | 8 |\n| 6 | 7 | 8 | 9 | 10 |\n| 8 | 9 | 10 | 11 | 12 |\n\n(Tabloul are 5 linii și 5 coloane; prima linie este 0 1 2 3 4.)"
+  },
+  "III.1": {
+   "statement": "Subprogramul `inserare` are un singur parametru, `n`, prin care primește un număr natural (n∈[10, 10^5)). Subprogramul furnizează prin același parametru numărul obținut din n prin inserarea, între oricare două cifre alăturate ale sale, a valorii absolute a diferenței acestora. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=7255, atunci, după apel, n=7523505."
+  },
+  "III.2": {
+   "statement": "Într-un text de cel mult 50 de caractere cuvintele sunt separate prin câte un spațiu și sunt formate din litere mari ale alfabetului englez, urmate eventual de caracterul . (punct), dacă sunt scrise prescurtat. Textul reprezintă numele unei instituții de învățământ și doar cuvintele din mulțimea { COLEGIUL, LICEUL, NATIONAL, TEORETIC } pot fi prescurtate, eliminându-se ultimele lor litere.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul precizat și construiește în memorie, apoi afișează pe ecran, numele instituției scris fără prescurtări.\n\nExemplu: dacă se citește textul `COLEG. NATIONAL DE INFORMATICA` sau textul `COLEG. NAT. DE INFORMATICA` se obține `COLEGIUL NATIONAL DE INFORMATICA`."
+  },
+  "III.3": {
+   "statement": "Un șir format din 2·n numere naturale se numește paritar dacă fiecare dintre primii săi n termeni fie are aceeași paritate cu oricare dintre ultimii săi n termeni, fie este strict mai mic decât oricare număr de paritate diferită aflat printre aceștia.\n\nFișierul bac.txt conține numere naturale din intervalul [0,10^6]: pe prima linie un număr nenul, n, iar pe a doua linie un șir de 2·n numere, separate prin câte un spațiu. Se cere să se afișeze pe ecran mesajul DA, în cazul în care șirul aflat în fișier este paritar, sau mesajul NU, în caz contrar. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul are unul dintre conținuturile de mai jos, se afișează pe ecran mesajul DA.\n\n```text\n5\n20 3 11 4 15 25 49 18 53 16\n```\n\n```text\n5\n20 3 11 4 15 25 49 81 53 61\n```\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

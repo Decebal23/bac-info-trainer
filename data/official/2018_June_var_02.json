@@ -1,0 +1,139 @@
+{
+ "paper": "2018 June var 02",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele x și y sunt de tip întreg și memorează câte un număr natural nenul. O expresie echivalentă cu cea alăturată poate fi:\n\n```cpp\n!( x% y!=0  ||  y<2)\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x%y==y%x && y>1`"
+    },
+    {
+     "letter": "b",
+     "text": "`(x+y)%y==0 || y>=1`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x/y)*y==x && y>=2`"
+    },
+    {
+     "letter": "d",
+     "text": "`x%y==0 || y>2`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n\n  (număr întreg nenul)\ndacă n < 0 atunci\n  n ← -n\ns ← 0\nrepetă\n  x ← n%10\n  pentru i ← 1, x execută\n    s ← s+x\n  n ← [n/10]\npână când n = 0\nscrie s\n```\n\nScrieți numărul afișat dacă se citește valoarea 2018.",
+   "typed_answer": "69"
+  },
+  "I.2b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n\n  (număr întreg nenul)\ndacă n < 0 atunci\n  n ← -n\ns ← 0\nrepetă\n  x ← n%10\n  pentru i ← 1, x execută\n    s ← s+x\n  n ← [n/10]\npână când n = 0\nscrie s\n```\n\nScrieți patru numere distincte din intervalul [10,10^3] care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 100.",
+   "accepted": [
+    "68",
+    "86",
+    "608",
+    "806",
+    "680",
+    "860"
+   ]
+  },
+  "I.2c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n\n  (număr întreg nenul)\ndacă n < 0 atunci\n  n ← -n\ns ← 0\nrepetă\n  x ← n%10\n  pentru i ← 1, x execută\n    s ← s+x\n  n ← [n/10]\npână când n = 0\nscrie s\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind adecvat structura pentru...execută cu o atribuire."
+  },
+  "I.2d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [a] partea întreagă a numărului real a.\n\n```text\ncitește n\n  (număr întreg nenul)\ndacă n < 0 atunci\n  n ← -n\ns ← 0\nrepetă\n  x ← n%10\n  pentru i ← 1, x execută\n    s ← s+x\n  n ← [n/10]\npână când n = 0\nscrie s\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "În declararea alăturată, variabila m memorează, pentru fiecare dintre cele 20 de medicamente dintr-o farmacie, prețul, precum și date despre substanța activă specifică: doza și codul acesteia. O expresie a cărei valoare reprezintă codul substanței active specifice din primul medicament este:\n\n```cpp\nstruct medicament\n{ float pret;\n  struct\n  { int cod, doza;\n  }substanta;\n}m[20];\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`m[0].cod.substanta`"
+    },
+    {
+     "letter": "b",
+     "text": "`m[0].substanta.cod`"
+    },
+    {
+     "letter": "c",
+     "text": "`m.cod.substanta[0]`"
+    },
+    {
+     "letter": "d",
+     "text": "`m.substanta.cod[0]`"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Într-un graf orientat cel puțin două vârfuri au gradul intern 2, cel puțin un vârf are gradul intern 3 și cel puțin un vârf are gradul extern 3. Numărul minim de vârfuri ale grafului este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "3"
+    },
+    {
+     "letter": "b",
+     "text": "4"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "b",
+   "note": "barem: 'b (sau a)'; b (4 vârfuri) is the logically correct choice"
+  },
+  "II.3": {
+   "statement": "Un arbore are 9 noduri, numerotate de la 1 la 9, și muchiile [1,2], [1,6], [1,8], [1,9], [2,3], [2,7], [4,5], [5,7]. Scrieți trei noduri care ar putea fi alese drept rădăcină astfel încât nodul 2 să aibă un număr minim de descendenți.",
+   "accepted": [
+    "1",
+    "6",
+    "8",
+    "9"
+   ]
+  },
+  "II.4": {
+   "statement": "Variabilele i și j sunt de tip întreg, iar variabila a memorează un tablou bidimensional cu 9 linii și 9 coloane, numerotate de la 0 la 8, având inițial toate elementele egale cu -1.\n\nFără a utiliza alte variabile, scrieți secvența de instrucțiuni de mai jos, înlocuind punctele de suspensie astfel încât, în urma executării secvenței obținute, variabila a să memoreze tabloul alăturat.\n\n```cpp\nfor(i=0;i<9;i++)\n  for(j=0;j<9;j++)\n    ..................\n```\n\n```text\n0 1 2 3 4 5 6 7 0\n1 0 3 4 5 6 7 0 1\n2 3 0 5 6 7 0 1 2\n3 4 5 0 7 0 1 2 3\n4 5 6 7 0 1 2 3 4\n5 6 7 0 1 0 3 4 5\n6 7 0 1 2 3 0 5 6\n7 0 1 2 3 4 5 0 7\n0 1 2 3 4 5 6 7 0\n```"
+  },
+  "II.5": {
+   "statement": "Fiind dat un cuvânt s, format numai din litere, și un cod c, de aceeași lungime cu s, format numai din cifre, numim codificare a lui s pe baza codului c operația de construire a unui nou șir, în care inițial se copiază prima literă din s, apoi, parcurgând de la stânga la dreapta restul șirului s, se adaugă litera curentă la începutul noului șir, dacă cifra corespunzătoare de pe aceeași poziție în c este pară, sau la finalul noului șir, în caz contrar.\n\nExemplu: dacă șirul s este etalon, iar codul este 025843 se obține cuvântul oltean (inițial șirul conține litera e, apoi se adaugă, în ordinea parcurgerii lui s, literele t, l și o la început, iar restul literelor la final).\n\nScrieți un program C/C++ care citește de la tastatură două cuvinte, notate cu s și c, fiecare având cel mult 10^2 caractere, s fiind format doar din litere mici ale alfabetului englez, iar c fiind format doar din cifre. După primul cuvânt se tastează Enter. Programul construiește în memorie și afișează pe ecran cuvântul obținut prin codificarea lui s pe baza lui c, dacă cele două cuvinte au aceeași lungime, sau mesajul `cod incorect`, în caz contrar.\n\nExemplu: dacă se citesc cuvintele alăturate, se afișează pe ecran cuvântul `oltean`\n\n```text\netalon\n025843\n```"
+  },
+  "III.1": {
+   "statement": "O companie organizează cursuri de programare în limbaje din mulțimea { PHP, Java, Python, C#, SQL }, astfel încât o persoană poate opta pentru un curs în care se studiază un număr par de limbaje, dar nu poate alege Java și Python în același curs. Utilizând metoda backtracking se generează toate posibilitățile unei persoane de a opta pentru un curs în cadrul ofertei companiei. Două cursuri sunt distincte dacă diferă prin cel puțin un limbaj sau prin ordinea în care se studiază limbajele. Primele cinci soluții generate sunt, în această ordine: (PHP, Java), (PHP, Java, C#, SQL), (PHP, Java, SQL, C#), (PHP, Python), (PHP, Python, C#, SQL).\n\nSoluția generată imediat după (Java, PHP, SQL, C#) este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(Java, C#)"
+    },
+    {
+     "letter": "b",
+     "text": "(Java, PHP, C#, SQL)"
+    },
+    {
+     "letter": "c",
+     "text": "(SQL, Python)"
+    },
+    {
+     "letter": "d",
+     "text": "(SQL, Java, C#, PHP)"
+    }
+   ],
+   "correct": "a"
+  },
+  "III.2": {
+   "statement": "Subprogramul f este definit alăturat. Scrieți trei valori naturale pe care le poate avea variabila întreagă x astfel încât, în urma apelului de mai jos, pentru fiecare dintre acestea, să NU se afișeze niciun caracter `*`.\n\n```cpp\nf('e',x);\n```\n\n```cpp\nvoid f(char ch, int x)\n{ cout<<ch; | printf(\"%c\",ch);\n  if(x==0)\n    cout<<'*'; | printf(\"*\");\n  else if(ch=='a')\n         cout<<x; | printf(\"%d\",x);\n       else\n         f(ch-1,x-1);\n}\n```"
+  },
+  "III.3": {
+   "statement": "Subprogramul `resturi` are patru parametri, n, x, y și r, prin care primește câte un număr natural din intervalul [1,10^9], r<x<y<n. Subprogramul returnează numărul de valori naturale din intervalul [1,n] pentru care atât restul împărțirii la x, cât și restul împărțirii la y, sunt egale cu r. Scrieți definiția completă a subprogramului.\n\nExemplu: pentru n=200, x=5, y=14 și r=2, subprogramul returnează numărul 3 (pentru numerele 2, 72 și 142 atât restul împărțirii la 5, cât și restul împărțirii la 14, este 2)."
+  },
+  "III.4": {
+   "statement": "Numim secvență neuniformă a unui șir de numere naturale un subșir al acestuia, format din termeni aflați pe poziții consecutive în șirul dat, cu proprietatea că oricare trei termeni aflați pe poziții consecutive sunt diferiți. Lungimea secvenței este egală cu numărul de termeni ai acesteia.\n\nFișierul bac.txt conține un șir de cel mult 10^6 numere naturale din intervalul [0,9]. Numerele sunt separate prin câte un spațiu, iar în șir există cel puțin trei termeni diferiți pe poziții consecutive.\n\nSe cere să se afișeze pe ecran lungimea maximă a unei secvențe neuniforme a șirului aflat în fișier. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul bac.txt conține numerele `7 7 1 3 7 7 5 3 3 3 7 8 9` atunci pe ecran se afișează valoarea 4\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\nb) Scrieți programul C/C++ corespunzător algoritmului descris."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "paper": "2021 June var 01",
+ "items": {
+  "I.1": {
+   "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valorile variabilelor întregi x și y sunt numere pare.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x%2==0 && (y+1)%2!=0`"
+    },
+    {
+     "letter": "b",
+     "text": "`(x-y)/2==0`"
+    },
+    {
+     "letter": "c",
+     "text": "`(x+y)%2==0 && (x-y)%2==0`"
+    },
+    {
+     "letter": "d",
+     "text": "`x%2==y%2`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valorile pe care le pot avea parametrii n și c, astfel încât, în urma apelului, f(n,c) să aibă valoarea 2021.\n\n```cpp\nint f(int n,int c)\n{ if(n==0) return 0;\n  else\n    if(n%10==c) return f(n/10,c);\n    else return n%10+10*f(n/10,c);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "n=2021 și c=0"
+    },
+    {
+     "letter": "b",
+     "text": "n=200211 și c=2"
+    },
+    {
+     "letter": "c",
+     "text": "n=312032 și c=3"
+    },
+    {
+     "letter": "d",
+     "text": "n=720721 și c=7"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați expresia C/C++ prin care poate fi accesat un element aflat pe diagonala secundară a tabloului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`m[42/42]`"
+    },
+    {
+     "letter": "b",
+     "text": "`m[42|42]`"
+    },
+    {
+     "letter": "c",
+     "text": "`m[42]:[57]`"
+    },
+    {
+     "letter": "d",
+     "text": "`m[42][57]`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.4": {
+   "statement": "Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [3,4], [3,5], [4,5], [5,6]. Indicați un ciclu elementar al acestui graf.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1,2,3"
+    },
+    {
+     "letter": "b",
+     "text": "1,2,3,1"
+    },
+    {
+     "letter": "c",
+     "text": "1,2,3,4,5,3,1"
+    },
+    {
+     "letter": "d",
+     "text": "1,2,3,4,5,6,1"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\n\nÎntr-un arbore cu rădăcină toate nodurile de pe același nivel au un număr egal de „fii” și nu există două niveluri diferite cu același număr de noduri. Indicați numărul minim de noduri de pe nivelul 3.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "12"
+    },
+    {
+     "letter": "b",
+     "text": "9"
+    },
+    {
+     "letter": "c",
+     "text": "8"
+    },
+    {
+     "letter": "d",
+     "text": "5"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a↔b operația de interschimbare a valorilor variabilelor a și b.\n\n```text\ncitește x,y (numere naturale nenule)\ndacă x>y atunci x↔y\n■\nnr ← 1\npentru i ← y,x,-1 execută\n  scrie 1\n  dacă nr≥x atunci\n    scrie 2\n  ■\n  nr ← nr*3\n  scrie 1\n■\n```\n\nScrieți ce se afișează în urma executării algoritmului dacă se citesc, în această ordine, numerele 8 și 5. (6p.)",
+   "typed_answer": "1111121121"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a↔b operația de interschimbare a valorilor variabilelor a și b.\n\n```text\ncitește x,y (numere naturale nenule)\ndacă x>y atunci x↔y\n■\nnr ← 1\npentru i ← y,x,-1 execută\n  scrie 1\n  dacă nr≥x atunci\n    scrie 2\n  ■\n  nr ← nr*3\n  scrie 1\n■\n```\n\nDacă pentru variabila x se citește valoarea 10, scrieți două numere care pot fi citite pentru variabila y, astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, cifra 2 să fie afișată doar de trei ori. (6p.)",
+   "accepted": [
+    "6",
+    "15"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a↔b operația de interschimbare a valorilor variabilelor a și b.\n\n```text\ncitește x,y (numere naturale nenule)\ndacă x>y atunci x↔y\n■\nnr ← 1\npentru i ← y,x,-1 execută\n  scrie 1\n  dacă nr≥x atunci\n    scrie 2\n  ■\n  nr ← nr*3\n  scrie 1\n■\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat, fără a utiliza eventuale subprograme predefinite pentru interschimbare. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a↔b operația de interschimbare a valorilor variabilelor a și b.\n\n```text\ncitește x,y (numere naturale nenule)\ndacă x>y atunci x↔y\n■\nnr ← 1\npentru i ← y,x,-1 execută\n  scrie 1\n  dacă nr≥x atunci\n    scrie 2\n  ■\n  nr ← nr*3\n  scrie 1\n■\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind structura pentru...execută cu o structură repetitivă cu test inițial. (6p.)"
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking se generează toate grupurile de cel puțin două păsări cântătoare din mulțimea {cinteză, ciocârlie, mierlă, privighetoare, scatiu}, astfel încât mierla și privighetoarea să nu fie în același grup. Două grupuri diferă prin cel puțin o pasăre. Primele patru soluții generate sunt, în această ordine: (cinteză, ciocârlie), (cinteză, ciocârlie, mierlă), (cinteză, ciocârlie, mierlă, scatiu), (cinteză, ciocârlie, privighetoare).\n\nScrieți următoarele două soluții generate imediat după (ciocârlie, privighetoare, scatiu). (6p.)",
+   "typed_answer": "(ciocârlie, scatiu), (mierlă, scatiu)"
+  },
+  "II.3": {
+   "statement": "În declararea alăturată, variabilele f și fs memorează în câmpurile a și b numărătorul, respectiv numitorul câte unei fracții. Fără a utiliza alte variabile, scrieți o secvență de instrucțiuni care să memoreze în variabila fs fracția obținută prin scăderea din fracția 2020/2021 a fracției memorate în variabila f. (6p.)\n\n```cpp\nstruct fractie\n{ int a,b;\n} f,fs;\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul **divPrim** are doi parametri:\n- **n**, prin care primește un număr natural (n∈[2,10^9]);\n- **s**, prin care furnizează suma divizorilor primi ai lui n care apar la o putere impară în descompunerea în factori primi a acestuia.\n\nScrieți definiția completă a subprogramului.\n\nExemple: pentru n=360, după apel s=7 (360=2^3·3^2·5^1, deci s=2+5), iar pentru n=16, după apel s=0. (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale n și k, apoi n cuvinte, separate prin Enter. Fiecare cuvânt este format din cel mult 10 caractere, numai litere mici ale alfabetului englez, iar numerele citite sunt din intervalul [1,20].\n\nProgramul afișează pe ecran, pe linii separate, primele k cuvinte dintre cele citite pentru care ultima literă este o vocală, sau doar mesajul `nu exista` dacă nu există k astfel de cuvinte. Se consideră vocale literele a, e, i, o, u.\n\nExemplu: dacă se citesc datele de mai jos, se afișează pe ecran `norii` și `pluteau` (pe linii separate).\n\n```text\n5 2\nnorii\ncumulus\npluteau\npe\ncer\n```\n(10p.)"
+  },
+  "III.3": {
+   "statement": "Numărul natural a se numește sufix al numărului natural b dacă a este egal cu b sau dacă b se poate obține din a prin alipirea la stânga a unor noi cifre.\n\nFișierul **bac.txt** conține pe prima linie un număr natural x (x∈[100,999]), iar pe a doua linie un șir de cel mult 10^5 numere naturale din intervalul [0,10^9]. Numerele din șir sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran ultimii doi termeni ai șirului, aflați pe poziții consecutive în acesta, care îl au drept sufix pe numărul x. Numerele sunt afișate în ordinea în care apar în șir, separate printr-un spațiu, iar dacă nu există doi astfel de termeni, se afișează pe ecran mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul conține datele de mai jos, atunci pe ecran se afișează `3210 15210`\n\n```text\n210\n3445 210 893210 1245 1210 3210 15210 67120 20210 12\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

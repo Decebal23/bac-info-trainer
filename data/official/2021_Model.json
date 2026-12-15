@@ -1,0 +1,145 @@
+{
+ "paper": "2021 Model",
+ "items": {
+  "I.1": {
+   "statement": "Indicați valoarea expresiei C/C++ alăturate: `21/2*2-5`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`0`"
+    },
+    {
+     "letter": "b",
+     "text": "`0.25`"
+    },
+    {
+     "letter": "c",
+     "text": "`15`"
+    },
+    {
+     "letter": "d",
+     "text": "`16`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Variabila x este declarată alăturat:\n\n```cpp\nstruct data\n{ int zi, luna, an;\n}x;\n```\n\nIndicați secvența care, în urma executării, afișează pe ecran ziua, luna și anul corespunzătoare unei date calendaristice memorate în variabila x.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`cout<<x.zi<<\" \"<<x.luna<<\" \"<<x.an;` | `printf(\"%d %d %d\",x.zi,x.luna,x.an);`"
+    },
+    {
+     "letter": "b",
+     "text": "`cout<<zi.x<<\" \"<<luna.x<<\" \"<<an.x;` | `printf(\"%d %d %d\",zi.x,luna.x,an.x);`"
+    },
+    {
+     "letter": "c",
+     "text": "`cout<<x(zi,\" \",luna,\" \",an);` | `printf(\"%d %d %d\",x(zi,luna,an));`"
+    },
+    {
+     "letter": "d",
+     "text": "`cout<<data.x.zi<<\" \"<<data.x.luna<<\" \"<<data.x.an;` | `printf(\"%d %d %d\",data.x.zi,data.x.luna,data.x.an);`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(3,1).\n\n```cpp\nint f(int n,int x)\n{ if(n!=0)\n  { x=x+1;\n    return f(n-1,x)-x;\n  }\n  return 0;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`0`"
+    },
+    {
+     "letter": "b",
+     "text": "`-3`"
+    },
+    {
+     "letter": "c",
+     "text": "`-6`"
+    },
+    {
+     "letter": "d",
+     "text": "`-9`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.4": {
+   "statement": "Un arbore cu rădăcină are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Indicați numărul maxim de frunze ale arborelui, în funcție de rădăcina aleasă.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5"
+    },
+    {
+     "letter": "b",
+     "text": "4"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "2"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat complet are 21 de noduri. Indicați numărul de muchii ce pot fi eliminate, astfel încât graful parțial obținut să fie conex și fără cicluri.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "211"
+    },
+    {
+     "letter": "b",
+     "text": "209"
+    },
+    {
+     "letter": "c",
+     "text": "190"
+    },
+    {
+     "letter": "d",
+     "text": "188"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k (numere naturale)\np ← 1\ndacă k=0 atunci\n  nr ← -1\naltfel\n  nr ← 0\n  repetă\n    c ← n%2; n ← [n/10]\n    dacă c≠0 atunci\n      nr ← nr+(n%10)*p; p ← p*10\n    altfel\n      k ← k-1\n    ■\n  până când n=0 sau k=0\n■\nscrie nr\n```\n\nScrieți numărul afișat în urma executării algoritmului dacă se citesc, în această ordine, numerele 3845267 și 3. (6p.)",
+   "typed_answer": "46"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k (numere naturale)\np ← 1\ndacă k=0 atunci\n  nr ← -1\naltfel\n  nr ← 0\n  repetă\n    c ← n%2; n ← [n/10]\n    dacă c≠0 atunci\n      nr ← nr+(n%10)*p; p ← p*10\n    altfel\n      k ← k-1\n    ■\n  până când n=0 sau k=0\n■\nscrie nr\n```\n\nDacă pentru variabila k se citește 2, scrieți trei numere din intervalul [10^3,10^4) care pot fi citite pentru n astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze 20. (6p.)"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k (numere naturale)\np ← 1\ndacă k=0 atunci\n  nr ← -1\naltfel\n  nr ← 0\n  repetă\n    c ← n%2; n ← [n/10]\n    dacă c≠0 atunci\n      nr ← nr+(n%10)*p; p ← p*10\n    altfel\n      k ← k-1\n    ■\n  până când n=0 sau k=0\n■\nscrie nr\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n,k (numere naturale)\np ← 1\ndacă k=0 atunci\n  nr ← -1\naltfel\n  nr ← 0\n  repetă\n    c ← n%2; n ← [n/10]\n    dacă c≠0 atunci\n      nr ← nr+(n%10)*p; p ← p*10\n    altfel\n      k ← k-1\n    ■\n  până când n=0 sau k=0\n■\nscrie nr\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura repetă...până când cu o structură repetitivă cu test inițial. (6p.)"
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking se generează toate numerele din intervalul [10^4,10^5), cu cifrele în ordine strict crescătoare. Primele trei numere generate sunt 12345, 12346, 12347. Scrieți, în ordinea obținerii, ultimele trei numere generate care au prima cifră 4. (6p.)",
+   "typed_answer": "45689, 45789, 46789"
+  },
+  "II.3": {
+   "statement": "Variabila s memorează un șir cu cel mult 20 de caractere, iar celelalte variabile sunt de tip întreg. Scrieți ce se afișează pe ecran în urma executării secvenței alăturate. (6p.)\n\n```cpp\nk='a'-'A';\nstrcpy(s,\"A realizat tot\");\nfor(i=strlen(s)-1;i>=0;i--)\n  if(strchr(\"aeiou\",s[i])!=NULL)\n  { s[i]=s[i]-k;\n    cout<<s[i]; | printf(\"%c\",s[i]);\n  }\n```",
+   "typed_answer": "OAIAE"
+  },
+  "III.1": {
+   "statement": "Subprogramul **prime** are trei parametri:\n- **n**, prin care primește un număr natural (n∈[4,10^9]);\n- **x** și **y**, prin care furnizează cele mai mari două numere prime din intervalul [1,n), x<y.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=49, în urma apelului x=43, y=47. (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,10^2], m și n, și construiește în memorie un tablou bidimensional cu m linii și n coloane, cu proprietatea că parcurgându-l linie cu linie de sus în jos și fiecare linie de la stânga la dreapta, se obține șirul primelor m*n pătrate perfecte pare, ordonat strict descrescător, ca în exemplu.\n\nElementele tabloului obținut se afișează pe ecran, fiecare linie a tabloului pe câte o linie a ecranului, valorile de pe aceeași linie fiind separate prin câte un spațiu.\n\nExemplu: pentru m=2, n=3 se obține tabloul:\n\n```text\n100 64 36\n 16  4  0\n```\n(10p.)"
+  },
+  "III.3": {
+   "statement": "Fișierul **cheltuieli.in** are cel mult 10^6 linii, fiecare linie conținând câte trei numere naturale din intervalul [1,10^2], reprezentând, în această ordine, date despre câte o achiziție: tipul produsului cumpărat, numărul de produse de acest tip cumpărate, respectiv prețul unui astfel de produs la acel moment. Numerele aflate pe aceeași linie sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran cea mai mare sumă cheltuită pentru toate produsele de același tip, precum și numărul de tipuri de produse pentru care s-a obținut această sumă. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul cheltuieli.in are conținutul de mai jos, se afișează pe ecran: `26 2` (s-a cheltuit suma maximă 26 pentru produsele de tipul 1 și 4: 26=16·1+5·2=1·10+2·8)\n\n```text\n4 1 10\n1 16 1\n4 2 8\n2 1 5\n1 5 2\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

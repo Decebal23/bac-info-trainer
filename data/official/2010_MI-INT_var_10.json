@@ -1,0 +1,132 @@
+{
+ "paper": "2010 MI-INT var 10",
+ "items": {
+  "I.1": {
+   "statement": "Indicați care dintre expresiile C/C++ de mai jos are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă `n` este divizibil cu 2 și cu 7.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`!( (n%2==1) || (n%7!=0) )`"
+    },
+    {
+     "letter": "b",
+     "text": "`(n%2==0) && (n%7!=0)`"
+    },
+    {
+     "letter": "c",
+     "text": "`(n%2==0) || !(n%7==0)`"
+    },
+    {
+     "letter": "d",
+     "text": "`(n%7==2) && (n%2==7)`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.2a": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural nenul)\nm ← 0\nrepetă\n   c ← n%10\n   n ← [n/10]\n   dacă c > 5 atunci\n      c ← [c/2]\n   m ← m*10 + c\npână când n = 0\nscrie m\n```\n\na) Scrieți numărul afișat dacă pentru variabila `n` se citește valoarea 64598.",
+   "typed_answer": "44543"
+  },
+  "I.2b": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural nenul)\nm ← 0\nrepetă\n   c ← n%10\n   n ← [n/10]\n   dacă c > 5 atunci\n      c ← [c/2]\n   m ← m*10 + c\npână când n = 0\nscrie m\n```\n\nb) Scrieți toate numerele de exact trei cifre care pot fi citite pentru variabila `n` astfel încât, pentru fiecare dintre acestea, numărul afișat în urma executării algoritmului să fie 24.",
+   "typed_answer": "420 820 920",
+   "accepted": [
+    "420, 820, 920"
+   ]
+  },
+  "I.2c": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural nenul)\nm ← 0\nrepetă\n   c ← n%10\n   n ← [n/10]\n   dacă c > 5 atunci\n      c ← [c/2]\n   m ← m*10 + c\npână când n = 0\nscrie m\n```\n\nc) Scrieți în pseudocod un algoritm, echivalent cu cel dat, în care să se înlocuiască structura `repetă ... până când` cu o structură repetitivă de alt tip."
+  },
+  "I.2d": {
+   "statement": "Se consideră algoritmul alăturat descris în pseudocod.\nS-a notat cu `x%y` restul împărțirii numărului natural `x` la numărul natural nenul `y` și cu `[z]` partea întreagă a numărului real `z`.\n\n```text\ncitește n   (număr natural nenul)\nm ← 0\nrepetă\n   c ← n%10\n   n ← [n/10]\n   dacă c > 5 atunci\n      c ← [c/2]\n   m ← m*10 + c\npână când n = 0\nscrie m\n```\n\nd) Scrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1": {
+   "statement": "Se consideră declarările alăturate, în care variabila `FIG` memorează coordonatele, în planul xOy, ale centrului unui cerc, precum și lungimea razei acestuia.\n\n```cpp\nstruct punct {\n    float x, y;\n};\nstruct cerc {\n    struct punct centru;\n    float raza;\n} FIG;\n```\n\nO expresie C/C++ care are valoarea 1 dacă și numai dacă centrul cercului se află pe prima bisectoare a sistemului de coordonate al planului xOy este:",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`FIG.centru(x)==FIG.centru(y)`"
+    },
+    {
+     "letter": "b",
+     "text": "`FIG.centru.x==FIG.centru.y`"
+    },
+    {
+     "letter": "c",
+     "text": "`FIG.cerc.x==FIG.cerc.y`"
+    },
+    {
+     "letter": "d",
+     "text": "`FIG.punct.x==FIG.punct.y`"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.2": {
+   "statement": "Pentru ca graful orientat cu 5 vârfuri, reprezentat în figura alăturată, să devină graf tare conex, numărul minim de arce care trebuie adăugate acestuia este:\n\n(Figura: graful orientat are arcele (2,4), (4,3), (4,5), (5,1).)",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "b"
+  },
+  "II.3": {
+   "statement": "În secvența de instrucțiuni de mai jos, variabilele `i` și `j` sunt de tip întreg și se consideră că variabila `A` memorează elementele, inițial nule, ale unui tablou bidimensional, cu 5 linii și 5 coloane, numerotate de la 0 la 4.\n\nFără a utiliza și alte variabile decât cele menționate mai sus, scrieți o instrucțiune care poate înlocui punctele de suspensie astfel încât, în urma executării secvenței, tabloul memorat în variabila `A` să aibă elementele din figura de mai jos.\n\n```cpp\nfor (i=0; i<5; i++)\n    for (j=0; j<5; j++)\n        .......\n```\n\n```text\n 1  6 11 16 21\n 2  7 12 17 22\n 3  8 13 18 23\n 4  9 14 19 24\n 5 10 15 20 25\n```"
+  },
+  "II.4": {
+   "statement": "Se consideră arborele cu rădăcină, având 10 noduri, numerotate de la 1 la 10, cu vectorul de „tați” t=(3,3,8,0,8,9,9,4,4,9). Enumerați toate nodurile arborelui care au exact doi fii.",
+   "typed_answer": "3 4 8",
+   "accepted": [
+    "3, 4, 8"
+   ]
+  },
+  "II.5": {
+   "statement": "Se consideră un text cu cel mult 100 de caractere, format din cuvinte și numere, separate prin unul sau mai multe spații. Cuvintele sunt formate numai din litere ale alfabetului englez. Toate numerele sunt reale, pozitive și sunt formate numai din parte întreagă sau din parte întreagă și parte fracționară, separate prin punctul zecimal (`.`).\n\nScrieți un program C/C++ care citește de la tastatură textul, pe care îl transformă, eliminând din componența sa toate numerele care au parte fracționară. Programul afișează apoi pe ecran textul obținut.\n\nExemplu: dacă textul citit este\n\n`Reprezentat cu   4 zecimale PI este 3.1415 si e este 2.7182`\n\nse va afișa pe ecran textul:\n\n`Reprezentat cu   4 zecimale PI este  si e este `"
+  },
+  "III.1": {
+   "statement": "Se consideră subprogramul `p`, definit alăturat. Valoarea lui `p(210, 49)` este:\n\n```cpp\nint p(int m, int n)\n{\n    if (n==0) return 1;\n    return 1 + p(n, m%n);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "d"
+  },
+  "III.2": {
+   "statement": "Având la dispoziție cinci flori diferite, lalea, narcisă, mac, frezie, garoafă, se utilizează metoda backtracking pentru a obține toate posibilitățile de a forma un aranjament floral, știind că se folosesc toate cele cinci flori și contează ordinea de așezare a acestora. Primele patru soluții obținute sunt, în această ordine: (lalea, narcisă, mac, frezie, garoafă), (lalea, narcisă, mac, garoafă, frezie), (lalea, narcisă, frezie, mac, garoafă), (lalea, narcisă, frezie, garoafă, mac). Scrieți ultimele două soluții generate, în ordinea obținerii lor."
+  },
+  "III.3": {
+   "statement": "Subprogramul `tablou` are trei parametri:\n- `n` și `k`, prin care primește câte un număr natural (3≤n≤20, 2≤k≤10);\n- `a`, prin care furnizează un tablou unidimensional care memorează un șir crescător de n·k termeni, din mulțimea primelor `n` numere naturale nenule, fiecare astfel de număr fiind în șir de exact `k` ori.\n\nScrieți în limbajul C/C++ definiția completă a subprogramului.\n\nExemplu: dacă n=4, k=3 atunci, după apel, a=(1,1,1,2,2,2,3,3,3,4,4,4)."
+  },
+  "III.4": {
+   "statement": "Fișierul `BAC.TXT` conține, în ordine crescătoare, cel puțin două și cel mult 10000 de numere naturale. Numerele sunt separate prin câte un spațiu și au cel mult 9 cifre fiecare. Cel puțin un număr din fișier apare o singură dată.\n\na) Scrieți un program C/C++ care citește toate numerele din fișier și, printr-un algoritm eficient din punct de vedere al timpului de executare și al memoriei utilizate, determină și afișează pe ecran, în ordine strict crescătoare, separate prin câte un spațiu, numai numerele care apar o singură dată în fișier.\n\nExemplu: dacă fișierul are conținutul de mai jos\n\n```text\n1 1 2 2 2 7 10 10 10 10 21\n```\n\npe ecran se afișează, în această ordine, numerele `7 21`.\n\nb) Descrieți în limbaj natural (3-4 rânduri) algoritmul utilizat la punctul a) și justificați eficiența acestuia."
+  }
+ }
+}

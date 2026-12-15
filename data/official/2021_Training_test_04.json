@@ -1,0 +1,145 @@
+{
+ "paper": "2021 Training test 04",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele x și y sunt de tip întreg, x memorând valoarea 8, iar y valoarea 6. Indicați expresia C/C++ care are valoarea 0.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`3*x-4*y==0`"
+    },
+    {
+     "letter": "b",
+     "text": "`(x+y)/2 > x%y+1`"
+    },
+    {
+     "letter": "c",
+     "text": "`!(x/2+2==y)`"
+    },
+    {
+     "letter": "d",
+     "text": "`x-y+3!=0`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați valoarea f(38627).\n\n```cpp\nint f(int n)\n{ int c;\n  if (n==0) return 9;\n  c=f(n/10); if (n%10<c) return n%10;\n  return c;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "7"
+    },
+    {
+     "letter": "d",
+     "text": "8"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking se generează, în ordine crescătoare, toate numerele de câte 5 cifre, toate din mulțimea {1,2} cu proprietatea că nu există mai mult de două cifre 1 pe poziții consecutive. Primele 5 soluții generate sunt, în această ordine: 11211, 11212, 11221, 11222, 12112. Indicați cea de a 8-a soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`12122`"
+    },
+    {
+     "letter": "b",
+     "text": "`12211`"
+    },
+    {
+     "letter": "c",
+     "text": "`12212`"
+    },
+    {
+     "letter": "d",
+     "text": "`12221`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.4": {
+   "statement": "Un arbore are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [1,3], [1,5], [1,6], [2,8], [2,9], [3,4], [3,10], [4,7]. Indicați lungimea unui lanț elementar care are ca extremități nodurile 6 și 7.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "2"
+    },
+    {
+     "letter": "c",
+     "text": "3"
+    },
+    {
+     "letter": "d",
+     "text": "4"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Indicați numărul grafurilor neorientate, distincte, cu 5 noduri, care se pot construi. Două grafuri sunt distincte dacă matricele lor de adiacență sunt diferite.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "5⁴"
+    },
+    {
+     "letter": "b",
+     "text": "5²"
+    },
+    {
+     "letter": "c",
+     "text": "2¹⁰"
+    },
+    {
+     "letter": "d",
+     "text": "4¹⁰"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n, k (numere naturale)\np ← 1\ncât timp n>0 execută\n   c ← n%10\n   dacă k>0 atunci\n      dacă c%2=1 atunci\n         p ← p*c\n   n ← [n/10]; k ← k-1\nscrie p\n```\n\n**a.** Scrieți valoarea care se afișează în urma executării algoritmului dacă se citesc, în această ordine, numerele 296385 și 3. (6p.)",
+   "typed_answer": "15"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n, k (numere naturale)\np ← 1\ncât timp n>0 execută\n   c ← n%10\n   dacă k>0 atunci\n      dacă c%2=1 atunci\n         p ← p*c\n   n ← [n/10]; k ← k-1\nscrie p\n```\n\n**b.** Dacă pentru k se citește numărul 4, scrieți cel mai mic și cel mai mare număr din intervalul [10⁴,10⁵) care pot fi citite pentru n, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze 1. (6p.)",
+   "typed_answer": "10000 98888"
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n, k (numere naturale)\np ← 1\ncât timp n>0 execută\n   c ← n%10\n   dacă k>0 atunci\n      dacă c%2=1 atunci\n         p ← p*c\n   n ← [n/10]; k ← k-1\nscrie p\n```\n\n**c.** Scrieți programul C/C++ corespunzător algoritmului dat. (10p.)"
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod.\nS-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n, k (numere naturale)\np ← 1\ncât timp n>0 execută\n   c ← n%10\n   dacă k>0 atunci\n      dacă c%2=1 atunci\n         p ← p*c\n   n ← [n/10]; k ← k-1\nscrie p\n```\n\n**d.** Scrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat structura cât timp...execută cu o structură repetitivă cu test final. (6p.)"
+  },
+  "II.2": {
+   "statement": "Variabila c memorează date despre o ciocolată: gramajul și data expirării. Știind că expresiile C/C++ de mai jos au ca valori numere naturale reprezentând gramajul, respectiv data (ziua, luna și anul) expirării produsului, scrieți definiția unei structuri cu eticheta ciocolata, care permite memorarea datelor precizate pentru o ciocolată, și declarați corespunzător variabila c.\n\n```cpp\nc.gramaj     c.datae.zi     c.datae.luna     c.datae.an\n```\n(6p.)"
+  },
+  "II.3": {
+   "statement": "În secvența alăturată, variabila i este de tip întreg, iar variabilele s și t pot memora câte un șir cu cel mult 20 de caractere. Scrieți ce se afișează pe ecran în urma executării secvenței. (6p.)\n\n```cpp\nstrcpy(s,\"sanataTEA\");\ncout<<strlen(s);   // sau: printf(\"%d\", strlen(s));\ni=0;\nwhile(i<strlen(s))\n  if(s[i]=='a')\n  { strcpy(t, s+i+1); strcpy(s+i, t);}\n  else i=i+1;\ncout<<s;           // sau: printf(\"%s\",s);\n```",
+   "typed_answer": "9sntTEA"
+  },
+  "III.1": {
+   "statement": "Un joc online cu n jetoane poate fi jucat de un grup de k (k≥2) jucători, numai dacă toate cele n jetoane pot fi distribuite în mod egal celor k jucători.\n\nSubprogramul joc are un singur parametru, n, prin care primește un număr natural (n∈[2,10⁴]), reprezentând numărul de jetoane ale unui joc de tipul precizat. Subprogramul returnează numărul valorilor distincte pe care le poate avea k pentru acest joc.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă n=12, atunci subprogramul returnează numărul 5 (cele 12 jetoane se pot distribui în mod egal pentru o grupă de 2 jucători, de 3 jucători, de 4 jucători, de 6 jucători sau de 12 jucători). (10p.)"
+  },
+  "III.2": {
+   "statement": "Scrieți un program C/C++ care citește de la tastatură numere naturale din intervalul [2,10²]: m, n și elementele unui tablou bidimensional cu m linii și n coloane. Programul afișează pe ecran, pentru fiecare linie a sa, cea mai mare dintre valorile strict mai mici decât 21 memorate în aceasta, sau mesajul `nu exista`, dacă nu există nicio astfel de valoare pe linia respectivă. Numerele, respectiv mesajele, sunt afișate pe linii separate ale ecranului, în ordinea liniilor corespunzătoare din tablou.\n\nExemplu: pentru m=3, n=5 și tabloul de mai jos se afișează pe ecran (10p.):\n\n```text\n 6 16 21  4 90\n92 26 36 95 80\n 5  2  9  7  3\n```\n```text\n16\nnu exista\n9\n```"
+  },
+  "III.3": {
+   "statement": "Fișierele bac1.txt și bac2.txt conțin numere naturale din intervalul [1,10⁵]: fișierul bac1.txt conține pe prima linie un număr n1, iar pe a doua linie un șir de n1 numere, iar fișierul bac2.txt conține pe prima linie un număr n2, iar pe a doua linie un șir de n2 numere. Numerele aflate pe aceeași linie a unui fișier sunt ordonate crescător și sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran, în ordine crescătoare, separate prin câte un spațiu, numerele divizibile cu 5 care se găsesc doar în unul dintre șirurile aflate în cele două fișiere. Dacă nu există niciun astfel de număr, se afișează pe ecran mesajul `nu exista`. Proiectați un algoritm eficient din punctul de vedere al memoriei utilizate și al timpului de executare.\n\nExemplu: dacă fișierul bac1.txt conține numerele\n```text\n7\n1 2 3 4 7 20 60\n```\niar fișierul bac2.txt conține numerele\n```text\n9\n3 5 7 8 9 10 12 20 24\n```\npe ecran se afișează, în această ordine, numerele `5 10 60`.\n\n**a.** Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia. (2p.)\n\n**b.** Scrieți programul C/C++ corespunzător algoritmului proiectat. (8p.)"
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "paper": "2022 var 01",
+ "items": {
+  "I.1": {
+   "statement": "Indicați valoarea expresiei C/C++ alăturate.\n\n```cpp\n22/20*20/2\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "0"
+    },
+    {
+     "letter": "b",
+     "text": "0.55"
+    },
+    {
+     "letter": "c",
+     "text": "10"
+    },
+    {
+     "letter": "d",
+     "text": "55"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.2": {
+   "statement": "Variabilele `x` și `valoare` sunt declarate alăturat. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.\n\n```cpp\nstruct produs\n{ char denumire[50];\n  float cantitate, pret;\n}x;\nfloat valoare;\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x=(\"apa minerala\",10,2.5);`"
+    },
+    {
+     "letter": "b",
+     "text": "`x.produs.pret=2.5;`"
+    },
+    {
+     "letter": "c",
+     "text": "`x.denumire[5]=\"Borsec\";`"
+    },
+    {
+     "letter": "d",
+     "text": "`valoare=2*x.cantitate*x.pret;`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.3": {
+   "statement": "La o sală de sport se organizează antrenamente pentru sporturi din mulțimea {tenis, fotbal, volei, handbal, baschet}, astfel încât o persoană poate opta pentru un pachet de antrenamente pentru două sau trei sporturi, dar nu poate alege fotbal și baschet în același pachet. Utilizând metoda backtracking se generează toate posibilitățile unei persoane de a opta pentru un pachet de antrenamente în cadrul sălii de sport. Două pachete sunt distincte dacă diferă prin cel puțin un sport ales. Primele cinci soluții generate sunt, în această ordine: {tenis, fotbal}, {tenis, fotbal, volei}, {tenis, fotbal, handbal}, {tenis, volei}, {tenis, volei, handbal}. Indicați soluția generată imediat după {fotbal, handbal}.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "{volei, handbal}"
+    },
+    {
+     "letter": "b",
+     "text": "{fotbal, handbal, baschet}"
+    },
+    {
+     "letter": "c",
+     "text": "{handbal, baschet}"
+    },
+    {
+     "letter": "d",
+     "text": "{volei, handbal, baschet}"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, are muchiile [1,2], [1,3], [2,3], [4,6]. Indicați numărul de componente conexe ale acestuia.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "1"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "5"
+    },
+    {
+     "letter": "d",
+     "text": "6"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul n dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea n. Pe nivelul 0 se află un singur nod (rădăcina). Un arbore cu rădăcină are 12 noduri, numerotate de la 1 la 12, și este reprezentat prin vectorul de „tați” (2,4,2,0,4,4,x,6,x,x,y,y). Indicați un set de valori pe care le pot avea x și y, știind că pe ultimul nivel există cinci noduri frunză și că un singur nod este numerotat cu o valoare egală cu numărul său de descendenți direcți („fii”) de tip „frunză”.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "x=11 y=12"
+    },
+    {
+     "letter": "b",
+     "text": "x=8 y=3"
+    },
+    {
+     "letter": "c",
+     "text": "x=3 y=8"
+    },
+    {
+     "letter": "d",
+     "text": "x=3 y=3"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\ni←2; k←0\ncât timp n≥i execută\n  cât timp n%i=0 execută\n    k←k+1\n    n←[n/i]\n  dacă i=2 atunci i←i+1\n    altfel i←i+2\nscrie k\n```\n\nScrieți ce se afișează în urma executării algoritmului dacă se citește numărul 56.",
+   "typed_answer": "4"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\ni←2; k←0\ncât timp n≥i execută\n  cât timp n%i=0 execută\n    k←k+1\n    n←[n/i]\n  dacă i=2 atunci i←i+1\n    altfel i←i+2\nscrie k\n```\n\nScrieți două numere din intervalul [10,99] care pot fi citite, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze valoarea 1."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\ni←2; k←0\ncât timp n≥i execută\n  cât timp n%i=0 execută\n    k←k+1\n    n←[n/i]\n  dacă i=2 atunci i←i+1\n    altfel i←i+2\nscrie k\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n (număr natural)\ni←2; k←0\ncât timp n≥i execută\n  cât timp n%i=0 execută\n    k←k+1\n    n←[n/i]\n  dacă i=2 atunci i←i+1\n    altfel i←i+2\nscrie k\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind adecvat a doua structură `cât timp...execută` cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Subprogramul `f` este definit alăturat. Scrieți două valori din intervalul [2000,2025] pentru variabila întreagă `x`, astfel încât, pentru fiecare dintre acestea, `f(2022,x)` să aibă valoarea 2022.\n\n```cpp\nint f(int a,int b)\n{ if(a<=b) return a;\n  return f(a-1,b+1);\n}\n```",
+   "accepted": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  "II.3": {
+   "statement": "Variabilele `s` și `id` permit accesul la câte un șir de maximum 50 de caractere, șirul accesat prin `id` fiind inițial vid, iar cel accesat prin `s` memorând, în această ordine, separate printr-un spațiu, prenumele și numele unei persoane, fiecare fiind format numai din litere ale alfabetului englez. Scrieți o secvență de instrucțiuni C/C++ astfel încât, în urma executării acesteia, șirul accesat prin `id` să memoreze numele persoanei menționate, urmat de 2022. Declarați corespunzător eventualele alte variabile utilizate.\n\nExemplu: dacă șirul accesat prin variabila `s` este `Ana Popescu` atunci șirul accesat prin variabila `id` este `Popescu2022`."
+  },
+  "III.1": {
+   "statement": "Subprogramul `secventa` are un singur parametru, `n`, prin care primește un număr natural (n∈[10,10^9)) în care nu există secvențe de mai mult de două cifre identice aflate pe poziții consecutive. Subprogramul înlocuiește în n fiecare secvență 22 cu câte o secvență 20 și furnizează, prin același parametru, numărul obținut. Dacă nu se înlocuiește nicio secvență, subprogramul furnizează numărul nemodificat. Scrieți definiția completă a subprogramului.\n\nExemplu: dacă n=202233228, după apel n=202033208."
+  },
+  "III.2": {
+   "statement": "Pentru prevenirea eroziunii la Marea Neagră, autoritățile au hotărât înnisiparea unei plaje. Plaja a fost împărțită în parcele de formă pătrată cu latura de 1 metru, dispuse ca elementele unui tablou bidimensional, reținându-se nivelul fiecărei parcele, măsurat în metri, de la nivelul mării. Înnisiparea se realizează doar pe acele parcele care au nivelul strict mai mic decât al celei mai joase dintre parcelele vecine cu ea, adăugând nisip, astfel încât cele două să aibă același nivel. Două parcele sunt vecine dacă au o latură comună.\n\nScrieți un program C/C++ care citește de la tastatură două numere naturale din intervalul [2,10^2], m și n, apoi elementele unui tablou bidimensional cu m linii și n coloane, numere naturale din intervalul [1,10], reprezentând nivelurile parcelelor, în ordinea dispunerii acestora pe plajă. Programul afișează pe ecran cantitatea totală de nisip adăugată, măsurată în metri cubi.\n\nExemplu: pentru m=5, n=4 și tabloul de mai jos, se vor înnisipa 4 parcele, pentru a fi aduse la nivelul parcelelor vecine corespunzătoare, și se va afișa valoarea 7 (1+3+1+2).\n\n```text\n5 3 4 6\n7 5 9 3\n6 8 3 9\n4 5 2 3\n3 1 4 4\n```"
+  },
+  "III.3": {
+   "statement": "Fișierul `bac.txt` conține numere naturale din intervalul [1,10^9], astfel: pe prima linie două numere, x și y (x<y), iar pe a doua linie un șir de cel mult 10^6 numere, ordonate crescător. Numerele aflate pe aceeași linie a fișierului sunt separate prin câte un spațiu.\n\nSe cere să se afișeze pe ecran numărul de valori distincte din șirul aflat pe a doua linie a fișierului care aparțin intervalului [x,y]. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al memoriei utilizate.\n\nExemplu: dacă fișierul are conținutul de mai jos, pe ecran se afișează 6.\n\n```text\n2 9\n1 1 1 2 2 3 5 5 5 5 6 6 7 8 10 10 12 15 21 21\n```\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

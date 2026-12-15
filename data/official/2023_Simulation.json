@@ -1,0 +1,149 @@
+{
+ "paper": "2023 Simulation",
+ "items": {
+  "I.1": {
+   "statement": "Indicați numerele pe care le pot memora variabilele întregi `x` și `y`, astfel încât valoarea expresiei C/C++ alăturate să fie 23.\n\n```cpp\nx/2+y%3\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x=8` și `y=23`"
+    },
+    {
+     "letter": "b",
+     "text": "`x=20` și `y=39`"
+    },
+    {
+     "letter": "c",
+     "text": "`x=23` și `y=66`"
+    },
+    {
+     "letter": "d",
+     "text": "`x=43` și `y=20`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul `f` este definit alăturat. Indicați valoarea lui `f(2023)`.\n\n```cpp\nint f(int n)\n{ if(n==0) return 0;\n  if(n%10==2) return f(n/10)*10+3;\n  return f(n/10)*10+2;\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "2303"
+    },
+    {
+     "letter": "b",
+     "text": "3232"
+    },
+    {
+     "letter": "c",
+     "text": "3332"
+    },
+    {
+     "letter": "d",
+     "text": "5355"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.3": {
+   "statement": "Expresiile alăturate au ca valori trei numere naturale reprezentând, în această ordine, următoarele informații memorate pentru o motocicletă: anul fabricației și dimensiuni specifice (garda la sol și lungimea). Indicați o declarare corespunzătoare a variabilei `m`.\n\n```cpp\nm.an\nm.dm.garda\nm.dm.lungime\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`struct { int an; struct{int garda, lungime;}dm; }m;`"
+    },
+    {
+     "letter": "b",
+     "text": "`struct { int m.an; struct{int garda, lungime;}m.dm; };`"
+    },
+    {
+     "letter": "c",
+     "text": "`struct { int an, dm.garda, dm.lungime; }m;`"
+    },
+    {
+     "letter": "d",
+     "text": "`struct m { int an, dm (garda,lungime); };`"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Utilizând metoda backtracking, se generează toate pachetele formate din câte 3 tipuri distincte de ceai din mulțimea {matcha, mate, moringa, oolong, tulsi}. Două amestecuri sunt distincte dacă diferă prin cel puțin un tip de ceai. Primele patru soluții obținute sunt, în această ordine: (matcha, mate, moringa), (matcha, mate, oolong), (matcha, mate, tulsi) și (matcha, moringa, oolong). Indicați succesiunea care NU se obține, prin această metodă, în ordinea dată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(matcha, moringa, tulsi)"
+    },
+    {
+     "letter": "b",
+     "text": "(moringa, oolong, tulsi)"
+    },
+    {
+     "letter": "c",
+     "text": "(mate, moringa, oolong)"
+    },
+    {
+     "letter": "d",
+     "text": "(oolong, tulsi, mate)"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.5": {
+   "statement": "Într-un magazin sunt 8 raioane, distribuite în trei zone importante, în fiecare zonă fiind un număr par, nenul, de raioane. În scopul fluidificării deplasării clienților se marchează unele culoare, astfel încât fiecare culoar să conecteze două raioane, iar deplasarea pe el să se facă într-un singur sens. Se realizează o hartă, sub forma unui graf orientat, în care vârfurile reprezintă raioanele din magazin, iar arcele reprezintă culoarele marcate. Indicați numărul maxim de culoare care se pot marca, astfel încât graful să aibă trei componente tare conexe, fiecare componentă fiind reprezentarea pe hartă a câte uneia dintre cele trei zone importante din magazin.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "20"
+    },
+    {
+     "letter": "b",
+     "text": "28"
+    },
+    {
+     "letter": "c",
+     "text": "36"
+    },
+    {
+     "letter": "d",
+     "text": "56"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx←5\nrepetă\n  cn←n; n←0; p←1\n  repetă\n    c←cn%10\n    dacă c=x atunci c←5-c\n    n←c*p+n; cn←[cn/10]; p←p*10\n  până când cn=0\n  x←x-1\npână când x=0\nscrie n\n```\n\nScrieți valoarea afișată dacă se citește numărul 5174.",
+   "typed_answer": "474"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx←5\nrepetă\n  cn←n; n←0; p←1\n  repetă\n    c←cn%10\n    dacă c=x atunci c←5-c\n    n←c*p+n; cn←[cn/10]; p←p*10\n  până când cn=0\n  x←x-1\npână când x=0\nscrie n\n```\n\nScrieți trei numere impare, cu cifre distincte, din intervalul [10^2,10^4) care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze valoarea 34.",
+   "accepted": [
+    "521",
+    "531",
+    "5021",
+    "5031"
+   ]
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx←5\nrepetă\n  cn←n; n←0; p←1\n  repetă\n    c←cn%10\n    dacă c=x atunci c←5-c\n    n←c*p+n; cn←[cn/10]; p←p*10\n  până când cn=0\n  x←x-1\npână când x=0\nscrie n\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește n\n  (număr natural)\nx←5\nrepetă\n  cn←n; n←0; p←1\n  repetă\n    c←cn%10\n    dacă c=x atunci c←5-c\n    n←c*p+n; cn←[cn/10]; p←p*10\n  până când cn=0\n  x←x-1\npână când x=0\nscrie n\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind prima structură `repetă...până când` cu o structură de tip `pentru...execută`."
+  },
+  "II.2": {
+   "statement": "Un arbore cu 7 noduri, numerotate de la 1 la 7, este reprezentat prin vectorul de „tați” (4,1,1,0,7,4,4). Scrieți trei muchii care i se pot adăuga, astfel încât graful obținut să fie eulerian."
+  },
+  "II.3": {
+   "statement": "Variabilele `i` și `j` sunt de tip întreg, iar variabila `a` memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 1 la 5, având inițial toate elementele nule.\n\nFără a utiliza alte variabile decât cele menționate, scrieți secvența de instrucțiuni de mai jos, înlocuind punctele de suspensie astfel încât, în urma executării secvenței obținute, variabila `a` să memoreze tabloul de mai jos.\n\n```cpp\nfor(i=1;i<=5;i++)\n  for(j=1;j<=5;j++)\n    ..................\n```\n\n```text\n4 3 2 1 0\n4 3 2 1 1\n4 3 2 2 2\n4 3 3 3 3\n4 4 4 4 4\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul `NrImp` are trei parametri:\n- `x` și `y`, prin care primește câte un număr natural (2≤x<y≤10^9);\n- `nr`, prin care furnizează numărul valorilor naturale din intervalul [x,y] cu trei divizori pozitivi impari.\n\nScrieți definiția completă a subprogramului.\n\nExemplu: dacă x=4 și y=50, după apel nr=6 (pentru valorile 9, 18, 25, 36, 49, 50)."
+  },
+  "III.2": {
+   "statement": "Într-un text de cel mult 100 de caractere cuvintele sunt separate prin câte un spațiu și sunt formate din litere mari ale alfabetului englez, iar dacă sunt scrise prescurtat sunt urmate de caracterul `.` (punct). Textul reprezintă denumirea științifică a unei păsări și doar cuvintele din mulțimea {FAMILIA, GENUL, SPECIA}, specifice sistemului de clasificare a organismelor, sunt mereu prescurtate, prin eliminarea ultimelor lor litere.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul precizat și construiește în memorie, apoi afișează pe ecran denumirea științifică, în care pentru cuvintele specifice sistemului de clasificare a organismelor se păstrează doar primele trei litere, scrise cu litere mici, și urmate de punct, ca în exemplu.\n\nExemplu: pentru textul `FAMIL. PHASIANIDAE GEN. MELEAGRIS SP. GALLOPAVO` sau pentru textul `FAM. PHASIANIDAE G. MELEAGRIS SPECI. GALLOPAVO` se obține `fam. PHASIANIDAE gen. MELEAGRIS spe. GALLOPAVO`."
+  },
+  "III.3": {
+   "statement": "Pentru a studia un metal, s-a urmărit comportamentul său într-o succesiune de pași, la fiecare pas metalul fiind supus unei anumite temperaturi. Pașii sunt numerotați cu valori naturale consecutive, începând de la 1. Un pas se numește reprezentativ dacă la niciunul dintre pașii anteriori nu este utilizată o temperatură strict mai mare decât la acest pas. Dacă există o secvență de pași consecutivi la care se utilizează aceeași temperatură, se consideră reprezentativ doar primul pas din secvență.\n\nFișierul `bac.txt` conține cel mult 10^6 numere naturale din intervalul [0,10^4], separate prin câte un spațiu, reprezentând temperaturile la care este supus metalul, în ordinea pașilor corespunzători. Se cere să se afișeze pe ecran, separați prin câte un spațiu, pașii reprezentativi pentru datele din fișier. Proiectați un algoritm eficient din punctul de vedere al timpului de executare și al spațiului de memorie utilizat.\n\nExemplu: dacă fișierul conține numerele `7 4 9 10 10 10 3 9 2 10 10 8 2 30` se afișează pe ecran `1 3 4 10 14`.\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

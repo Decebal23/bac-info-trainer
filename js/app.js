@@ -347,6 +347,8 @@
       el.textContent = (from + (to - from) * e).toFixed(dec);
       if (k < 1) requestAnimationFrame(step);
     })(t0);
+    // rAF pauses in background tabs: make sure the final value always lands
+    setTimeout(() => { el.textContent = to.toFixed(dec); }, ms + 150);
   }
   function ring(pct, color, size = 78, stroke = 8, label = "") {
     const r = (size - stroke) / 2, C = 2 * Math.PI * r;
@@ -656,10 +658,11 @@
       <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ review</span>' : ""}${!it ? '<span class="pill">new</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
       <div class="qcard" id="qc" style="border-top:4px solid ${CATBY[q.category].color}">
         <div class="qtitle md">${MD.inline(q.title)}</div>
+        ${q.statement ? `<div class="md stmt" lang="ro">${MD.render(q.statement)}</div>${q.asked && !q.thin ? `<details class="skillhint"><summary>English summary</summary><div class="small muted md" style="margin-top:4px">${MD.render(q.asked)}</div></details>` : ""}` : `
         ${q.thin ? "" : `<div class="md">${MD.render(q.asked)}</div>`}
         ${q.prompt ? `<div class="prompt md">${MD.inline(q.prompt)}</div>` : ""}
         ${q.thin && q.skill ? `<div class="prompt md">Task (summary): ${MD.inline(q.skill)}</div>` : ""}
-        ${q.partial ? `<div class="note">Statement summarised from the dissected solution; the full text is in the official PDF for ${esc(q.paper)}.</div>` : ""}
+        ${q.partial ? `<div class="note">Statement summarised from the dissected solution; the full text is in the official PDF for ${esc(q.paper)}.</div>` : ""}`}
         ${q.skill && !q.prompt && !q.thin && s.type !== "paper" ? `<details class="skillhint"><summary>Hint: what it tests</summary><div class="small muted" style="margin-top:4px">${MD.inline(q.skill)}</div></details>` : ""}
         ${q.kind === "mcq" ? `<div class="opts">${q.options.map((o) => `<button class="opt" data-l="${o.letter.toUpperCase()}"><span class="l">${o.letter.toUpperCase()}</span><span class="md grow">${MD.inline(o.text)}</span></button>`).join("")}</div>` : ""}
         <div id="rev"></div>
@@ -680,6 +683,21 @@
         reveal(v, q);
         submit(v, ok ? 1 : 0, b);
       });
+    } else if (q.kind === "typed") {
+      $("#dock", v).innerHTML = `<div class="hint">Type your answer (exactly what the barem expects), then check.</div><form class="typed" id="tf" autocomplete="off"><input id="ta" class="tin" inputmode="text" placeholder="Your answer" autocapitalize="off" spellcheck="false"><button class="btn primary" type="submit">Check</button></form><button class="btn ghost block tiny" id="show" type="button" style="margin-top:6px">I don't know, show me</button>`;
+      const inp = $("#ta", v); setTimeout(() => inp.focus({ preventScroll: true }), 60);
+      $("#show", v).onclick = () => showGrades(v, q);
+      $("#tf", v).onsubmit = (e) => {
+        e.preventDefault();
+        if (s.revealed || !inp.value.trim()) return;
+        const squash = (x) => normAns(x).replace(/[\s,;.*()\[\]{}]+/g, ""); const ok = q.typed.some((a) => normAns(a) === normAns(inp.value) || squash(a) === squash(inp.value));
+        inp.blur();
+        if (ok) { inp.classList.add("right"); reveal(v, q); submit(v, 1, inp); }
+        else {
+          inp.classList.add("wrong");
+          showGrades(v, q, `Not an exact match for <b>${esc(q.typed[0])}</b>. If yours means the same (format only), grade it yourself.`);
+        }
+      };
     } else {
       $("#dock", v).innerHTML = `<div class="hint">${q.kind === "mcq-open" ? "Work it out (the answer is one of the options A–D in the official paper), then check." : "Solve it on paper or in your head first. Be as strict as the barem."}</div><button class="btn primary block" id="show">Show answer <span class="kbd tiny" style="opacity:.7">space</span></button>`;
       $("#show", v).onclick = () => showGrades(v, q);
@@ -691,9 +709,10 @@
       (q.trap && q.trap !== "-" ? `<div class="trap-box"><div class="h">⚠️ Key idea / trap</div><div class="md">${MD.render(q.trap)}</div></div>` : "") +
       (q.study ? `<div class="note">Study: ${esc(q.study)}</div>` : "") + `</div>`;
   }
-  function showGrades(v, q) {
+  function normAns(x) { return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[`"'„”]/g, "").replace(/[,;]+/g, " ").replace(/\s+/g, " ").trim(); }
+  function showGrades(v, q, msg) {
     reveal(v, q);
-    $("#dock", v).innerHTML = `<div class="hint">How did you do? Be honest — misses come back for review, and that is how you get to a 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Missed <span class="kbd tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Partly <span class="kbd tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Got it <span class="kbd tiny" style="opacity:.6">3</span></button></div>`;
+    $("#dock", v).innerHTML = `${msg ? `<div class="hint">${msg}</div>` : ""}<div class="hint">How did you do? Be honest — misses come back for review, and that is how you get to a 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Missed <span class="kbd tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Partly <span class="kbd tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Got it <span class="kbd tiny" style="opacity:.6">3</span></button></div>`;
     $$("[data-r]", v).forEach((b) => b.onclick = () => submit(v, +b.dataset.r, b));
     setTimeout(() => $("#rev", v).scrollIntoView({ behavior: "smooth", block: "start" }), 50);
   }
@@ -740,7 +759,7 @@
     nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Finish" : "Continue") + ' <span class="kbd tiny" style="opacity:.7">enter</span>';
     nb.onclick = () => { s.auto && clearTimeout(s.auto); next(); };
     dock.appendChild(nb);
-    if (!q_isMcq(id)) {
+    if (!q_isMcq(id) && !(BYID[id].kind === "typed" && r === 1)) {
       // self-graded: the answer was already read, so move on by itself (after any celebration modal)
       const idx = s.idx;
       const go = () => { if (SES !== s || s.idx !== idx) return; if ($(".overlay")) { s.auto = setTimeout(go, 300); return; } next(); };

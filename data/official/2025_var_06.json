@@ -1,0 +1,148 @@
+{
+ "paper": "2025 var 06",
+ "items": {
+  "I.1": {
+   "statement": "Variabilele m, n, p, q și x sunt de tip întreg, iar m<p<q<n. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila x aparține intervalului [m,n], dar NU și intervalului (p,q).",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`x<=m || x>=p && x<=q || x>=n`"
+    },
+    {
+     "letter": "b",
+     "text": "`x<=m && x>=p || x<=q && x>=n`"
+    },
+    {
+     "letter": "c",
+     "text": "`x>=m || x<=p && x>=q || x<=n`"
+    },
+    {
+     "letter": "d",
+     "text": "`x>=m && x<=p || x>=q && x<=n`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul f este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nvoid f(int n)\n{ cout<<n<<' ';       // sau printf(\"%d \",n);\n  if(n%10!=0)\n  { cout<<n<<' ';     // sau printf(\"%d \",n);\n    f(n/10);\n  }\n  else if(n!=0)\n  { f(n/10);\n    cout<<n<<' ';     // sau printf(\"%d \",n);\n  }\n}\n```\n\nApel: `f(2050);`",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`2050 205 20 2 0`"
+    },
+    {
+     "letter": "b",
+     "text": "`2050 205 20 2 0 20 2050`"
+    },
+    {
+     "letter": "c",
+     "text": "`2050 205 205 20 2 2 0 20 2050`"
+    },
+    {
+     "letter": "d",
+     "text": "`2050 2050 205 205 20 20 2 2 0`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Utilizând metoda backtracking se generează toate tipurile de propoziții formate din patru unități sintactice (părți ale propoziției): un subiect, un predicat, un atribut și un complement, astfel încât atributul să fie plasat imediat înainte ori imediat după subiect. Două propoziții diferă prin ordinea unităților sale sintactice. Primele patru soluții generate sunt, în această ordine: (subiect, atribut, predicat, complement), (subiect, atribut, complement, predicat), (predicat, subiect, atribut, complement), (predicat, atribut, subiect, complement). Indicați ultima soluție generată.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "(complement, atribut, subiect, predicat)"
+    },
+    {
+     "letter": "b",
+     "text": "(complement, atribut, predicat, subiect)"
+    },
+    {
+     "letter": "c",
+     "text": "(complement, subiect, atribut, predicat)"
+    },
+    {
+     "letter": "d",
+     "text": "(complement, predicat, subiect, atribut)"
+    }
+   ],
+   "correct": "a"
+  },
+  "I.4": {
+   "statement": "Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați o expresie C/C++ prin care poate fi accesat un element aflat pe diagonala principală a tabloului.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`m[1,16]`"
+    },
+    {
+     "letter": "b",
+     "text": "`m[16][16]`"
+    },
+    {
+     "letter": "c",
+     "text": "`m(16,16)`"
+    },
+    {
+     "letter": "d",
+     "text": "`m(16)(1)`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "Un graf neorientat are 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate din acest graf, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "6"
+    },
+    {
+     "letter": "b",
+     "text": "8"
+    },
+    {
+     "letter": "c",
+     "text": "10"
+    },
+    {
+     "letter": "d",
+     "text": "12"
+    }
+   ],
+   "correct": "c"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\npentru i←n,m,-1 execută\n  x←i\n  c←x%10\n  repetă\n    x←[x/10]\n  până când x%10≠c\n  dacă x=0 atunci\n    scrie i,' '\n```\n\nScrieți numerele afișate dacă se citesc, în această ordine, numerele 75 și 90.",
+   "typed_answer": "88 77"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\npentru i←n,m,-1 execută\n  x←i\n  c←x%10\n  repetă\n    x←[x/10]\n  până când x%10≠c\n  dacă x=0 atunci\n    scrie i,' '\n```\n\nDacă pentru variabila m se citește valoarea 2025, scrieți două numere distincte care pot fi citite pentru variabila n, astfel încât, pentru fiecare dintre acestea, în urma executării algoritmului, să se afișeze o singură valoare."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\npentru i←n,m,-1 execută\n  x←i\n  c←x%10\n  repetă\n    x←[x/10]\n  până când x%10≠c\n  dacă x=0 atunci\n    scrie i,' '\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește m,n\n  (numere naturale nenule, m≤n)\npentru i←n,m,-1 execută\n  x←i\n  c←x%10\n  repetă\n    x←[x/10]\n  până când x%10≠c\n  dacă x=0 atunci\n    scrie i,' '\n```\n\nScrieți în pseudocod un algoritm echivalent cu cel dat, înlocuind structura `pentru…execută` cu o structură repetitivă de tip `cât timp…execută`."
+  },
+  "II.2": {
+   "statement": "Un arbore cu 8 noduri, numerotate de la 1 la 8, este reprezentat prin vectorul de „tați” (3, 0, 2, 5, 2, 5, 1, 5). Enumerați două noduri ale arborelui care pot fi alese drept rădăcină (cu excepția rădăcinii curente), astfel încât nodul 4 să aibă aceiași „frați” ca în reprezentarea dată.",
+   "accepted": [
+    "1",
+    "3",
+    "7"
+   ]
+  },
+  "II.3": {
+   "statement": "În declarările alăturate variabila d memorează în câmpurile A și B coordonatele, în sistemul de coordonate xOy, ale vârfurilor din stânga-sus, respectiv din dreapta-jos ale unui dreptunghi cu laturile paralele cu axele sistemului de coordonate. Scrieți o secvență de instrucțiuni C/C++ în urma executării căreia se afișează pe ecran mesajul `DA`, dacă figura corespunzătoare variabilei d este pătrat sau mesajul `NU` în caz contrar.\n\n```cpp\nstruct punct\n       { int x,y;\n       };\nstruct figura\n       { punct A, B;\n       } d;\n```"
+  },
+  "III.1": {
+   "statement": "Subprogramul `diviz` are un singur parametru, `n`, prin care primește un număr natural (n∈[1,10^9]). Subprogramul returnează cel mai mare divizor al lui n care este pătrat perfect. Scrieți definiția completă a subprogramului C/C++.\n\nExemplu: pentru n=72 subprogramul returnează 36, pentru n=16 subprogramul returnează 16, iar pentru n=15 subprogramul returnează 1."
+  },
+  "III.2": {
+   "statement": "Într-un text de cel mult 100 de caractere cuvintele sunt formate doar din litere mici ale alfabetului englez și sunt separate prin unul sau mai multe spații. Textul are cel puțin două cuvinte.\n\nScrieți un program C/C++ care citește de la tastatură un text de tipul precizat mai sus și îl transformă în memorie prin eliminarea sau inserarea unor spații și a unor cratime (simbolul `-`), astfel încât între oricare două cuvinte consecutive în text să fie câte o cratimă, încadrată la stânga și la dreapta de câte un spațiu, ca în exemplu. Programul afișează pe ecran textul obținut.\n\nExemplu: pentru textul `anul     acesta devin         student` se obține `anul - acesta - devin - student`"
+  },
+  "III.3": {
+   "statement": "Fișierul text `bac.txt` conține un șir de cel mult 10^6 triplete de numere naturale din intervalul [1,10^2], numerele din fiecare triplet reprezentând lungimile laturilor câte unui triunghi. Fiecare triplet se află pe câte o linie a fișierului, iar numerele care îl compun sunt separate prin câte un spațiu.\n\nÎntr-un triunghi dreptunghic pătratul lungimii ipotenuzei este egal cu suma pătratelor lungimilor celor două catete.\n\nSe cere să se afișeze pe ecran numărul maxim de triunghiuri dreptunghice din fișier care au aceeași lungime a ipotenuzei. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul conține numerele de mai jos, pe ecran se afișează `3` (sunt trei triunghiuri de tipul cerut cu ipotenuza 25: două au catetele 7, respectiv 24, și unul are catetele 15, respectiv 20).\n\n```text\n6 10 6\n7 24 25\n7 25 24\n25 14 13\n8 6 10\n15 20 25\n4 5 3\n```\n\na. Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb. Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}

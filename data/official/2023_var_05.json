@@ -1,0 +1,144 @@
+{
+ "paper": "2023 var 05",
+ "items": {
+  "I.1": {
+   "statement": "Indicați expresia C/C++ care are cea mai mare valoare, comparativ cu celelalte trei expresii.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`20*23/(2*2)`"
+    },
+    {
+     "letter": "b",
+     "text": "`20/2*23/2`"
+    },
+    {
+     "letter": "c",
+     "text": "`(20*23)/2`"
+    },
+    {
+     "letter": "d",
+     "text": "`(20*23)/2*2`"
+    }
+   ],
+   "correct": "d"
+  },
+  "I.2": {
+   "statement": "Subprogramul `f` este definit alăturat. Indicați ce se afișează în urma apelului de mai jos.\n\n```cpp\nf(23);\n```\n\n```cpp\nvoid f (int n)\n{ if(n!=0) f(n/2);\n  cout<<n%2;     // varianta C: printf(\"%d\",n%2);\n}\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`100111`"
+    },
+    {
+     "letter": "b",
+     "text": "`111010`"
+    },
+    {
+     "letter": "c",
+     "text": "`010111`"
+    },
+    {
+     "letter": "d",
+     "text": "`01251123`"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.3": {
+   "statement": "Variabila `k` este de tip întreg, iar variabila `s` permite memorarea unui șir de maximum 50 de caractere. Indicați valoarea variabilei `k` în urma executării secvenței alăturate.\n\n```cpp\nstrcpy(s,\"bac2023\");\ns[s[2]-'a']='\\0';\nk=strlen(s);\n```",
+   "options": [
+    {
+     "letter": "a",
+     "text": "7"
+    },
+    {
+     "letter": "b",
+     "text": "6"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "1"
+    }
+   ],
+   "correct": "c"
+  },
+  "I.4": {
+   "statement": "Indicați un vector de „tați” corespunzător unui arbore cu 7 noduri, în care cel puțin unul dintre noduri are trei ascendenți.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "`0,1,2,1,1,1,2`"
+    },
+    {
+     "letter": "b",
+     "text": "`3,0,2,1,3,2,1`"
+    },
+    {
+     "letter": "c",
+     "text": "`4,3,0,3,4,4,3`"
+    },
+    {
+     "letter": "d",
+     "text": "`5,4,3,0,2,3,4`"
+    }
+   ],
+   "correct": "b"
+  },
+  "I.5": {
+   "statement": "O companie de colectare a fructelor are 6 depozite, numerotate de la 1 la 6: depozitele 1, 3 și 5 conțin mere, depozitele 2 și 4 conțin pere, iar depozitul 6 conține piersici. Compania a construit 4 benzi de transport unidirecțional: de la depozitul 1 la depozitul 5, de la depozitul 5 la depozitul 2, de la depozitul 5 la depozitul 4 și de la depozitul 6 la depozitul 1. Dacă depozitele reprezintă vârfurile unui graf orientat, iar benzile de transport reprezintă arcele acestuia, indicați numărul minim de benzi de transport care pot fi adăugate, astfel încât graful obținut să aibă trei componente tare conexe, fiecare dintre acestea având vârfuri care corespund depozitelor cu același tip de fructe.",
+   "options": [
+    {
+     "letter": "a",
+     "text": "4"
+    },
+    {
+     "letter": "b",
+     "text": "3"
+    },
+    {
+     "letter": "c",
+     "text": "2"
+    },
+    {
+     "letter": "d",
+     "text": "1"
+    }
+   ],
+   "correct": "a"
+  },
+  "II.1a": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np←1; m←-1\ncât timp p≤x execută\n  c←[x/p]%10\n  dacă c>m atunci\n    m←c; p←p*10\n  altfel\n    x←[x/(p*10)]*p+x%p\ndacă m≥0 atunci scrie x\n  altfel scrie \"nul\"\n```\n\nScrieți valoarea afișată dacă se citește numărul 6907512.",
+   "typed_answer": "9752"
+  },
+  "II.1b": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np←1; m←-1\ncât timp p≤x execută\n  c←[x/p]%10\n  dacă c>m atunci\n    m←c; p←p*10\n  altfel\n    x←[x/(p*10)]*p+x%p\ndacă m≥0 atunci scrie x\n  altfel scrie \"nul\"\n```\n\nScrieți două valori distincte din intervalul [100,999] care pot fi citite astfel încât, în urma executării algoritmului, pentru fiecare dintre acestea, să se afișeze o valoare identică cu cea citită."
+  },
+  "II.1c": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np←1; m←-1\ncât timp p≤x execută\n  c←[x/p]%10\n  dacă c>m atunci\n    m←c; p←p*10\n  altfel\n    x←[x/(p*10)]*p+x%p\ndacă m≥0 atunci scrie x\n  altfel scrie \"nul\"\n```\n\nScrieți programul C/C++ corespunzător algoritmului dat."
+  },
+  "II.1d": {
+   "statement": "Algoritmul alăturat este reprezentat în pseudocod. S-a notat cu a%b restul împărțirii numărului natural a la numărul natural nenul b, și cu [c] partea întreagă a numărului real c.\n\n```text\ncitește x (număr natural)\np←1; m←-1\ncât timp p≤x execută\n  c←[x/p]%10\n  dacă c>m atunci\n    m←c; p←p*10\n  altfel\n    x←[x/(p*10)]*p+x%p\ndacă m≥0 atunci scrie x\n  altfel scrie \"nul\"\n```\n\nScrieți în pseudocod un algoritm, echivalent cu cel dat, înlocuind structura `cât timp...execută` cu o structură repetitivă cu test final."
+  },
+  "II.2": {
+   "statement": "Utilizând metoda backtracking, se generează toate amestecurile de apă provenită din surse distincte din mulțimea { lac, mare, ocean, ploaie, râu }, astfel încât o sursă să fie de apă sărată și una sau două surse să fie de apă dulce. Marea și oceanul sunt surse de apă sărată, iar lacul, ploaia și râul sunt surse de apă dulce. Două amestecuri sunt distincte dacă diferă prin cel puțin o sursă a apei. Primele patru soluții obținute sunt, în această ordine: (lac, mare), (lac, mare, ploaie), (lac, mare, râu) și (lac, ocean). Scrieți soluția generată imediat înainte și soluția generată imediat după (ocean, ploaie).",
+   "typed_answer": "(mare, râu); (ocean, ploaie, râu)"
+  },
+  "II.3": {
+   "statement": "Variabila `f` memorează, pentru fiecare dintre cele 10 soiuri de lalele care se vând într-o florărie, caracteristicile acestora: denumirea (șir de maximum 20 de caractere) și stocul, exprimat prin numărul de fire și prețul unui fir, în lei (numere naturale). Știind că expresiile de mai jos au ca valori denumirea primului soi de lalele, respectiv suma, în lei, necesară pentru a cumpăra toate lalelele din acest soi, scrieți în limbajul C/C++ definiția unei structuri cu eticheta `lalea`, care să permită memorarea informațiilor menționate pentru un soi de lalea, și declarați corespunzător variabila `f`.\n\n```cpp\nf[0].denumire\nf[0].stoc.nrFire*f[0].stoc.pretFir\n```"
+  },
+  "III.1": {
+   "statement": "Un număr natural nenul, n, se numește număr abundent dacă S(n)/n>S(k)/k, pentru orice număr natural nenul k (k≤n-1), unde s-a notat cu S(i) suma divizorilor pozitivi ai numărului natural nenul i.\n\nSubprogramul `abundent` are un singur parametru, `n`, prin care primește un număr natural (n∈[2,10^6]). Subprogramul returnează valoarea 1, dacă n este un număr abundent, sau valoarea 0, în caz contrar. Scrieți definiția completă a subprogramului.\n\nExemplu: pentru n=6, subprogramul returnează valoarea 1 (S(6)/6=2, iar cel mai mare raport obținut pentru valori strict mai mici decât 6 este S(4)/4=1.75), iar pentru n=7 sau n=8, subprogramul returnează valoarea 0 (S(7)/7=1.14, S(8)/8=1.87)."
+  },
+  "III.2": {
+   "statement": "Pentru a identifica punctele în care se concentrează apa în albia unui râu în cazul secetei, se determină talvegul acesteia – linia care unește punctele cele mai adânci ale albiei. În acest scop s-au stabilit `ns` secțiuni transversale pe cursul apei, numerotate începând de la 1, și în cadrul fiecărei secțiuni s-a măsurat adâncimea apei în `np` puncte, numerotate începând de la 1. Din fiecare secțiune, în ordine, se include în talveg cel mai adânc punct al acesteia, iar dacă în secțiune sunt mai multe puncte aflate la aceeași adâncime, maximă, se va lua în considerare doar primul dintre ele, ca în exemplu.\n\nScrieți un program C/C++ care citește de la tastatură două numere naturale, `ns` și `np` (ns∈[1,10^3], np∈[1,50]), și cele ns∙np elemente ale unui tablou bidimensional, valori naturale din intervalul [0,10^2]. Fiecare linie a tabloului corespunde câte unei secțiuni, în ordinea numerotării acestora, iar valorile memorate pe linie reprezintă adâncimile celor np puncte stabilite pentru acea secțiune, în ordinea numerotării lor. Programul afișează pe ecran, pentru fiecare secțiune, o pereche formată din numărul de ordine al secțiunii și numărul de ordine al punctului său care s-a inclus în talveg. Numerele din fiecare pereche sunt afișate separate prin câte un caracter `:` (două puncte), iar fiecare pereche este urmată de un spațiu.\n\nExemplu: pentru ns=6, np=4 și tabloul de mai jos, se afișează pe ecran valorile: `1:3 2:2 3:2 4:2 5:4 6:3`\n\n```text\n2 4 5 3\n2 6 6 3\n1 5 2 5\n1 3 3 3\n3 4 3 5\n0 1 2 1\n```"
+  },
+  "III.3": {
+   "statement": "Un număr natural x este numit prefix al unui număr natural y dacă se obține din acesta prin eliminarea a cel puțin unei cifre de la dreapta sa, și este numit sufix al lui y dacă se obține din acesta prin eliminarea a cel puțin unei cifre de la stânga sa.\n\nExemplu: 15 este prefix pentru 154 sau 1521, este sufix pentru 3415 sau 5115, dar nu este nici prefix, nici sufix pentru 15.\n\nFișierul `bac.txt` conține maximum 10^6 numere naturale din intervalul [10,10^4), separate prin câte un spațiu. Se cere să se afișeze pe ecran numărul valorilor de două cifre care apar de același număr de ori ca sufix, respectiv ca prefix al numerelor din șirul aflat în fișier. Proiectați un algoritm eficient din punctul de vedere al timpului de executare.\n\nExemplu: dacă fișierul are conținutul `342 1684 2134 5434 111 98 98 3405 3412 7016 8634 1010 102 310` se afișează pe ecran: `4` (pentru valorile 10, 11, 16, 34).\n\na) Descrieți în limbaj natural algoritmul proiectat, justificând eficiența acestuia.\n\nb) Scrieți programul C/C++ corespunzător algoritmului proiectat."
+  }
+ }
+}
