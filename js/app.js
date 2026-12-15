@@ -85,6 +85,15 @@
     for (const c of CATS) { const st = catStats(c.id); w += c.weight; s += c.weight * st.est; }
     return Math.max(1, Math.min(10, 1 + 9 * (w ? s / w : 0)));
   }
+  function levers() {
+    const W = CATS.reduce((a, c) => a + c.weight, 0);
+    return CATS.map((c) => { const st = catStats(c.id); return { c, gain: 9 * c.weight * Math.max(0, 0.95 - st.est) / W }; }).sort((a, b) => b.gain - a.gain);
+  }
+  function tomorrowPreview() {
+    const t = TODAY();
+    const n = Object.values(S.items).filter((it) => it.d <= t + 1 && it.b < 6).length;
+    return n;
+  }
   function masterySnapshot() { const o = {}; for (const c of CATS) o[c.id] = catStats(c.id).mastery; return o; }
   function correctToMaster(c) {
     const hist = (S.cat[c] || []).slice();
@@ -554,11 +563,12 @@
         ${Math.abs(delta) >= 0.01 ? `<div class="delta ${delta < 0 ? "neg" : ""}" style="margin-bottom:10px">${delta > 0 ? "▲" : "▼"} ${Math.abs(delta).toFixed(2)} this week</div>` : ""}</div>
         <div class="ladder">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((k) => `<i class="${g >= k ? "on" : ""}"></i>`).join("")}</div>
         <div class="ladder-l"><span>1</span><span>5</span><span>10</span></div>
-        <div class="tiny muted" style="margin-top:8px">From your accuracy in each category, weighted by its real share of the 2027 paper.</div>
+        ${(() => { const L = levers()[0]; return L && L.gain > 0.05 ? `<button class="near" style="width:100%;margin-top:12px;text-align:left" data-go="#/skill/${L.c.id}"><span class="ic">🎯</span><span class="grow">Biggest lever: <b>${esc(L.c.name)}</b>, worth up to <b style="color:var(--volt)">+${L.gain.toFixed(2)}</b> on your grade</span><span>›</span></button>` : ""; })()}
+        <div class="tiny muted" style="margin-top:8px">From your accuracy in each category, weighted by its real share of the exam's points.</div>
       </div>
       <div class="card row">
         <div class="goalring">${ring(d.a / goal, "var(--volt)", 74, 8, `<span class="num">${d.a}/${goal}</span>`)}</div>
-        <div class="grow"><b>${d.a >= goal ? "Daily goal done ✓" : "Today's goal"}</b><div class="small muted">${d.a >= goal ? `+${d.xp} XP today. Anything more is a bonus.` : `${goal - d.a} to go · ${d.xp} XP today`}</div>
+        <div class="grow"><b>${d.a >= goal ? "Daily goal done ✓" : "Today's goal"}</b><div class="small muted">${d.a >= goal ? `+${d.xp} XP today. Tomorrow: ${tomorrowPreview()} review${tomorrowPreview() === 1 ? "" : "s"}, a new challenge, streak → ${streakNow() + 1}.` : `${goal - d.a} to go · ${d.xp} XP today`}</div>
         <div class="small" style="margin-top:4px">${sn ? `🔥 <b>${sn}-day streak</b>` : `Start a streak today`}${S.streak.freezes ? ` · 🧊 ${S.streak.freezes} freeze${S.streak.freezes > 1 ? "s" : ""}` : ""}</div></div>
       </div>
       <button class="cta-big" id="qr"><span class="ic">⚡</span><span class="grow"><b>Quick round</b><span>10 questions · ~5 min · your weakest topics${due ? ` + ${Math.min(4, due)} reviews` : ""}</span></span><span style="font-size:24px">›</span></button>
@@ -639,9 +649,9 @@
     const it = S.items[id];
     const isDue = it && it.d <= TODAY() && it.b < 6;
     const labels = { quick: "Quick round", practice: "Practice", review: "Review", challenge: "Daily challenge", paper: s.paper, placement: "Placement", mistakes: "Mistakes" };
-    v.innerHTML = `<div class="qtop"><button class="x" id="quit" aria-label="Quit">✕</button><div class="qprog"><i style="width:${pct}%"></i></div><span class="combo ${s.combo >= 3 ? "" : "off"}" id="combo">🔥${s.combo >= 3 ? "×" + (s.combo >= 6 ? 2 : 1.5) : s.combo}</span><span class="tiny muted num">${s.idx + 1}/${s.queue.length}</span></div>
+    v.innerHTML = `<div class="qtop"><button class="x" id="quit" aria-label="Quit">✕</button><div class="qprog"><i style="width:${pct}%"></i></div><span class="chip" style="color:var(--volt);padding:4px 8px;font-size:13px">+<span id="sxp" class="num">${s.xp}</span></span><span class="combo ${s.combo >= 3 ? "" : "off"}" id="combo">🔥${s.combo >= 3 ? "×" + (s.combo >= 6 ? 2 : 1.5) : s.combo}</span><span class="tiny muted num">${s.idx + 1}/${s.queue.length}</span></div>
       <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ review</span>' : ""}${!it ? '<span class="pill">new</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
-      <div class="qcard" id="qc">
+      <div class="qcard" id="qc" style="border-top:4px solid ${CATBY[q.category].color}">
         <div class="qtitle md">${MD.inline(q.title)}</div>
         <div class="md">${MD.render(q.asked)}</div>
         ${q.prompt ? `<div class="prompt md">${MD.inline(q.prompt)}</div>` : ""}
@@ -694,6 +704,7 @@
     qc.classList.add(r === 1 ? "right" : r === 0.5 ? "partly" : "wrong");
     const rect = srcEl ? srcEl.getBoundingClientRect() : null;
     floatXP(res.xp, rect ? rect.left + rect.width / 2 : undefined, rect ? rect.top : undefined);
+    const sx = $("#sxp", v); if (sx) { countUp(sx, s.xp - res.xp - (res.chest || 0), s.xp, 700); sx.parentElement.classList.add("pop"); }
     if (r === 1) { (s.combo >= 3 ? SFX.combo : SFX.right)(); buzz(18); } else if (r === 0.5) { SFX.partly(); buzz(10); } else { SFX.wrong(); buzz([40, 50, 40]); }
     const cb = $("#combo", v);
     cb.className = "combo " + (s.combo >= 3 ? "pop" : "off");
@@ -757,6 +768,7 @@
       <div class="row between small" style="margin-top:10px"><span class="muted">Predicted grade</span><b class="num">${s.gradeBefore.toFixed(2)} → ${gNow.toFixed(2)}</b></div></div>
       ${newB.length ? `<div class="card"><div class="upper">New badges</div><div class="badges" style="margin-top:8px">${newB.map((b) => `<div class="badge got"><div class="e">${b.e}</div><b>${b.n}</b><span>${b.d}</span></div>`).join("")}</div></div>` : ""}
       ${s.results.some((r) => r.r < 1) ? `<p class="small muted">${s.results.filter((r) => r.r < 1).length} item(s) went to your review queue: missed ones come back later today, partly-right ones tomorrow.</p>` : ""}
+      <div class="near" style="text-align:left"><span class="ic">📅</span><span>${todayRec().a >= S.settings.goal ? `Goal done today${streakNow() ? ` · 🔥 ${streakNow()}` : ""}. Tomorrow: <b>${tomorrowPreview()} reviews</b> + a fresh 2× challenge.` : `<b>${S.settings.goal - todayRec().a} more</b> today to hit your goal${streakNow() ? " and keep the 🔥 " + streakNow() : " and start a streak"}.`}</span></div>
       </div>
       <div class="dock"><div class="grades" style="grid-template-columns:1fr 1.6fr"><button class="btn" id="home">Home</button><button class="btn volt" id="again">${isPaper ? "Review mistakes" : "⚡ One more round"}</button></div></div>`;
     countUp($("#sx", v), 0, s.xp, 1000);
@@ -928,6 +940,7 @@
   routes.onboard = (v) => {
     if (onbStep === 0) {
       v.innerHTML = `<div class="onb"><img class="logo" src="icons/icon.svg" alt=""><h1>Train for a <em>10</em>.</h1><p class="muted" style="font-size:18px;margin:0">Bac Informatică, mate-info C++. Every item from <b>${PAPERS.length} official papers</b> (2010–2027), ${Q.length.toLocaleString("en")} questions, with the barem's traps.</p>
+        <div class="stat3" style="margin:0"><div><b class="num">${PAPERS.length}</b><span>official papers</span></div><div><b class="num">${Q.length.toLocaleString("en")}</b><span>dissected items</span></div><div><b class="num">13</b><span>skills to master</span></div></div>
         <div class="near"><span class="ic">⚡</span><span>Short rounds, XP, streaks — and a <b>predicted bac grade</b> that only goes up when you actually get better.</span></div>
         <button class="btn primary block" id="n1" style="min-height:58px;font-size:18px">Let's go</button><button class="btn ghost small" id="imp0">I have a progress file</button><input type="file" id="impf" accept=".json" hidden></div>`;
       $("#n1", v).onclick = () => { onbStep = 1; render(); };
