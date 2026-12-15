@@ -689,13 +689,13 @@
         submit(v, ok ? 1 : 0, b);
       });
     } else if (q.kind === "typed") {
-      $("#dock", v).innerHTML = `<div class="hint">Type your answer (exactly what the barem expects), then check.</div><form class="typed" id="tf" autocomplete="off"><input id="ta" class="tin" inputmode="text" placeholder="Your answer" autocapitalize="off" spellcheck="false"><button class="btn primary" type="submit">Check</button></form><button class="btn ghost block tiny" id="show" type="button" style="margin-top:6px">I don't know, show me</button>`;
+      $("#dock", v).innerHTML = `<div class="hint">Type your answer, then check. Several values? Separate them with commas.</div><form class="typed" id="tf" autocomplete="off"><input id="ta" class="tin" inputmode="text" placeholder="Your answer" autocapitalize="off" spellcheck="false"><button class="btn primary" type="submit">Check</button></form><button class="btn ghost block tiny" id="show" type="button" style="margin-top:6px">I don't know, show me</button>`;
       const inp = $("#ta", v); setTimeout(() => inp.focus({ preventScroll: true }), 60);
       $("#show", v).onclick = () => showGrades(v, q);
       $("#tf", v).onsubmit = (e) => {
         e.preventDefault();
         if (s.revealed || !inp.value.trim()) return;
-        const squash = (x) => normAns(x).replace(/[\s,;.*()\[\]{}]+/g, ""); const ok = q.typed.some((a) => normAns(a) === normAns(inp.value) || squash(a) === squash(inp.value));
+        const squash = (x) => normAns(x).replace(/[\s,;.*()\[\]{}]+/g, ""); const ok = q.typed.some((a) => normAns(a) === normAns(inp.value) || squash(a) === squash(inp.value)) || multiOk(q, inp.value);
         inp.blur();
         if (ok) { inp.classList.add("right"); reveal(v, q); submit(v, 1, inp); }
         else {
@@ -714,6 +714,15 @@
     $("#rev", v).innerHTML = `<div class="reveal">${q.statement ? `<div class="qtitle md" style="font-size:16px">${MD.inline(q.title)}</div>` : ""}<div class="ans-box"><div class="h">Answer${q.correct ? ` · ${q.correct}` : ""}</div><div class="md">${MD.render(q.answer)}</div></div>` +
       (q.trap && q.trap !== "-" ? `<div class="trap-box"><div class="h">⚠️ Key idea / trap</div><div class="md">${MD.render(q.trap)}</div></div>` : "") +
       (q.study ? `<div class="note">Study: ${esc(q.study)}</div>` : "") + `</div>`;
+  }
+  // "write three numbers that…": typed holds each valid value; accept enough distinct valid ones, comma- or space-separated
+  function multiOk(q, input) {
+    if (q.typed.length < 2) return false;
+    const valid = new Set(q.typed.map(normAns));
+    const parts = (/[,;]/.test(input) ? input.split(/[,;]+/) : input.split(/\s+/)).map(normAns).filter(Boolean);
+    const m = (q.statement || "").match(/\b(dou[aă]|doi|trei|patru|cinci)\s+(numere|seturi|valori|perechi|soluții)/i);
+    const need = m ? { doua: 2, două: 2, doi: 2, trei: 3, patru: 4, cinci: 5 }[m[1].toLowerCase()] : 1;
+    return parts.length >= need && new Set(parts).size === parts.length && parts.every((p) => valid.has(p));
   }
   function normAns(x) { return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[`"'„”]/g, "").replace(/[,;]+/g, " ").replace(/\s+/g, " ").trim(); }
   function showGrades(v, q, msg) {
