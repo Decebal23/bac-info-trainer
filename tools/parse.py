@@ -390,8 +390,8 @@ def parse_paper(path, cat_table):
                 partial = True
                 para = first_para(answer)
                 setup = re.split(r"→|⇒|\*\*|\s=\s", para, maxsplit=1)[0].strip().rstrip(",;:(")
-                if len(setup) >= 20 and not setup.startswith("```") and len(setup) < 400:
-                    asked = title + "\n\n" + setup + " …"
+                if subj != "III" and len(setup) >= 20 and not setup.startswith("```") and len(setup) < 400:
+                    asked = setup + " …"
             opts = extract_options(asked) if letter else None
             kind = "mcq" if (letter and opts) else ("mcq-open" if letter else "open")
             if kind == "mcq":

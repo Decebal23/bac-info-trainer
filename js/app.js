@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
-  const APP_VERSION = "1.0.0";
+  const APP_VERSION = "1.1.0";
   const KEY = "bacinfo.progress";
   const SCHEMA = 1;
 
@@ -79,7 +79,7 @@
     const v = Object.values(S.prior).filter((x) => x !== null && x !== undefined);
     return v.length ? v.reduce((a, b) => a + b, 0) / v.length : 0.35;
   }
-  function estimate(acc, e) { const conf = Math.min(1, e / 5); return conf * acc + (1 - conf) * placementBase() * 0.9; }
+  function estimate(acc, e) { const conf = Math.min(1, e / 10); return conf * acc + (1 - conf) * placementBase() * 0.9; }
   function predictedGrade() {
     let w = 0, s = 0;
     for (const c of CATS) { const st = catStats(c.id); w += c.weight; s += c.weight * st.est; }
@@ -89,6 +89,8 @@
     const W = CATS.reduce((a, c) => a + c.weight, 0);
     return CATS.map((c) => { const st = catStats(c.id); return { c, gain: 9 * c.weight * Math.max(0, 0.95 - st.est) / W }; }).sort((a, b) => b.gain - a.gain);
   }
+  const hoursLeft = () => { const n = new Date(); return Math.max(1, 24 - n.getHours()); };
+  const bossDaysLeft = () => 7 - ((TODAY() + 3) % 7);
   function tomorrowPreview() {
     const t = TODAY();
     const n = Object.values(S.items).filter((it) => it.d <= t + 1 && it.b < 6).length;
@@ -303,7 +305,7 @@
     document.body.appendChild(el);
     setTimeout(() => el.remove(), 1200);
   }
-  function confetti(power = 1) {
+  function confetti(power = 1, ox, oy) {
     const cv = document.createElement("canvas");
     cv.id = "confetti";
     document.body.appendChild(cv);
@@ -314,8 +316,8 @@
     const P = [];
     const N = Math.round(140 * power);
     for (let i = 0; i < N; i++) P.push({
-      x: innerWidth / 2 + (Math.random() - .5) * 80, y: innerHeight * 0.42,
-      vx: (Math.random() - .5) * 15, vy: -Math.random() * 15 - 5, r: Math.random() * 6 + 4,
+      x: (ox ?? innerWidth / 2) + (Math.random() - .5) * 40, y: oy ?? innerHeight * 0.42,
+      vx: (Math.random() - .5) * 15 * Math.max(.5, power), vy: -Math.random() * 15 * Math.max(.55, power) - 4, r: Math.random() * 6 + 4,
       c: cols[i % cols.length], a: Math.random() * 6, va: (Math.random() - .5) * .4, life: 0,
     });
     let f = 0;
@@ -326,7 +328,7 @@
         cx.save(); cx.translate(p.x, p.y); cx.rotate(p.a); cx.fillStyle = p.c;
         cx.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2); cx.restore();
       }
-      if (++f < 150) requestAnimationFrame(step); else cv.remove();
+      if (++f < (power < .5 ? 70 : 150)) requestAnimationFrame(step); else cv.remove();
     })();
   }
   function modal(html, onClose) {
@@ -561,6 +563,7 @@
         <div class="row between"><span class="upper">Predicted bac grade</span><span class="tiny muted">target 10</span></div>
         <div class="row" style="align-items:flex-end;gap:10px;margin-top:6px"><div class="grade num"><span id="hg">${g.toFixed(2)}</span><small> /10</small></div>
         ${Math.abs(delta) >= 0.01 ? `<div class="delta ${delta < 0 ? "neg" : ""}" style="margin-bottom:10px">${delta > 0 ? "▲" : "▼"} ${Math.abs(delta).toFixed(2)} this week</div>` : ""}</div>
+        ${(() => { const best = Math.max(0, ...Object.values(S.gradeHist)); return best > g + 0.005 ? `<div class="tiny muted">Personal best ${best.toFixed(2)}: win it back with a quick round.</div>` : best ? `<div class="tiny" style="color:var(--volt)">Personal best right now ✦</div>` : ""; })()}
         <div class="ladder">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((k) => `<i class="${g >= k ? "on" : ""}"></i>`).join("")}</div>
         <div class="ladder-l"><span>1</span><span>5</span><span>10</span></div>
         ${(() => { const L = levers()[0]; return L && L.gain > 0.05 ? `<button class="near" style="width:100%;margin-top:12px;text-align:left" data-go="#/skill/${L.c.id}"><span class="ic">🎯</span><span class="grow">Biggest lever: <b>${esc(L.c.name)}</b>, worth up to <b style="color:var(--volt)">+${L.gain.toFixed(2)}</b> on your grade</span><span>›</span></button>` : ""; })()}
@@ -574,8 +577,8 @@
       <button class="cta-big" id="qr"><span class="ic">⚡</span><span class="grow"><b>Quick round</b><span>10 questions · ~5 min · your weakest topics${due ? ` + ${Math.min(4, due)} reviews` : ""}</span></span><span style="font-size:24px">›</span></button>
       <div class="grid2" style="margin-top:12px">
         <button class="tile ${due ? "hot" : "done"}" id="rv"><span class="ic">♻️</span><span class="big num">${due}</span><b>Review due</b><span class="small muted">${due ? "Missed items are back. Bonus chests inside." : "All clear. Come back tomorrow."}</span></button>
-        <button class="tile ${chalDone ? "done" : ""}" id="ch">${chalDone ? "" : '<span class="tag">2× XP</span>'}<span class="ic">⚡</span><b>Daily challenge</b><span class="small muted">${chalDone ? (chalDone === 2 ? "Won today ✓" : "Done today. New one tomorrow.") : `One hard ${esc(CATBY[BYID[chalId].category].name)} item`}</span></button>
-        <button class="tile ${bossDone >= 8.5 ? "done" : ""}" id="bs">${bossDone >= 8.5 ? "" : '<span class="tag">+150 XP</span>'}<span class="ic">🐉</span><b>Weekly boss</b><span class="small muted">${bossDone ? `Best this week: ${bossDone.toFixed(2)}` : "Full paper: " + esc(boss)}</span></button>
+        <button class="tile ${chalDone ? "done" : ""}" id="ch">${chalDone ? "" : '<span class="tag">2× XP</span>'}<span class="ic">⚡</span><b>Daily challenge</b><span class="small muted">${chalDone ? (chalDone === 2 ? `Won today ✓ · next in ${hoursLeft()}h` : `Done · next in ${hoursLeft()}h`) : `One hard ${esc(CATBY[BYID[chalId].category].name)} item`}</span></button>
+        <button class="tile ${bossDone >= 8.5 ? "done" : ""}" id="bs">${bossDone >= 8.5 ? "" : '<span class="tag">+150 XP</span>'}<span class="ic">🐉</span><b>Weekly boss</b><span class="small muted">${bossDone ? `Best this week: ${bossDone.toFixed(2)}` : "Full paper: " + esc(boss)} · ${bossDaysLeft()}d left</span></button>
         <button class="tile" data-go="#/road"><span class="ic">🧭</span><b>Roadmap</b><span class="small muted">Stage ${roadmap().indexOf(stage) + 1}: ${esc(stage.n)}</span><div class="pbar"><i style="width:${Math.round(stage.prog * 100)}%"></i></div></button>
       </div>
       ${near.length ? `<h3 class="section-t">Within reach</h3>` + near.slice(0, 4).map(([i, t]) => `<div class="near"><span class="ic">${i}</span><span>${t}</span></div>`).join("") : ""}
@@ -653,7 +656,7 @@
       <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ review</span>' : ""}${!it ? '<span class="pill">new</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
       <div class="qcard" id="qc" style="border-top:4px solid ${CATBY[q.category].color}">
         <div class="qtitle md">${MD.inline(q.title)}</div>
-        <div class="md">${MD.render(q.asked)}</div>
+        ${q.thin ? "" : `<div class="md">${MD.render(q.asked)}</div>`}
         ${q.prompt ? `<div class="prompt md">${MD.inline(q.prompt)}</div>` : ""}
         ${q.thin && q.skill ? `<div class="prompt md">Task (summary): ${MD.inline(q.skill)}</div>` : ""}
         ${q.partial ? `<div class="note">Statement summarised from the dissected solution; the full text is in the official PDF for ${esc(q.paper)}.</div>` : ""}
@@ -678,7 +681,7 @@
         submit(v, ok ? 1 : 0, b);
       });
     } else {
-      $("#dock", v).innerHTML = `<div class="hint">${q.kind === "mcq-open" ? "Work it out (the answer is one of the options A–D in the official paper), then check." : "Solve it on paper or in your head first. Be as strict as the barem."}</div><button class="btn primary block" id="show">Show answer <span class="tiny" style="opacity:.7">space</span></button>`;
+      $("#dock", v).innerHTML = `<div class="hint">${q.kind === "mcq-open" ? "Work it out (the answer is one of the options A–D in the official paper), then check." : "Solve it on paper or in your head first. Be as strict as the barem."}</div><button class="btn primary block" id="show">Show answer <span class="kbd tiny" style="opacity:.7">space</span></button>`;
       $("#show", v).onclick = () => showGrades(v, q);
     }
   };
@@ -690,7 +693,7 @@
   }
   function showGrades(v, q) {
     reveal(v, q);
-    $("#dock", v).innerHTML = `<div class="hint">How did you do? Be honest — misses come back for review, and that is how you get to a 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Missed <span class="tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Partly <span class="tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Got it <span class="tiny" style="opacity:.6">3</span></button></div>`;
+    $("#dock", v).innerHTML = `<div class="hint">How did you do? Be honest — misses come back for review, and that is how you get to a 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Missed <span class="kbd tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Partly <span class="kbd tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Got it <span class="kbd tiny" style="opacity:.6">3</span></button></div>`;
     $$("[data-r]", v).forEach((b) => b.onclick = () => submit(v, +b.dataset.r, b));
     setTimeout(() => $("#rev", v).scrollIntoView({ behavior: "smooth", block: "start" }), 50);
   }
@@ -699,7 +702,10 @@
     if (s.locked) return;
     s.locked = true;
     const id = s.queue[s.idx];
+    const cat = BYID[id].category;
+    const mBefore = catStats(cat).mastery;
     const res = grade(id, r);
+    const mAfter = catStats(cat).mastery;
     const qc = $("#qc", v);
     qc.classList.add(r === 1 ? "right" : r === 0.5 ? "partly" : "wrong");
     const rect = srcEl ? srcEl.getBoundingClientRect() : null;
@@ -713,6 +719,7 @@
     if (res.parts.length && r === 1) {
       const p = document.createElement("div"); p.className = "tiny muted"; p.style.textAlign = "center"; p.textContent = res.parts.join(" · "); $("#dock", v).prepend(p);
     }
+    if (r === 1 && rect && (s.combo >= 3 || res.firstTry)) confetti(s.combo >= 6 ? 0.45 : 0.25, rect.left + rect.width / 2, rect.top);
     celebrate(res);
     maybeOfferSound();
     const next = () => { s.idx++; s.revealed = false; s.locked = false; if (s.idx >= s.queue.length) endSession(); else { render(); window.scrollTo(0, 0); } };
@@ -720,10 +727,17 @@
     const grades = dock.querySelector(".grades");
     if (grades) grades.remove();
     const hint = dock.querySelector(".hint"); if (hint) hint.remove();
+    const C = CATBY[cat];
+    const mb = document.createElement("div");
+    mb.className = "mbar";
+    mb.style.margin = "0 0 10px";
+    mb.innerHTML = `<div class="t"><span>${esc(C.name)} mastery</span><span class="num" style="color:${mAfter > mBefore ? "var(--ok)" : mAfter < mBefore ? "var(--bad)" : "var(--tx3)"}">${mBefore}% → ${mAfter}%${mAfter > mBefore ? " ▲" : mAfter < mBefore ? " ▼" : ""}</span></div><div class="b"><i class="gain" style="width:${Math.min(mBefore, mAfter)}%"></i><i style="width:${Math.min(mBefore, mAfter)}%;background:${C.color}"></i></div>`;
+    dock.appendChild(mb);
+    requestAnimationFrame(() => setTimeout(() => { const g = mb.querySelector(".gain"); if (g) g.style.width = mAfter + "%"; }, 60));
     const nb = document.createElement("button");
     nb.className = "btn " + (r === 1 ? "ok" : "primary") + " block";
     nb.id = "next";
-    nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Finish" : "Continue") + ' <span class="tiny" style="opacity:.7">enter</span>';
+    nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Finish" : "Continue") + ' <span class="kbd tiny" style="opacity:.7">enter</span>';
     nb.onclick = () => { s.auto && clearTimeout(s.auto); next(); };
     dock.appendChild(nb);
     if (!q_isMcq(id)) {

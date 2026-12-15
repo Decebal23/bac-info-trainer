@@ -287,7 +287,7 @@ label.fld input, label.fld select { width: 100%; margin-top: 4px; padding: 10px 
 .tog.on::after { transform: translateX(20px); }
 
 /* onboarding */
-.onb { min-height: 92dvh; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 20px 4px; }
+.onb { position: relative; min-height: 92dvh; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 20px 4px; }
 .onb .logo { width: 96px; height: 96px; animation: logoIn 1s cubic-bezier(.2,1.4,.4,1); }
 @keyframes logoIn { from { transform: rotate(-120deg) scale(.4); opacity: 0; } }
 .chip.pop { animation: pop .45s; }
@@ -312,3 +312,7 @@ label.fld input, label.fld select { width: 100%; margin-top: 4px; padding: 10px 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+@media (hover: none), (max-width: 600px) { .kbd { display: none; } }
+body.inq .view:has(.onb)::before { content: ""; position: fixed; inset: -20%; z-index: -1; background: radial-gradient(40% 35% at 20% 20%, rgba(139,107,255,.35), transparent 70%), radial-gradient(35% 30% at 85% 70%, rgba(200,245,60,.18), transparent 70%); animation: drift 14s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate(6%, -4%) rotate(8deg); } }
