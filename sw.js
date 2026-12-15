@@ -1,9 +1,10 @@
 // Offline cache. Bump VERSION on every deploy so phones pick up new code and data.
-const VERSION = "bit-v1.2.1";
+const VERSION = "bit-v1.3.1";
 const SHELL = ["./", "index.html", "css/app.css", "js/md.js", "js/app.js", "data/questions.json", "data/categories.json",
   "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: "reload" bypasses the HTTP cache, otherwise a new VERSION can be filled with stale files
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));

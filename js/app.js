@@ -617,7 +617,9 @@
     const pool = filtered();
     const years = []; for (let y = 2010; y <= 2027; y++) years.push(y);
     const mk = mistakes().length;
+    const SUBJ = [["I", "Multiple choice · 20 p"], ["II", "Pseudocode, short items · 40 p"], ["III", "Subprogram, program, file · 30 p"]];
     v.innerHTML = topbar() + `<h2>Practice</h2>
+      <div class="upper">By subject</div><div class="grid3" style="margin:6px 0 14px">${SUBJ.map(([k, d]) => { const all = Q.filter((q) => q.subject === k), seen = all.filter((q) => S.items[q.id]).length; return `<button class="tile" data-subj="${k}"><span class="big">${k}</span><b>Subject ${k}</b><span class="small muted">${d}</span><span class="tiny muted num">${seen}/${all.length} seen</span></button>`; }).join("")}</div>
       <div class="card"><div class="upper">Categories ${F.cats.length ? `<button class="btn sm ghost" id="clr" style="min-height:24px;padding:0 6px">clear</button>` : "· all"}</div>
       <div class="catchips" style="margin-top:8px">${CATS.map((c) => `<button data-c="${c.id}" class="${F.cats.includes(c.id) ? "on" : ""}" style="${F.cats.includes(c.id) ? "color:" + c.color : ""}"><i style="background:${c.color}"></i>${esc(c.name)} <span class="muted tiny">${c.count}</span></button>`).join("")}</div>
       <div class="range2" style="margin-top:8px"><label class="fld">From<select id="y0">${years.map((y) => `<option ${y === F.y0 ? "selected" : ""}>${y}</option>`).join("")}</select></label><label class="fld">To<select id="y1">${years.map((y) => `<option ${y === F.y1 ? "selected" : ""}>${y}</option>`).join("")}</select></label></div>
@@ -639,6 +641,7 @@
     $$("#ord button", v).forEach((b) => b.onclick = () => { F.order = b.dataset.v; persist(); });
     $("#uns", v).onclick = () => { F.unseen = !F.unseen; persist(); };
     $("#go", v).onclick = () => startSession("practice", orderPool(pool).slice(0, 20).map((q) => q.id));
+    $$("[data-subj]", v).forEach((b) => b.onclick = () => startSession("practice", orderPool(Q.filter((q) => q.subject === b.dataset.subj)).slice(0, 20).map((q) => q.id)));
   };
   function orderPool(pool) {
     if (F.order === "shuffle") return shuffle(pool.slice());
