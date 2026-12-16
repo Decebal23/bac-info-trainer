@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
-  const APP_VERSION = "1.1.2";
+  const APP_VERSION = "1.1.3";
   const KEY = "bacinfo.progress";
   const SCHEMA = 1;
 
@@ -344,6 +344,8 @@
   }
   function countUp(el, from, to, ms = 900, dec = 0) {
     const t0 = performance.now();
+    // shortcut: rAF pauses in hidden tabs, so always land on the final value; upgrade if animation is ever needed in background
+    setTimeout(() => { el.textContent = Number(to).toFixed(dec); }, ms + 80);
     (function step(t) {
       const k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3);
       el.textContent = (from + (to - from) * e).toFixed(dec);
@@ -772,7 +774,8 @@
     nb.className = "btn " + (r === 1 ? "ok" : "primary") + " block";
     nb.id = "next";
     nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Finish" : "Continue") + ' <span class="kbd tiny" style="opacity:.7">enter</span>';
-    nb.onclick = () => { s.auto && clearTimeout(s.auto); next(); };
+    const idxNow = s.idx;
+    nb.onclick = () => { if (s.idx !== idxNow) return; s.auto && clearTimeout(s.auto); next(); };
     dock.appendChild(nb);
     if (!q_isMcq(id) && !(BYID[id].kind === "typed" && r === 1)) {
       // self-graded: the answer was already read, so move on by itself (after any celebration modal)
@@ -789,7 +792,7 @@
     setTimeout(() => toast("🔊", "Want sound effects for correct answers and level-ups?", 7000, { label: "Turn on", fn: () => { S.settings.sound = true; save(); SFX.right(); } }), 1200);
   }
   document.addEventListener("keydown", (e) => {
-    if (!SES || !location.hash.startsWith("#/q") || e.target.matches("input,select,textarea")) return;
+    if (!SES || !location.hash.startsWith("#/q") || e.target.matches("input,select,textarea") || e.repeat) return; // held Enter must not skip questions
     if ($(".overlay")) { if (e.key === "Enter" || e.key === "Escape") { const b = $(".overlay [data-close]"); if (b) b.click(); } return; }
     if (e.key === " " && $("#show")) { e.preventDefault(); $("#show").click(); }
     else if (["1", "2", "3"].includes(e.key) && $("[data-r]")) { const b = $(`[data-r="${{ 1: "0", 2: "0.5", 3: "1" }[e.key]}"]`); b && b.click(); }
